@@ -157,7 +157,7 @@
       <p>Series are arranged alphabetically and by subject</p>
     </arrangement>
     <dsc type="combined">
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. Subject Files</unittitle>
@@ -174,7 +174,7 @@
         <arrangement>
           <p>Alphabetically and by Subject</p>
         </arrangement>
-        <c02 level="subseries">
+        <c02 id="ref2" level="subseries">
           <did>
             <unitid>1.1</unitid>
             <unittitle>Subseries 1.1: 765 Power Line</unittitle>
@@ -191,91 +191,91 @@
           <arrangement>
             <p>Alphabetically and by Subject</p>
           </arrangement>
-          <c03>
+          <c03 id="ref3">
             <did>
               <container type="folder">1</container>
               <unittitle>765 General Information</unittitle>
               <container type="box">1</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref4">
             <did>
               <container type="folder">2</container>
               <unittitle>Correspondence</unittitle>
               <container type="box">1</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref5">
             <did>
               <container type="folder">3</container>
               <unittitle>765 KV Transmission kit</unittitle>
               <container type="box">1</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref6">
             <did>
               <container type="folder">4</container>
               <unittitle>765-Power line reports</unittitle>
               <container type="box">1</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref7">
             <did>
               <container type="folder">5</container>
               <unittitle>765 Electromagnetic Fields</unittitle>
               <container type="box">1</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref8">
             <did>
               <container type="folder">1</container>
               <unittitle>765-Newspaper clippings</unittitle>
               <container type="box">2</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref9">
             <did>
               <container type="folder">2</container>
               <unittitle>765-Magazine articles</unittitle>
               <container type="box">2</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref10">
             <did>
               <container type="folder">3</container>
               <unittitle>Dutchess Anti-765</unittitle>
               <container type="box">2</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref11">
             <did>
               <container type="folder">4</container>
               <unittitle>Anti 765 Songs and Poems</unittitle>
               <container type="box">2</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref12">
             <did>
               <container type="folder">5</container>
               <unittitle>765 Related Newspapers</unittitle>
               <container type="box">2</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref13">
             <did>
               <container type="folder">6</container>
               <unittitle>Public Service Commission Papers</unittitle>
               <container type="box">2</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref14">
             <did>
               <container type="folder">7</container>
               <unittitle>765 Testimony and Legal</unittitle>
               <container type="box">2</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref15">
             <did>
               <container type="folder">1</container>
               <unittitle>Perceptions of Landowners about the effects of the UPA/CPA Power
@@ -283,14 +283,14 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref16">
             <did>
               <container type="folder">2</container>
               <unittitle>University of Vermont: 765 Power Line Study</unittitle>
               <container type="box">3</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref17">
             <did>
               <container type="folder">3</container>
               <unittitle>Residual Effects of Power Line Construction: A Rural Community
@@ -298,7 +298,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref18">
             <did>
               <container type="folder">4</container>
               <unittitle>Biological Effects of High Strength Electric Fields on Small
@@ -306,7 +306,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref19">
             <did>
               <container type="folder">5</container>
               <unittitle>765 Health Issues</unittitle>
@@ -314,7 +314,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref20" level="subseries">
           <did>
             <unitid>1.2</unitid>
             <unittitle>Subseries 1.2: Conservation</unittitle>
@@ -329,21 +329,21 @@
           <arrangement>
             <p>Alphabetically and by Subject</p>
           </arrangement>
-          <c03>
+          <c03 id="ref21">
             <did>
               <container type="folder">1</container>
               <unittitle>Conservation, General Information</unittitle>
               <container type="box">4</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref22">
             <did>
               <container type="folder">2</container>
               <unittitle>Conservation, Wiz Kids 1-4</unittitle>
               <container type="box">4</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref23">
             <did>
               <container type="folder">3</container>
               <unittitle>Positive Solution</unittitle>
@@ -351,7 +351,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref24" level="subseries">
           <did>
             <unitid>1.3</unitid>
             <unittitle>Subseries 1.3: Consolidated Edison of New York v. Mid Hudson Nuclear Opponents,
@@ -368,14 +368,14 @@
           <arrangement>
             <p>Alphabetically and by Subject</p>
           </arrangement>
-          <c03>
+          <c03 id="ref25">
             <did>
               <container type="folder">1</container>
               <unittitle>U.S. Law Week, Reference Case</unittitle>
               <container type="box">5</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref26">
             <did>
               <container type="folder">2</container>
               <unittitle>Appellate Division, Reply Brief of
@@ -383,7 +383,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref27">
             <did>
               <container type="folder">3</container>
               <unittitle>Court of Appeals, Brief of Intervenors-Defendants-Respondents,
@@ -391,14 +391,14 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref28">
             <did>
               <container type="folder">4</container>
               <unittitle>Appellate Division, Brief of Plaintiff-Appellant-Respondent, 1978</unittitle>
               <container type="box">5</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref29">
             <did>
               <container type="folder">5</container>
               <unittitle>Court of Appeals, Brief of Plaintiff-Appellant, Consolidated
@@ -406,7 +406,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref30">
             <did>
               <container type="folder">6</container>
               <unittitle>Court of Appeals, Record on Appeal Con Ed v. Town of Red Hook
@@ -414,7 +414,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref31">
             <did>
               <container type="folder">7</container>
               <unittitle>Court of Appeals, Notice of Motion, Affidavit and Brief in
@@ -422,7 +422,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref32">
             <did>
               <container type="folder">8</container>
               <unittitle>Court of Appeals, Brief of Defendants-Town of Red Hook, Brief of
@@ -430,28 +430,28 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref33">
             <did>
               <container type="folder">9</container>
               <unittitle>Supreme Court Filing, Summary Judgment, Appeals, Local Law Filing</unittitle>
               <container type="box">5</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref34">
             <did>
               <container type="folder">1</container>
               <unittitle>Consolidated Edison / Red Hook Correspondence</unittitle>
               <container type="box">6</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref35">
             <did>
               <container type="folder">2</container>
               <unittitle>Letters to Governor Cuomo concerning Con Edison</unittitle>
               <container type="box">6</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref36">
             <did>
               <container type="folder">3</container>
               <unittitle>Public Service Commission, Con Ed Conservation Program 1986,
@@ -459,14 +459,14 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref37">
             <did>
               <container type="folder">4</container>
               <unittitle>Con Ed / Red Hook, Public Service Commission Reports, 1983</unittitle>
               <container type="box">6</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref38">
             <did>
               <container type="folder">5</container>
               <unittitle>Reports Written in Response to Con Ed Power lines and Power
@@ -474,91 +474,91 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref39">
             <did>
               <container type="folder">6</container>
               <unittitle>Commission Reports, Information, and Speeches on Con Ed</unittitle>
               <container type="box">6</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref40">
             <did>
               <container type="folder">1</container>
               <unittitle>Con Ed Power Plant Cancellation Information</unittitle>
               <container type="box">7</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref41">
             <did>
               <container type="folder">2</container>
               <unittitle>Con Ed Survey</unittitle>
               <container type="box">7</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref42">
             <did>
               <container type="folder">3</container>
               <unittitle>Landowners Affected by Con Ed</unittitle>
               <container type="box">7</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref43">
             <did>
               <container type="folder">4</container>
               <unittitle>Mid Hudson at Rick Slide Script</unittitle>
               <container type="box">7</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref44">
             <did>
               <container type="folder">5</container>
               <unittitle>Mid Hudson Nuclear Opponents, History and Minutes of Meetings</unittitle>
               <container type="box">7</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref45">
             <did>
               <container type="folder">1</container>
               <unittitle>Con Ed Task Force Clippings</unittitle>
               <container type="box">8</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref46">
             <did>
               <container type="folder">2</container>
               <unittitle>Nuclear Plant Clippings</unittitle>
               <container type="box">8</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref47">
             <did>
               <container type="folder">3</container>
               <unittitle>Misc. Con Ed Newspaper Articles, no date</unittitle>
               <container type="box">8</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref48">
             <did>
               <container type="folder">4</container>
               <unittitle>Con-Ed Clippings 1978-1979</unittitle>
               <container type="box">8</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref49">
             <did>
               <container type="folder">5</container>
               <unittitle>Con-Ed Clippings, 1980-1982</unittitle>
               <container type="box">8</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref50">
             <did>
               <container type="folder">6</container>
               <unittitle>Con Ed Clippings, 1983-1986</unittitle>
               <container type="box">8</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref51">
             <did>
               <container type="folder">7</container>
               <unittitle>Con Ed Clippings, 1986-1987</unittitle>
@@ -566,7 +566,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref52" level="subseries">
           <did>
             <unitid>1.4</unitid>
             <unittitle>Subseries 1.4: Energy / Solid Waste</unittitle>
@@ -581,35 +581,35 @@
           <arrangement>
             <p>Alphabetically and by Subject</p>
           </arrangement>
-          <c03>
+          <c03 id="ref53">
             <did>
               <container type="folder">1</container>
               <unittitle>Energy, General Pamphlets</unittitle>
               <container type="box">9</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref54">
             <did>
               <container type="folder">2</container>
               <unittitle>Misc. Energy Literature</unittitle>
               <container type="box">9</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref55">
             <did>
               <container type="folder">3</container>
               <unittitle>Solid Waste, General Information</unittitle>
               <container type="box">9</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref56">
             <did>
               <container type="folder">4</container>
               <unittitle>Solid Waste Education Materials</unittitle>
               <container type="box">9</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref57">
             <did>
               <container type="folder">5</container>
               <unittitle>Solid Waste, Newspaper Clippings</unittitle>
@@ -617,7 +617,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref58" level="subseries">
           <did>
             <unitid>1.5</unitid>
             <unittitle>Subseries 1.5: Environmental Issues</unittitle>
@@ -632,525 +632,525 @@
           <arrangement>
             <p>Alphabetically and by Subject</p>
           </arrangement>
-          <c03>
+          <c03 id="ref59">
             <did>
               <container type="folder">1</container>
               <unittitle>Acid Rain, Information Pamphlets</unittitle>
               <container type="box">10</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref60">
             <did>
               <container type="folder">2</container>
               <unittitle>Acid Rain, Media Articles</unittitle>
               <container type="box">10</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref61">
             <did>
               <container type="folder">3</container>
               <unittitle>Ancient Forests</unittitle>
               <container type="box">10</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref62">
             <did>
               <container type="folder">4</container>
               <unittitle>Article VIII of the Public Service Law</unittitle>
               <container type="box">10</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref63">
             <did>
               <container type="folder">5</container>
               <unittitle>Bioregionalism</unittitle>
               <container type="box">10</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref64">
             <did>
               <container type="folder">6</container>
               <unittitle>Boyce Thompson Institute for Plant Research</unittitle>
               <container type="box">10</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref65">
             <did>
               <container type="folder">7</container>
               <unittitle>Clean Energy Campaign</unittitle>
               <container type="box">10</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref66">
             <did>
               <container type="folder">8</container>
               <unittitle>Climate Change</unittitle>
               <container type="box">10</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref67">
             <did>
               <container type="folder">9</container>
               <unittitle>Composting</unittitle>
               <container type="box">10</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref68">
             <did>
               <container type="folder">1</container>
               <unittitle>Deregulation of Rad Waste</unittitle>
               <container type="box">11</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref69">
             <did>
               <container type="folder">2</container>
               <unittitle>Desert Storm Information</unittitle>
               <container type="box">11</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref70">
             <did>
               <container type="folder">3</container>
               <unittitle>Earth Resources, Satellite Data Application Series</unittitle>
               <container type="box">11</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref71">
             <did>
               <container type="folder">4</container>
               <unittitle>Farms</unittitle>
               <container type="box">11</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref72">
             <did>
               <container type="folder">5</container>
               <unittitle>Films on Environmental Issues</unittitle>
               <container type="box">11</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref73">
             <did>
               <container type="folder">6</container>
               <unittitle>First National Labor Conference</unittitle>
               <container type="box">11</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref74">
             <did>
               <container type="folder">7</container>
               <unittitle>Food Policy</unittitle>
               <container type="box">11</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref75">
             <did>
               <container type="folder">8</container>
               <unittitle>GINNA</unittitle>
               <container type="box">11</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref76">
             <did>
               <container type="folder">9</container>
               <unittitle>Global Action Plan</unittitle>
               <container type="box">11</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref77">
             <did>
               <container type="folder">10</container>
               <unittitle>Global Warming</unittitle>
               <container type="box">11</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref78">
             <did>
               <container type="folder">11</container>
               <unittitle>GM Foods</unittitle>
               <container type="box">11</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref79">
             <did>
               <container type="folder">12</container>
               <unittitle>Green Parties</unittitle>
               <container type="box">11</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref80">
             <did>
               <container type="folder">13</container>
               <unittitle>Ground Water</unittitle>
               <container type="box">11</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref81">
             <did>
               <container type="folder">14</container>
               <unittitle>Ground Zero</unittitle>
               <container type="box">11</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref82">
             <did>
               <container type="folder">15</container>
               <unittitle>Gypsy Moth</unittitle>
               <container type="box">11</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref83">
             <did>
               <container type="folder">1</container>
               <unittitle>Household Hazardous Materials</unittitle>
               <container type="box">12</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref84">
             <did>
               <container type="folder">2</container>
               <unittitle>How to Form a Green</unittitle>
               <container type="box">12</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref85">
             <did>
               <container type="folder">3</container>
               <unittitle>How to Save Money on Your Water Bill</unittitle>
               <container type="box">12</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref86">
             <did>
               <container type="folder">4</container>
               <unittitle>Incinerators</unittitle>
               <container type="box">12</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref87">
             <did>
               <container type="folder">5</container>
               <unittitle>Impact of the Federal Budget on Dutchess County</unittitle>
               <container type="box">12</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref88">
             <did>
               <container type="folder">6</container>
               <unittitle>Infant Nutrition in Third World Countries</unittitle>
               <container type="box">12</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref89">
             <did>
               <container type="folder">7</container>
               <unittitle>Institute for Local Self Reliance, Facts to Act On</unittitle>
               <container type="box">12</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref90">
             <did>
               <container type="folder">8</container>
               <unittitle>Integrated Pest Management Information</unittitle>
               <container type="box">12</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref91">
             <did>
               <container type="folder">9</container>
               <unittitle>Lake Champlain Basin Environmental Conference</unittitle>
               <container type="box">12</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref92">
             <did>
               <container type="folder">10</container>
               <unittitle>Land use, Eminent Domain</unittitle>
               <container type="box">12</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref93">
             <did>
               <container type="folder">11</container>
               <unittitle>Land Use, General Information</unittitle>
               <container type="box">12</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref94">
             <did>
               <container type="folder">12</container>
               <unittitle>Land Use, Correspondence</unittitle>
               <container type="box">12</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref95">
             <did>
               <container type="folder">13</container>
               <unittitle>Lighthouses</unittitle>
               <container type="box">12</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref96">
             <did>
               <container type="folder">14</container>
               <unittitle>Local Environmental Educational Resources</unittitle>
               <container type="box">12</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref97">
             <did>
               <container type="folder">15</container>
               <unittitle>Low Level Electromagnetic Fields</unittitle>
               <container type="box">12</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref98">
             <did>
               <container type="folder">16</container>
               <unittitle>Lyme Disease</unittitle>
               <container type="box">12</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref99">
             <did>
               <container type="folder">17</container>
               <unittitle>Maps</unittitle>
               <container type="box">12</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref100">
             <did>
               <container type="folder">18</container>
               <unittitle>Minewaska</unittitle>
               <container type="box">12</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref101">
             <did>
               <container type="folder">19</container>
               <unittitle>Municipal Power</unittitle>
               <container type="box">12</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref102">
             <did>
               <container type="folder">1</container>
               <unittitle>Nevada Test Site</unittitle>
               <container type="box">13</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref103">
             <did>
               <container type="folder">2</container>
               <unittitle>Ozone</unittitle>
               <container type="box">13</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref104">
             <did>
               <container type="folder">3</container>
               <unittitle>Pesticides</unittitle>
               <container type="box">13</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref105">
             <did>
               <container type="folder">4</container>
               <unittitle>Phantom Taxes</unittitle>
               <container type="box">13</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref106">
             <did>
               <container type="folder">5</container>
               <unittitle>Plants</unittitle>
               <container type="box">13</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref107">
             <did>
               <container type="folder">6</container>
               <unittitle>Pollutants</unittitle>
               <container type="box">13</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref108">
             <did>
               <container type="folder">7</container>
               <unittitle>Pollution in New York State</unittitle>
               <container type="box">13</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref109">
             <did>
               <container type="folder">8</container>
               <unittitle>Power line 345, NYS Public Service Commission Testimony</unittitle>
               <container type="box">13</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref110">
             <did>
               <container type="folder">9</container>
               <unittitle>Public Power</unittitle>
               <container type="box">13</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref111">
             <did>
               <container type="folder">1</container>
               <unittitle>Radon Mining</unittitle>
               <container type="box">14</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref112">
             <did>
               <container type="folder">2</container>
               <unittitle>Rainforest</unittitle>
               <container type="box">14</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref113">
             <did>
               <container type="folder">3</container>
               <unittitle>Save the St. Lawrence River</unittitle>
               <container type="box">14</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref114">
             <did>
               <container type="folder">4</container>
               <unittitle>School Materials on Environmental Education</unittitle>
               <container type="box">14</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref115">
             <did>
               <container type="folder">5</container>
               <unittitle>Steam Electric Generating Facilities</unittitle>
               <container type="box">14</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref116">
             <did>
               <container type="folder">6</container>
               <unittitle>SUNDAY</unittitle>
               <container type="box">14</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref117">
             <did>
               <container type="folder">7</container>
               <unittitle>Texas Water Commission</unittitle>
               <container type="box">14</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref118">
             <did>
               <container type="folder">8</container>
               <unittitle>The Turning Point</unittitle>
               <container type="box">14</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref119">
             <did>
               <container type="folder">9</container>
               <unittitle>The Cornucopia Project</unittitle>
               <container type="box">14</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref120">
             <did>
               <container type="folder">10</container>
               <unittitle>Toxic Dumpsites</unittitle>
               <container type="box">14</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref121">
             <did>
               <container type="folder">11</container>
               <unittitle>Toxins</unittitle>
               <container type="box">14</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref122">
             <did>
               <container type="folder">12</container>
               <unittitle>Transportation Spending and Economic Growth</unittitle>
               <container type="box">14</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref123">
             <did>
               <container type="folder">13</container>
               <unittitle>Trident</unittitle>
               <container type="box">14</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref124">
             <did>
               <container type="folder">1</container>
               <unittitle>Ulster County Hazardous Waste Management Program</unittitle>
               <container type="box">15</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref125">
             <did>
               <container type="folder">2</container>
               <unittitle>Uranium Mining</unittitle>
               <container type="box">15</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref126">
             <did>
               <container type="folder">3</container>
               <unittitle>Urban Sprawl</unittitle>
               <container type="box">15</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref127">
             <did>
               <container type="folder">4</container>
               <unittitle>Waste Management</unittitle>
               <container type="box">15</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref128">
             <did>
               <container type="folder">5</container>
               <unittitle>Water Crisis / Water Management</unittitle>
               <container type="box">15</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref129">
             <did>
               <container type="folder">6</container>
               <unittitle>Water, Reports</unittitle>
               <container type="box">15</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref130">
             <did>
               <container type="folder">7</container>
               <unittitle>Water, Information Pamphlets</unittitle>
               <container type="box">15</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref131">
             <did>
               <container type="folder">8</container>
               <unittitle>Water Treatment Notes</unittitle>
               <container type="box">15</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref132">
             <did>
               <container type="folder">9</container>
               <unittitle>Wilderness</unittitle>
               <container type="box">15</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref133">
             <did>
               <container type="folder">10</container>
               <unittitle>WTO</unittitle>
@@ -1158,7 +1158,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref134" level="subseries">
           <did>
             <unitid>1.6</unitid>
             <unittitle>Subseries 1.6: Environmental Organizations</unittitle>
@@ -1174,434 +1174,434 @@
           <arrangement>
             <p>Alphabetically and by Subject</p>
           </arrangement>
-          <c03>
+          <c03 id="ref135">
             <did>
               <container type="folder">1</container>
               <unittitle>Bard College Center Community Focus</unittitle>
               <container type="box">16</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref136">
             <did>
               <container type="folder">2</container>
               <unittitle>Black Hills Alliance</unittitle>
               <container type="box">16</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref137">
             <did>
               <container type="folder">3</container>
               <unittitle>Campaign for Political Rights</unittitle>
               <container type="box">16</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref138">
             <did>
               <container type="folder">4</container>
               <unittitle>Center for Health, Environment, and Justice</unittitle>
               <container type="box">16</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref139">
             <did>
               <container type="folder">5</container>
               <unittitle>Citizens Against Airport Noise</unittitle>
               <container type="box">16</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref140">
             <did>
               <container type="folder">6</container>
               <unittitle>Citizen/Labor Energy Coalition</unittitle>
               <container type="box">16</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref141">
             <did>
               <container type="folder">7</container>
               <unittitle>Citizens Energy Project</unittitle>
               <container type="box">16</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref142">
             <did>
               <container type="folder">8</container>
               <unittitle>Citizens Environmental Coalition</unittitle>
               <container type="box">16</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref143">
             <did>
               <container type="folder">9</container>
               <unittitle>Citizens for the Hudson Valley</unittitle>
               <container type="box">16</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref144">
             <did>
               <container type="folder">10</container>
               <unittitle>Citizens in Action</unittitle>
               <container type="box">16</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref145">
             <did>
               <container type="folder">11</container>
               <unittitle>Citizens Utility Board, CUB</unittitle>
               <container type="box">16</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref146">
             <did>
               <container type="folder">12</container>
               <unittitle>Clergy and Laity Concerned, CALC</unittitle>
               <container type="box">16</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref147">
             <did>
               <container type="folder">13</container>
               <unittitle>Committee for Nuclear Responsibility</unittitle>
               <container type="box">16</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref148">
             <did>
               <container type="folder">14</container>
               <unittitle>Consumer Federation of America</unittitle>
               <container type="box">16</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref149">
             <did>
               <container type="folder">15</container>
               <unittitle>Cooperative Self Reliance Task Force</unittitle>
               <container type="box">16</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref150">
             <did>
               <container type="folder">16</container>
               <unittitle>Cornell Waste Management Institute</unittitle>
               <container type="box">16</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref151">
             <did>
               <container type="folder">17</container>
               <unittitle>Council on the Environment of New York City</unittitle>
               <container type="box">16</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref152">
             <did>
               <container type="folder">18</container>
               <unittitle>Critical Mass</unittitle>
               <container type="box">16</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref153">
             <did>
               <container type="folder">1</container>
               <unittitle>Dutchess County Environmental Management Council</unittitle>
               <container type="box">17</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref154">
             <did>
               <container type="folder">2</container>
               <unittitle>Dutchess Land Conservancy</unittitle>
               <container type="box">17</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref155">
             <did>
               <container type="folder">3</container>
               <unittitle>Eastern Federation</unittitle>
               <container type="box">17</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref156">
             <did>
               <container type="folder">4</container>
               <unittitle>Educators for Social Responsibility</unittitle>
               <container type="box">17</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref157">
             <did>
               <container type="folder">5</container>
               <unittitle>Energy Unlimited</unittitle>
               <container type="box">17</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref158">
             <did>
               <container type="folder">6</container>
               <unittitle>Environmental Action Foundation</unittitle>
               <container type="box">17</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref159">
             <did>
               <container type="folder">7</container>
               <unittitle>Environmental Advocates</unittitle>
               <container type="box">17</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref160">
             <did>
               <container type="folder">8</container>
               <unittitle>Environmental Defense Fund</unittitle>
               <container type="box">17</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref161">
             <did>
               <container type="folder">9</container>
               <unittitle>Environmental Planning Lobby</unittitle>
               <container type="box">17</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref162">
             <did>
               <container type="folder">10</container>
               <unittitle>Environmental Policy Center</unittitle>
               <container type="box">17</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref163">
             <did>
               <container type="folder">11</container>
               <unittitle>Environmental Policy Institute Publications</unittitle>
               <container type="box">17</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref164">
             <did>
               <container type="folder">12</container>
               <unittitle>Environmental Support Center</unittitle>
               <container type="box">17</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref165">
             <did>
               <container type="folder">13</container>
               <unittitle>Environmental Task Force</unittitle>
               <container type="box">17</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref166">
             <did>
               <container type="folder">14</container>
               <unittitle>Environmental Task Force, Printed Material</unittitle>
               <container type="box">17</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref167">
             <did>
               <container type="folder">15</container>
               <unittitle>Environmentalists for Full Employment</unittitle>
               <container type="box">17</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref168">
             <did>
               <container type="folder">16</container>
               <unittitle>Federated Conservationists of Westchester County</unittitle>
               <container type="box">17</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref169">
             <did>
               <container type="folder">17</container>
               <unittitle>Friends of the Earth</unittitle>
               <container type="box">17</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref170">
             <did>
               <container type="folder">18</container>
               <unittitle>Fund for Renewable Energy and the Environment</unittitle>
               <container type="box">17</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref171">
             <did>
               <container type="folder">19</container>
               <unittitle>Gandhi in Action</unittitle>
               <container type="box">17</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref172">
             <did>
               <container type="folder">20</container>
               <unittitle>GREEN Party</unittitle>
               <container type="box">17</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref173">
             <did>
               <container type="folder">21</container>
               <unittitle>Green Peace</unittitle>
               <container type="box">17</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref174">
             <did>
               <container type="folder">1</container>
               <unittitle>Harlem Valley Transportation Association, HVTA</unittitle>
               <container type="box">18</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref175">
             <did>
               <container type="folder">2</container>
               <unittitle>Hudson River Greenway, Correspondence</unittitle>
               <container type="box">18</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref176">
             <did>
               <container type="folder">3</container>
               <unittitle>Hudson River Greenway, Information Packets</unittitle>
               <container type="box">18</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref177">
             <did>
               <container type="folder">4</container>
               <unittitle>Hudson River Heritage</unittitle>
               <container type="box">18</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref178">
             <did>
               <container type="folder">5</container>
               <unittitle>Hudson River Sloop, Clearwater Inc.</unittitle>
               <container type="box">18</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref179">
             <did>
               <container type="folder">6</container>
               <unittitle>Hudson Valley Environmental Groups</unittitle>
               <container type="box">18</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref180">
             <did>
               <container type="folder">7</container>
               <unittitle>Hy Ruchlis</unittitle>
               <container type="box">18</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref181">
             <did>
               <container type="folder">8</container>
               <unittitle>Inform</unittitle>
               <container type="box">18</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref182">
             <did>
               <container type="folder">9</container>
               <unittitle>Institute for Local Self Reliance</unittitle>
               <container type="box">18</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref183">
             <did>
               <container type="folder">10</container>
               <unittitle>Komanoff</unittitle>
               <container type="box">18</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref184">
             <did>
               <container type="folder">11</container>
               <unittitle>Labor Committee for Safe Energy and Full Employment</unittitle>
               <container type="box">18</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref185">
             <did>
               <container type="folder">12</container>
               <unittitle>Manitoga</unittitle>
               <container type="box">18</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref186">
             <did>
               <container type="folder">13</container>
               <unittitle>Mid-Hudson Environmental Network</unittitle>
               <container type="box">18</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref187">
             <did>
               <container type="folder">14</container>
               <unittitle>Misc. national Groups</unittitle>
               <container type="box">18</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref188">
             <did>
               <container type="folder">15</container>
               <unittitle>Misc. New York State Groups</unittitle>
               <container type="box">18</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref189">
             <did>
               <container type="folder">16</container>
               <unittitle>Momentum</unittitle>
               <container type="box">18</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref190">
             <did>
               <container type="folder">1</container>
               <unittitle>National Coalition Against the Misuse of Pesticides</unittitle>
               <container type="box">19</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref191">
             <did>
               <container type="folder">2</container>
               <unittitle>National Committee for an Effective Congress</unittitle>
               <container type="box">19</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref192">
             <did>
               <container type="folder">3</container>
               <unittitle>National Resource Defense Council</unittitle>
               <container type="box">19</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref193">
             <did>
               <container type="folder">4</container>
               <unittitle>Nuclear Information and Resource Service</unittitle>
               <container type="box">19</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref194">
             <did>
               <container type="folder">5</container>
               <unittitle>NY Farm Bureau</unittitle>
               <container type="box">19</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref195">
             <did>
               <container type="folder">6</container>
               <unittitle>New York Land Institute</unittitle>
               <container type="box">19</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref196">
             <did>
               <container type="folder">7</container>
               <unittitle>New York State Political Action Committee for the Environment
@@ -1609,217 +1609,217 @@
               <container type="box">19</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref197">
             <did>
               <container type="folder">8</container>
               <unittitle>OMEGA Institute</unittitle>
               <container type="box">19</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref198">
             <did>
               <container type="folder">9</container>
               <unittitle>Orange Environment</unittitle>
               <container type="box">19</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref199">
             <did>
               <container type="folder">10</container>
               <unittitle>Over flights</unittitle>
               <container type="box">19</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref200">
             <did>
               <container type="folder">11</container>
               <unittitle>PASNY</unittitle>
               <container type="box">19</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref201">
             <did>
               <container type="folder">12</container>
               <unittitle>PASNY, Reforms</unittitle>
               <container type="box">19</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref202">
             <did>
               <container type="folder">13</container>
               <unittitle>People’s Action for Clean Energy</unittitle>
               <container type="box">19</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref203">
             <did>
               <container type="folder">14</container>
               <unittitle>Peoples Power Coalition, PPC</unittitle>
               <container type="box">19</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref204">
             <did>
               <container type="folder">15</container>
               <unittitle>PPC Newsletter</unittitle>
               <container type="box">19</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref205">
             <did>
               <container type="folder">16</container>
               <unittitle>Public Citizen</unittitle>
               <container type="box">19</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref206">
             <did>
               <container type="folder">17</container>
               <unittitle>Public Utility Law Project, PULP</unittitle>
               <container type="box">19</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref207">
             <did>
               <container type="folder">18</container>
               <unittitle>Rights for American Indians Now, RAIN</unittitle>
               <container type="box">19</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref208">
             <did>
               <container type="folder">1</container>
               <unittitle>SANE</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref209">
             <did>
               <container type="folder">2</container>
               <unittitle>SHAD</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref210">
             <did>
               <container type="folder">3</container>
               <unittitle>Safe Energy Communications Council</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref211">
             <did>
               <container type="folder">4</container>
               <unittitle>Shore Walkers of New York</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref212">
             <did>
               <container type="folder">5</container>
               <unittitle>SHOW</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref213">
             <did>
               <container type="folder">6</container>
               <unittitle>Sierra Club</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref214">
             <did>
               <container type="folder">7</container>
               <unittitle>Small Farm Energy Project</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref215">
             <did>
               <container type="folder">8</container>
               <unittitle>Southern Poverty Law Center, SPLC</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref216">
             <did>
               <container type="folder">9</container>
               <unittitle>Solar Action Council</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref217">
             <did>
               <container type="folder">10</container>
               <unittitle>Solar Lobby</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref218">
             <did>
               <container type="folder">11</container>
               <unittitle>Taskforce Against Nuclear Energy</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref219">
             <did>
               <container type="folder">12</container>
               <unittitle>The Lakeshore Alliance</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref220">
             <did>
               <container type="folder">13</container>
               <unittitle>The non-profit Mailers Federation</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref221">
             <did>
               <container type="folder">14</container>
               <unittitle>Ulster County Environmental Federation</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref222">
             <did>
               <container type="folder">15</container>
               <unittitle>Union of Concerned Scientists</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref223">
             <did>
               <container type="folder">16</container>
               <unittitle>U.S. Forest Service</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref224">
             <did>
               <container type="folder">17</container>
               <unittitle>War Resisters League, WRL</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref225">
             <did>
               <container type="folder">18</container>
               <unittitle>Work on Waste, WOW</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref226">
             <did>
               <container type="folder">19</container>
               <unittitle>World Watch</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref227">
             <did>
               <container type="folder">20</container>
               <unittitle>Youth Conservation Corp.</unittitle>
@@ -1827,7 +1827,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref228" level="subseries">
           <did>
             <unitid>1.7</unitid>
             <unittitle>Subseries 1.7: Hudsonia, James Bay, Long Island Sound Study</unittitle>
@@ -1842,49 +1842,49 @@
           <arrangement>
             <p>Alphabetically and by Subject</p>
           </arrangement>
-          <c03>
+          <c03 id="ref229">
             <did>
               <container type="folder">1</container>
               <unittitle>Hudsonia Habitat Analysis</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref230">
             <did>
               <container type="folder">2</container>
               <unittitle>James Bay Reports</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref231">
             <did>
               <container type="folder">3</container>
               <unittitle>James Bay Newsletter and Articles, 1990-1994</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref232">
             <did>
               <container type="folder">4</container>
               <unittitle>James Bay information sheets</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref233">
             <did>
               <container type="folder">5</container>
               <unittitle>James Bay Pamphlets and News Releases</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref234">
             <did>
               <container type="folder">6</container>
               <unittitle>James Bay Correspondence, 1990-1994</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref235">
             <did>
               <container type="folder">7</container>
               <unittitle>Long Island Sound Study</unittitle>
@@ -1892,7 +1892,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref236" level="subseries">
           <did>
             <unitid>1.8</unitid>
             <unittitle>Subseries 1.8: Hudson River</unittitle>
@@ -1907,7 +1907,7 @@
           <arrangement>
             <p>Alphabetically and by Subject</p>
           </arrangement>
-          <c03>
+          <c03 id="ref237">
             <did>
               <container type="folder">1</container>
               <unittitle>Assessing the Impact of Development on Scenic Resources of the
@@ -1915,42 +1915,42 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref238">
             <did>
               <container type="folder">2</container>
               <unittitle>Hudson River Estuary</unittitle>
               <container type="box">22</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref239">
             <did>
               <container type="folder">3</container>
               <unittitle>PCB’s(a)</unittitle>
               <container type="box">22</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref240">
             <did>
               <container type="folder">4</container>
               <unittitle>PCB’s(b)</unittitle>
               <container type="box">22</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref241">
             <did>
               <container type="folder">5</container>
               <unittitle>The Great Hudson River Revival</unittitle>
               <container type="box">22</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref242">
             <did>
               <container type="folder">6</container>
               <unittitle>The Hudson River Trial</unittitle>
               <container type="box">22</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref243">
             <did>
               <container type="folder">7</container>
               <unittitle>Rivers and Estuaries Center on the Hudson</unittitle>
@@ -1958,7 +1958,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref244" level="subseries">
           <did>
             <unitid>1.9</unitid>
             <unittitle>Subseries 1.9: Iroquois Gas Transmission System</unittitle>
@@ -1974,63 +1974,63 @@
           <arrangement>
             <p>Alphabetically and by Subject</p>
           </arrangement>
-          <c03>
+          <c03 id="ref245">
             <did>
               <container type="folder">1</container>
               <unittitle>Public Service Committee Session, August 10, 1988</unittitle>
               <container type="box">23</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref246">
             <did>
               <container type="folder">2</container>
               <unittitle>Public Service Committee Session, March 8, 1989</unittitle>
               <container type="box">23</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref247">
             <did>
               <container type="folder">3</container>
               <unittitle>Public Service Committee Hearings, December 12, 1989</unittitle>
               <container type="box">23</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref248">
             <did>
               <container type="folder">4</container>
               <unittitle>Public Service Committee Hearings, November 1990-Sept. 1991</unittitle>
               <container type="box">23</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref249">
             <did>
               <container type="folder">5</container>
               <unittitle>Public Service Committee Hearings, October 24, 1990</unittitle>
               <container type="box">23</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref250">
             <did>
               <container type="folder">6</container>
               <unittitle>Prepared Testimony of John. J. Mavretich</unittitle>
               <container type="box">23</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref251">
             <did>
               <container type="folder">7</container>
               <unittitle>Informational Packets and Pamphlets</unittitle>
               <container type="box">23</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref252">
             <did>
               <container type="folder">8</container>
               <unittitle>Misc. Newspaper Clippings</unittitle>
               <container type="box">23</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref253">
             <did>
               <container type="folder">9</container>
               <unittitle>Recommended Decision by the Administrative Law Judges Thomas
@@ -2038,7 +2038,7 @@
               <container type="box">23</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref254">
             <did>
               <container type="folder">10</container>
               <unittitle>Opinion No. 89-42, Iroquois as Transmission System</unittitle>
@@ -2046,7 +2046,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref255" level="subseries">
           <did>
             <unitid>1.10</unitid>
             <unittitle>Subseries 1.10: Legislative Acts</unittitle>
@@ -2061,49 +2061,49 @@
           <arrangement>
             <p>Alphabetically and by Subjec</p>
           </arrangement>
-          <c03>
+          <c03 id="ref256">
             <did>
               <container type="folder">1</container>
               <unittitle>Bottle Bill</unittitle>
               <container type="box">24</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref257">
             <did>
               <container type="folder">2</container>
               <unittitle>Environmental Bond Act</unittitle>
               <container type="box">24</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref258">
             <did>
               <container type="folder">3</container>
               <unittitle>Environmental Quality Act</unittitle>
               <container type="box">24</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref259">
             <did>
               <container type="folder">4</container>
               <unittitle>Johnson Wallop Bill</unittitle>
               <container type="box">24</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref260">
             <did>
               <container type="folder">5</container>
               <unittitle>NYEQ Bond Act</unittitle>
               <container type="box">24</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref261">
             <did>
               <container type="folder">6</container>
               <unittitle>Price Anderson Act</unittitle>
               <container type="box">24</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref262">
             <did>
               <container type="folder">7</container>
               <unittitle>WRAP Act</unittitle>
@@ -2111,7 +2111,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref263" level="subseries">
           <did>
             <unitid>1.11</unitid>
             <unittitle>Subseries 1.11: Nuclear Power Plants</unittitle>
@@ -2127,98 +2127,98 @@
           <arrangement>
             <p>Alphabetically and by Subject</p>
           </arrangement>
-          <c03>
+          <c03 id="ref264">
             <did>
               <container type="folder">1</container>
               <unittitle>Decommissioning</unittitle>
               <container type="box">25</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref265">
             <did>
               <container type="folder">2</container>
               <unittitle>Nine Mile Island III</unittitle>
               <container type="box">25</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref266">
             <did>
               <container type="folder">3</container>
               <unittitle>Nine Mile Island, comments by Charles Komanoff</unittitle>
               <container type="box">25</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref267">
             <did>
               <container type="folder">4</container>
               <unittitle>Public Service Commission, News Releases on Nine Mile</unittitle>
               <container type="box">25</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref268">
             <did>
               <container type="folder">5</container>
               <unittitle>New York Public Interest Research Group</unittitle>
               <container type="box">25</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref269">
             <did>
               <container type="folder">6</container>
               <unittitle>Indian Point, Newspapers and clippings</unittitle>
               <container type="box">25</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref270">
             <did>
               <container type="folder">7</container>
               <unittitle>Indian Point, Correspondence</unittitle>
               <container type="box">25</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref271">
             <did>
               <container type="folder">8</container>
               <unittitle>Indian Point, General Information</unittitle>
               <container type="box">25</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref272">
             <did>
               <container type="folder">9</container>
               <unittitle>Chernobyl, News releases and correspondence</unittitle>
               <container type="box">25</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref273">
             <did>
               <container type="folder">10</container>
               <unittitle>Chernobyl, Printed Material</unittitle>
               <container type="box">25</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref274">
             <did>
               <container type="folder">11</container>
               <unittitle>West Valley</unittitle>
               <container type="box">25</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref275">
             <did>
               <container type="folder">12</container>
               <unittitle>Shoreham</unittitle>
               <container type="box">25</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref276">
             <did>
               <container type="folder">13</container>
               <unittitle>Shoreham, Newspaper clippings</unittitle>
               <container type="box">25</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref277">
             <did>
               <container type="folder">14</container>
               <unittitle>Summary of Application for State and Federal Permits to build an
@@ -2227,7 +2227,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref278" level="subseries">
           <did>
             <unitid>1.12</unitid>
             <unittitle>Subseries 1.12: Nuclear Energy</unittitle>
@@ -2245,70 +2245,70 @@
           <arrangement>
             <p>Alphabetically and by Subject</p>
           </arrangement>
-          <c03>
+          <c03 id="ref279">
             <did>
               <container type="folder">1</container>
               <unittitle>Nuclear Power, Information Pamphlets</unittitle>
               <container type="box">26</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref280">
             <did>
               <container type="folder">2</container>
               <unittitle>Nuclear Waste Repository</unittitle>
               <container type="box">26</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref281">
             <did>
               <container type="folder">3</container>
               <unittitle>Medical Implications of Nuclear Power</unittitle>
               <container type="box">26</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref282">
             <did>
               <container type="folder">4</container>
               <unittitle>Nuclear Waste Transportation</unittitle>
               <container type="box">26</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref283">
             <did>
               <container type="folder">5</container>
               <unittitle>Nuclear Safety, Newspaper Clippings</unittitle>
               <container type="box">26</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref284">
             <did>
               <container type="folder">6</container>
               <unittitle>Low Level Nuclear Waste, Newspaper Clippings</unittitle>
               <container type="box">26</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref285">
             <did>
               <container type="folder">1</container>
               <unittitle>Nuclear Free Zones</unittitle>
               <container type="box">27</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref286">
             <did>
               <container type="folder">2</container>
               <unittitle>Nuclear Weapon Freeze</unittitle>
               <container type="box">27</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref287">
             <did>
               <container type="folder">3</container>
               <unittitle>Nuclear Weapons and Nuclear War</unittitle>
               <container type="box">27</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref288">
             <did>
               <container type="folder">4</container>
               <unittitle>Nuclear Test Ban</unittitle>
@@ -2316,7 +2316,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref289" level="subseries">
           <did>
             <unitid>1.13</unitid>
             <unittitle>Subseries 1.13: Power Sources / Renewable Energy</unittitle>
@@ -2332,133 +2332,133 @@
           <arrangement>
             <p>Alphabetically and by Subject</p>
           </arrangement>
-          <c03>
+          <c03 id="ref290">
             <did>
               <container type="folder">1</container>
               <unittitle>Alternative / Appropriate Technologies</unittitle>
               <container type="box">28</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref291">
             <did>
               <container type="folder">2</container>
               <unittitle>Coal</unittitle>
               <container type="box">28</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref292">
             <did>
               <container type="folder">3</container>
               <unittitle>Coal Conversion</unittitle>
               <container type="box">28</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref293">
             <did>
               <container type="folder">4</container>
               <unittitle>Electric Cars</unittitle>
               <container type="box">28</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref294">
             <did>
               <container type="folder">5</container>
               <unittitle>Gasohol</unittitle>
               <container type="box">28</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref295">
             <did>
               <container type="folder">6</container>
               <unittitle>Hydroelectric Power in New York</unittitle>
               <container type="box">28</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref296">
             <did>
               <container type="folder">7</container>
               <unittitle>Joseph Newman Machine</unittitle>
               <container type="box">28</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref297">
             <did>
               <container type="folder">8</container>
               <unittitle>Local Solar Power</unittitle>
               <container type="box">28</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref298">
             <did>
               <container type="folder">9</container>
               <unittitle>Natural Gas</unittitle>
               <container type="box">28</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref299">
             <did>
               <container type="folder">10</container>
               <unittitle>Ocean Thermal Power</unittitle>
               <container type="box">28</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref300">
             <did>
               <container type="folder">11</container>
               <unittitle>New York State Energy</unittitle>
               <container type="box">28</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref301">
             <did>
               <container type="folder">1</container>
               <unittitle>Quebec Hydroelectric</unittitle>
               <container type="box">29</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref302">
             <did>
               <container type="folder">2</container>
               <unittitle>Quebec Hydro-connection</unittitle>
               <container type="box">29</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref303">
             <did>
               <container type="folder">3</container>
               <unittitle>Renewable Energy</unittitle>
               <container type="box">29</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref304">
             <did>
               <container type="folder">4</container>
               <unittitle>Solar Power, General Information</unittitle>
               <container type="box">29</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref305">
             <did>
               <container type="folder">5</container>
               <unittitle>Solar Power, Political</unittitle>
               <container type="box">29</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref306">
             <did>
               <container type="folder">6</container>
               <unittitle>Solar Powered Satellites</unittitle>
               <container type="box">29</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref307">
             <did>
               <container type="folder">7</container>
               <unittitle>Wind</unittitle>
               <container type="box">29</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref308">
             <did>
               <container type="folder">8</container>
               <unittitle>Wood</unittitle>
@@ -2466,7 +2466,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref309" level="subseries">
           <did>
             <unitid>1.14</unitid>
             <unittitle>Subseries 1.14: Prattsville</unittitle>
@@ -2481,63 +2481,63 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03>
+          <c03 id="ref310">
             <did>
               <container type="folder">1</container>
               <unittitle>Prattsville, General Information</unittitle>
               <container type="box">30</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref311">
             <did>
               <container type="folder">2</container>
               <unittitle>Prattsville News Items</unittitle>
               <container type="box">30</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref312">
             <did>
               <container type="folder">3</container>
               <unittitle>Correspondence with Congress</unittitle>
               <container type="box">30</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref313">
             <did>
               <container type="folder">4</container>
               <unittitle>Misc. Handwritten Correspondence</unittitle>
               <container type="box">30</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref314">
             <did>
               <container type="folder">5</container>
               <unittitle>Misc. Typed Correspondence</unittitle>
               <container type="box">30</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref315">
             <did>
               <container type="folder">6</container>
               <unittitle>Newspaper clippings</unittitle>
               <container type="box">30</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref316">
             <did>
               <container type="folder">7</container>
               <unittitle>New York State Energy Office, Correspondence and Testimony</unittitle>
               <container type="box">30</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref317">
             <did>
               <container type="folder">8</container>
               <unittitle>Federal Energy Regulatory Commission, Correspondence</unittitle>
               <container type="box">30</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref318">
             <did>
               <container type="folder">9</container>
               <unittitle>Federal Energy Regulatory Commission, Briefs</unittitle>
@@ -2545,7 +2545,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref319" level="subseries">
           <did>
             <unitid>1.15</unitid>
             <unittitle>Subseries 1.15: Public Service Commission, Misc. Sessions</unittitle>
@@ -2559,49 +2559,49 @@
           <arrangement>
             <p>Chronological</p>
           </arrangement>
-          <c03>
+          <c03 id="ref320">
             <did>
               <container type="folder">1</container>
               <unittitle>Session, June 7, 1982</unittitle>
               <container type="box">31</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref321">
             <did>
               <container type="folder">2</container>
               <unittitle>Session, May 3<![CDATA[&amp;]]>11, 1983</unittitle>
               <container type="box">31</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref322">
             <did>
               <container type="folder">3</container>
               <unittitle>Session, April 9, 1986</unittitle>
               <container type="box">31</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref323">
             <did>
               <container type="folder">4</container>
               <unittitle>Session, April 17, 1991</unittitle>
               <container type="box">31</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref324">
             <did>
               <container type="folder">5</container>
               <unittitle>Session, April 20, 1992</unittitle>
               <container type="box">31</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref325">
             <did>
               <container type="folder">6</container>
               <unittitle>Session, 1995 Demand Side Management Plan</unittitle>
               <container type="box">31</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref326">
             <did>
               <container type="folder">7</container>
               <unittitle>Session, February 20, 1992</unittitle>
@@ -2609,7 +2609,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref327" level="subseries">
           <did>
             <unitid>1.16</unitid>
             <unittitle>Subseries 1.16: Recycling / Resource Recovery</unittitle>
@@ -2624,56 +2624,56 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03>
+          <c03 id="ref328">
             <did>
               <container type="folder">1</container>
               <unittitle>Biodegradable Plastics, Information Pamphlets</unittitle>
               <container type="box">32</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref329">
             <did>
               <container type="folder">2</container>
               <unittitle>Meeting the Challenges of Recycling</unittitle>
               <container type="box">32</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref330">
             <did>
               <container type="folder">3</container>
               <unittitle>Recycled Products Guide</unittitle>
               <container type="box">32</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref331">
             <did>
               <container type="folder">4</container>
               <unittitle>Resource Recovery in Ulster County</unittitle>
               <container type="box">32</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref332">
             <did>
               <container type="folder">5</container>
               <unittitle>Local Recycling</unittitle>
               <container type="box">32</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref333">
             <did>
               <container type="folder">6</container>
               <unittitle>Recycling, General Information</unittitle>
               <container type="box">32</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref334">
             <did>
               <container type="folder">7</container>
               <unittitle>Resource Recovery</unittitle>
               <container type="box">32</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref335">
             <did>
               <container type="folder">8</container>
               <unittitle>Newspaper Articles, Magazine Article on Recycling</unittitle>
@@ -2682,7 +2682,7 @@
           </c03>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref336" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2. Printed Material</unittitle>
@@ -2699,7 +2699,7 @@
         <arrangement>
           <p>Alphabetically and Chronologically</p>
         </arrangement>
-        <c02 level="subseries">
+        <c02 id="ref337" level="subseries">
           <did>
             <unitid>2.1</unitid>
             <unittitle>Subseries 2.1: Hudson Valley GREEN Times</unittitle>
@@ -2714,154 +2714,154 @@
           <arrangement>
             <p>Chronological</p>
           </arrangement>
-          <c03>
+          <c03 id="ref338">
             <did>
               <container type="folder">1</container>
               <unittitle>Volume 1: No. 1-6</unittitle>
               <container type="box">33</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref339">
             <did>
               <container type="folder">2</container>
               <unittitle>Volume 2: No. 1-6</unittitle>
               <container type="box">33</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref340">
             <did>
               <container type="folder">3</container>
               <unittitle>Volume 3: No. 1-6</unittitle>
               <container type="box">33</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref341">
             <did>
               <container type="folder">4</container>
               <unittitle>Volume 4: No. 1-6</unittitle>
               <container type="box">33</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref342">
             <did>
               <container type="folder">5</container>
               <unittitle>Volume 5: No. 1-4</unittitle>
               <container type="box">33</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref343">
             <did>
               <container type="folder">6</container>
               <unittitle>Volume 6: No. 1-5</unittitle>
               <container type="box">33</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref344">
             <did>
               <container type="folder">7</container>
               <unittitle>olume 7: No. 1-5</unittitle>
               <container type="box">33</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref345">
             <did>
               <container type="folder">8</container>
               <unittitle>Volume 8: No. 1-5</unittitle>
               <container type="box">33</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref346">
             <did>
               <container type="folder">9</container>
               <unittitle>Volume 9: No. 1-6</unittitle>
               <container type="box">33</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref347">
             <did>
               <container type="folder">1</container>
               <unittitle>Volume 10: No. 1-6</unittitle>
               <container type="box">34</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref348">
             <did>
               <container type="folder">2</container>
               <unittitle>Volume 11: No. 1-6</unittitle>
               <container type="box">34</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref349">
             <did>
               <container type="folder">3</container>
               <unittitle>Volume 12: No. 1-4</unittitle>
               <container type="box">34</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref350">
             <did>
               <container type="folder">4</container>
               <unittitle>Volume 13: No. 1-3</unittitle>
               <container type="box">34</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref351">
             <did>
               <container type="folder">5</container>
               <unittitle>Volume 14: No. 1-4</unittitle>
               <container type="box">34</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref352">
             <did>
               <container type="folder">6</container>
               <unittitle>Volume 15: No. 1-3</unittitle>
               <container type="box">34</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref353">
             <did>
               <container type="folder">7</container>
               <unittitle>Volume 16: No. 1-4</unittitle>
               <container type="box">34</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref354">
             <did>
               <container type="folder">8</container>
               <unittitle>Volume 17: No. 1-3</unittitle>
               <container type="box">34</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref355">
             <did>
               <container type="folder">9</container>
               <unittitle>Volume 18: No. 1</unittitle>
               <container type="box">34</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref356">
             <did>
               <container type="folder">10</container>
               <unittitle>Volume 19: No. Spring 1999, Winter 1999</unittitle>
               <container type="box">34</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref357">
             <did>
               <container type="folder">11</container>
               <unittitle>Volume 20: Spring, Summer, Fall 2000</unittitle>
               <container type="box">34</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref358">
             <did>
               <container type="folder">12</container>
               <unittitle>Volume 21: Spring, Summer 2001</unittitle>
               <container type="box">34</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref359">
             <did>
               <container type="folder">13</container>
               <unittitle>Volume 22: No. 1-3</unittitle>
@@ -2869,7 +2869,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref360" level="subseries">
           <did>
             <unitid>2.2</unitid>
             <unittitle>Subseries 2.2: 765 Hotline</unittitle>
@@ -2880,28 +2880,28 @@
           <scopecontent>
             <p>Series contains Volume 1 - Volume 4</p>
           </scopecontent>
-          <c03>
+          <c03 id="ref361">
             <did>
               <container type="folder">1</container>
               <unittitle>Volume 1: No. 1-4</unittitle>
               <container type="box">35</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref362">
             <did>
               <container type="folder">2</container>
               <unittitle>Volume 2: No. 1-6</unittitle>
               <container type="box">35</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref363">
             <did>
               <container type="folder">3</container>
               <unittitle>Volume 3: No. 1-8</unittitle>
               <container type="box">35</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref364">
             <did>
               <container type="folder">4</container>
               <unittitle>Volume 4: No. 1-7</unittitle>
@@ -2909,7 +2909,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref365" level="subseries">
           <did>
             <unitid>2.3</unitid>
             <unittitle>Subseries 2.3: Environmental Organization Newspapers/Newsletters</unittitle>
@@ -2923,861 +2923,861 @@
           <arrangement>
             <p>Alphabetical</p>
           </arrangement>
-          <c03>
+          <c03 id="ref366">
             <did>
               <container type="folder">1</container>
               <unittitle>Adirondack</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref367">
             <did>
               <container type="folder">2</container>
               <unittitle>Albany Green Coalition</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref368">
             <did>
               <container type="folder">3</container>
               <unittitle>Albany Report</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref369">
             <did>
               <container type="folder">4</container>
               <unittitle>Allegany</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref370">
             <did>
               <container type="folder">5</container>
               <unittitle>Atoms and Waste</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref371">
             <did>
               <container type="folder">6</container>
               <unittitle>Barometer</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref372">
             <did>
               <container type="folder">7</container>
               <unittitle>Between the Issues</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref373">
             <did>
               <container type="folder">8</container>
               <unittitle>Big Mountain</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref374">
             <did>
               <container type="folder">9</container>
               <unittitle>Black Hills Alliance</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref375">
             <did>
               <container type="folder">10</container>
               <unittitle>BLEC News</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref376">
             <did>
               <container type="folder">11</container>
               <unittitle>Broadside</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref377">
             <did>
               <container type="folder">12</container>
               <unittitle>Capital District Anti-Nuclear Alliance</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref378">
             <did>
               <container type="folder">13</container>
               <unittitle>Carrying Capacity Network</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref379">
             <did>
               <container type="folder">14</container>
               <unittitle>Citizen’s Clearing House for Hazardous Wastes, Inc</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref380">
             <did>
               <container type="folder">15</container>
               <unittitle>Citizen’s Energy Council</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref381">
             <did>
               <container type="folder">16</container>
               <unittitle>Center for Science in the Public Interest</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref382">
             <did>
               <container type="folder">17</container>
               <unittitle>Clearwater Navigator</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref383">
             <did>
               <container type="folder">18</container>
               <unittitle>Coastlines</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref384">
             <did>
               <container type="folder">19</container>
               <unittitle>Concerned Citizens for Safe Energy</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref385">
             <did>
               <container type="folder">20</container>
               <unittitle>Concerned Citizens of the Mid Hudson Area</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref386">
             <did>
               <container type="folder">21</container>
               <unittitle>Connecticut Directory of Environmental Organizations</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref387">
             <did>
               <container type="folder">22</container>
               <unittitle>Cornell University News, February 1991-November 1991</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref388">
             <did>
               <container type="folder">23</container>
               <unittitle>Cornell University News, February 1992-December 1993</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref389">
             <did>
               <container type="folder">24</container>
               <unittitle>Critical Mass Energy Bulletin</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref390">
             <did>
               <container type="folder">25</container>
               <unittitle>Current</unittitle>
               <container type="box">36</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref391">
             <did>
               <container type="folder">1</container>
               <unittitle>Decentralize</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref392">
             <did>
               <container type="folder">2</container>
               <unittitle>Del-Aware Unlimited</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref393">
             <did>
               <container type="folder">3</container>
               <unittitle>Don’t Waste New York</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref394">
             <did>
               <container type="folder">4</container>
               <unittitle>Dutchess County Resource Recovery News</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref395">
             <did>
               <container type="folder">5</container>
               <unittitle>Dutchess Land Conservancy News</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref396">
             <did>
               <container type="folder">6</container>
               <unittitle>Dutchess Planner</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref397">
             <did>
               <container type="folder">7</container>
               <unittitle>E-Notes</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref398">
             <did>
               <container type="folder">8</container>
               <unittitle>Earthwatch</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref399">
             <did>
               <container type="folder">9</container>
               <unittitle>Earthkeeping News</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref400">
             <did>
               <container type="folder">10</container>
               <unittitle>Energy Conservation Bulletin</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref401">
             <did>
               <container type="folder">11</container>
               <unittitle>Environmental Life Letter</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref402">
             <did>
               <container type="folder">12</container>
               <unittitle>Environmental Planning Lobby</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref403">
             <did>
               <container type="folder">13</container>
               <unittitle>Environmental Voters Guide</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref404">
             <did>
               <container type="folder">14</container>
               <unittitle>Exposure</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref405">
             <did>
               <container type="folder">15</container>
               <unittitle>Fall Out Forum</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref406">
             <did>
               <container type="folder">16</container>
               <unittitle>Ferry Tails</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref407">
             <did>
               <container type="folder">17</container>
               <unittitle>Focus on Pesticides</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref408">
             <did>
               <container type="folder">18</container>
               <unittitle>Forest Voice</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref409">
             <did>
               <container type="folder">19</container>
               <unittitle>Friends Committee on National Legislation</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref410">
             <did>
               <container type="folder">20</container>
               <unittitle>From the Ground Up</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref411">
             <did>
               <container type="folder">21</container>
               <unittitle>Groundswell</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref412">
             <did>
               <container type="folder">22</container>
               <unittitle>Green Keeping</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref413">
             <did>
               <container type="folder">23</container>
               <unittitle>Green Letter</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref414">
             <did>
               <container type="folder">24</container>
               <unittitle>Green Lines</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref415">
             <did>
               <container type="folder">25</container>
               <unittitle>Green Peace Chronicles</unittitle>
               <container type="box">37</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref416">
             <did>
               <container type="folder">1</container>
               <unittitle>Home Grown</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref417">
             <did>
               <container type="folder">2</container>
               <unittitle>Housatonic</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref418">
             <did>
               <container type="folder">3</container>
               <unittitle>Hudson River Heritage</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref419">
             <did>
               <container type="folder">4</container>
               <unittitle>Hudsonia</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref420">
             <did>
               <container type="folder">5</container>
               <unittitle>Hudson Valley Federation</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref421">
             <did>
               <container type="folder">6</container>
               <unittitle>IES Newsletter</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref422">
             <did>
               <container type="folder">7</container>
               <unittitle>Industrial Materials Recycling Program</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref423">
             <did>
               <container type="folder">8</container>
               <unittitle>Institute For Local Self Reliance</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref424">
             <did>
               <container type="folder">9</container>
               <unittitle>Institute for Ecosystem Studies</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref425">
             <did>
               <container type="folder">10</container>
               <unittitle>Mid Hudson Renewable Energy</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref426">
             <did>
               <container type="folder">11</container>
               <unittitle>Modern Times</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref427">
             <did>
               <container type="folder">12</container>
               <unittitle>National Audubon Society, Expedition Institute</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref428">
             <did>
               <container type="folder">13</container>
               <unittitle>National Directory of United States Energy Periodicals</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref429">
             <did>
               <container type="folder">14</container>
               <unittitle>New Connections</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref430">
             <did>
               <container type="folder">15</container>
               <unittitle>New Options</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref431">
             <did>
               <container type="folder">16</container>
               <unittitle>New York Coalition for Alternatives to Pesticides</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref432">
             <did>
               <container type="folder">17</container>
               <unittitle>New York Environmental News</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref433">
             <did>
               <container type="folder">18</container>
               <unittitle>N.Y.S. Coalition for Local Self Reliance</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref434">
             <did>
               <container type="folder">19</container>
               <unittitle>New York State Department of Environmental Concern</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref435">
             <did>
               <container type="folder">20</container>
               <unittitle>North West Corer Coalition for Nuclear Disarmament</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref436">
             <did>
               <container type="folder">21</container>
               <unittitle>Northern Sun</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref437">
             <did>
               <container type="folder">22</container>
               <unittitle>Nuclear Lunch</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref438">
             <did>
               <container type="folder">23</container>
               <unittitle>Nuclear Power Primer</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref439">
             <did>
               <container type="folder">24</container>
               <unittitle>Nucleus</unittitle>
               <container type="box">38</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref440">
             <did>
               <container type="folder">1</container>
               <unittitle>On the Water</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref441">
             <did>
               <container type="folder">2</container>
               <unittitle>Organic Farming</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref442">
             <did>
               <container type="folder">3</container>
               <unittitle>Pesticides and You</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref443">
             <did>
               <container type="folder">4</container>
               <unittitle>Photo Green News</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref444">
             <did>
               <container type="folder">5</container>
               <unittitle>Planetary Association for Clean Energy</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref445">
             <did>
               <container type="folder">6</container>
               <unittitle>Ploughshares Monitor</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref446">
             <did>
               <container type="folder">7</container>
               <unittitle>Power Line</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref447">
             <did>
               <container type="folder">8</container>
               <unittitle>Power Politics</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref448">
             <did>
               <container type="folder">9</container>
               <unittitle>Prevent</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref449">
             <did>
               <container type="folder">10</container>
               <unittitle>Pulp News</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref450">
             <did>
               <container type="folder">11</container>
               <unittitle>Radioactive Reading</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref451">
             <did>
               <container type="folder">12</container>
               <unittitle>RAIN Smoke Signals</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref452">
             <did>
               <container type="folder">13</container>
               <unittitle>ReNews Digest</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref453">
             <did>
               <container type="folder">14</container>
               <unittitle>REPP</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref454">
             <did>
               <container type="folder">15</container>
               <unittitle>River Valley Voice</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref455">
             <did>
               <container type="folder">16</container>
               <unittitle>Rural Advance</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref456">
             <did>
               <container type="folder">17</container>
               <unittitle>Safe Home Digest</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref457">
             <did>
               <container type="folder">18</container>
               <unittitle>cience Activities in Energy</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref458">
             <did>
               <container type="folder">19</container>
               <unittitle>Seedcorn’s SPROUTS</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref459">
             <did>
               <container type="folder">20</container>
               <unittitle>Scenic Hudson News</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref460">
             <did>
               <container type="folder">21</container>
               <unittitle>Shawangunk</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref461">
             <did>
               <container type="folder">22</container>
               <unittitle>SOC News</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref462">
             <did>
               <container type="folder">23</container>
               <unittitle>Solid Waste Action Paper</unittitle>
               <container type="box">39</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref463">
             <did>
               <container type="folder">1</container>
               <unittitle>The Adirondack Council</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref464">
             <did>
               <container type="folder">2</container>
               <unittitle>The Coalition Crier</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref465">
             <did>
               <container type="folder">3</container>
               <unittitle>The Community Plume</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref466">
             <did>
               <container type="folder">4</container>
               <unittitle>The Commuters Register</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref467">
             <did>
               <container type="folder">5</container>
               <unittitle>The Foghorn</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref468">
             <did>
               <container type="folder">6</container>
               <unittitle>The Folk Music Newsletter</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref469">
             <did>
               <container type="folder">7</container>
               <unittitle>The Journal of Responsible Mineral Development</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref470">
             <did>
               <container type="folder">8</container>
               <unittitle>The Minimal Newsletter</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref471">
             <did>
               <container type="folder">9</container>
               <unittitle>The Mobilizer</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref472">
             <did>
               <container type="folder">10</container>
               <unittitle>The New England Field Guide to Environmental Education</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref473">
             <did>
               <container type="folder">11</container>
               <unittitle>The Otter Observer</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref474">
             <did>
               <container type="folder">12</container>
               <unittitle>Toxics in your Community</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref475">
             <did>
               <container type="folder">13</container>
               <unittitle>Toxic Times</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref476">
             <did>
               <container type="folder">14</container>
               <unittitle>TRANET</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref477">
             <did>
               <container type="folder">15</container>
               <unittitle>Transportation Policy Project</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref478">
             <did>
               <container type="folder">16</container>
               <unittitle>Up River / Down River</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref479">
             <did>
               <container type="folder">17</container>
               <unittitle>View Point</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref480">
             <did>
               <container type="folder">18</container>
               <unittitle>Waste Paper</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref481">
             <did>
               <container type="folder">19</container>
               <unittitle>Waste Lines</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref482">
             <did>
               <container type="folder">20</container>
               <unittitle>Waterways</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref483">
             <did>
               <container type="folder">21</container>
               <unittitle>WESPAC</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref484">
             <did>
               <container type="folder">22</container>
               <unittitle>Westchester Environment</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref485">
             <did>
               <container type="folder">23</container>
               <unittitle>Wild Food Forums</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref486">
             <did>
               <container type="folder">24</container>
               <unittitle>World Policy</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref487">
             <did>
               <container type="folder">25</container>
               <unittitle>WRL News</unittitle>
               <container type="box">40</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref488">
             <did>
               <container type="folder">26</container>
               <unittitle>Misc. Newspapers</unittitle>
@@ -3785,7 +3785,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref489" level="subseries">
           <did>
             <unitid>2.4</unitid>
             <unittitle>Subseries 2.4: News Paper Clippings</unittitle>
@@ -3800,77 +3800,77 @@
           <arrangement>
             <p>Chronological</p>
           </arrangement>
-          <c03>
+          <c03 id="ref490">
             <did>
               <container type="folder">1</container>
               <unittitle>Misc. Undated Newspaper Clippings (not bound)</unittitle>
               <container type="box">41</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref491">
             <did>
               <container type="folder">2</container>
               <unittitle>Misc. Newspaper Articles, 1978-1984 (not bound)</unittitle>
               <container type="box">41</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref492">
             <did>
               <container type="folder">3</container>
               <unittitle>Misc. Newspaper Articles, 1985 (not bound)</unittitle>
               <container type="box">41</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref493">
             <did>
               <container type="folder">4</container>
               <unittitle>Misc. Newspaper Articles, 1986 (not bound)</unittitle>
               <container type="box">41</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref494">
             <did>
               <container type="folder">5</container>
               <unittitle>Misc. Newspaper Articles, 1987 (not bound)</unittitle>
               <container type="box">41</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref495">
             <did>
               <container type="folder">6</container>
               <unittitle>Misc. Newspaper Articles, 1988 (not bound)</unittitle>
               <container type="box">41</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref496">
             <did>
               <container type="folder">7</container>
               <unittitle>Misc. Newspaper Articles, 1989-1990 (not bound)</unittitle>
               <container type="box">41</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref497">
             <did>
               <container type="folder">8</container>
               <unittitle>Misc. Newspaper Articles, 1991-1992 (not bound)</unittitle>
               <container type="box">41</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref498">
             <did>
               <container type="folder">9</container>
               <unittitle>Misc. Newspaper Articles, 1993 (not bound)</unittitle>
               <container type="box">41</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref499">
             <did>
               <container type="folder">10</container>
               <unittitle>Misc. Newspaper Articles, 1996-1997 (not bound)</unittitle>
               <container type="box">41</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref500">
             <did>
               <container type="folder">11</container>
               <unittitle>Copies of Misc. Newspaper Articles 1982-1986 (originals found in
@@ -3880,7 +3880,7 @@
           </c03>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref501" level="series">
         <did>
           <unitid>3</unitid>
           <unittitle>3. Government, State and Privately Funded Reports and
@@ -3898,7 +3898,7 @@
         <arrangement>
           <p>By subject</p>
         </arrangement>
-        <c02 level="subseries">
+        <c02 id="ref502" level="subseries">
           <did>
             <unitid>3.1</unitid>
             <unittitle>Subseries 3.1: Transportation</unittitle>
@@ -3910,7 +3910,7 @@
           <scopecontent>
             <p>Series contains Metropolitan Planning Organization plans and summaries</p>
           </scopecontent>
-          <c03>
+          <c03 id="ref503">
             <did>
               <container type="folder">1</container>
               <unittitle>Metropolitan Planning Organization (MPO) Transportation
@@ -3918,7 +3918,7 @@
               <container type="box">42</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref504">
             <did>
               <container type="folder">2</container>
               <unittitle>Metropolitan Planning Organization (MPO), Major Projects Summary
@@ -3926,7 +3926,7 @@
               <container type="box">42</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref505">
             <did>
               <container type="folder">3</container>
               <unittitle>Metropolitan Planning Organization (MPO), Major Projects Summary
@@ -3934,7 +3934,7 @@
               <container type="box">42</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref506">
             <did>
               <container type="folder">4</container>
               <unittitle>The Transportation Plan for the Hudson Valley</unittitle>
@@ -3942,7 +3942,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref507" level="subseries">
           <did>
             <unitid>3.2</unitid>
             <unittitle>Subseries 3.2: New York Power Pool Section 5-11 2</unittitle>
@@ -3953,21 +3953,21 @@
           <scopecontent>
             <p>Series contains New York Power Pool Volume 1-3</p>
           </scopecontent>
-          <c03>
+          <c03 id="ref508">
             <did>
               <container type="folder">1</container>
               <unittitle>1980 Volume 1</unittitle>
               <container type="box">43</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref509">
             <did>
               <container type="folder">2</container>
               <unittitle>1981 Volume 1</unittitle>
               <container type="box">43</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref510">
             <did>
               <container type="folder">3</container>
               <unittitle>1981 Volume 2,3</unittitle>
@@ -3975,7 +3975,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref511" level="subseries">
           <did>
             <unitid>3.3</unitid>
             <unittitle>Subseries 3.3: New York State Master Energy Plan</unittitle>
@@ -3986,14 +3986,14 @@
           <scopecontent>
             <p>Series contains New York State Master Energy Plan draft reports</p>
           </scopecontent>
-          <c03>
+          <c03 id="ref512">
             <did>
               <container type="folder">1</container>
               <unittitle>Draft Report, August 1983</unittitle>
               <container type="box">44</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref513">
             <did>
               <container type="folder">2</container>
               <unittitle>Draft Report, February 1994</unittitle>
@@ -4001,7 +4001,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref514" level="subseries">
           <did>
             <unitid>3.4</unitid>
             <unittitle>Subseries 3.4: Local Action</unittitle>
@@ -4015,56 +4015,56 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03>
+          <c03 id="ref515">
             <did>
               <container type="folder">1</container>
               <unittitle>Contact Directory 1985</unittitle>
               <container type="box">45</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref516">
             <did>
               <container type="folder">2</container>
               <unittitle>Building Greenways on the Hudson River Valley</unittitle>
               <container type="box">45</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref517">
             <did>
               <container type="folder">3</container>
               <unittitle>Great Swamp Conservation Plan</unittitle>
               <container type="box">45</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref518">
             <did>
               <container type="folder">4</container>
               <unittitle>Draft Study for a Hudson River Valley Greenway</unittitle>
               <container type="box">45</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref519">
             <did>
               <container type="folder">5</container>
               <unittitle>A Hudson River Valley Greenway</unittitle>
               <container type="box">45</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref520">
             <did>
               <container type="folder">6</container>
               <unittitle>A Research Program for the Hudson River Estuary</unittitle>
               <container type="box">45</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref521">
             <did>
               <container type="folder">7</container>
               <unittitle>Hudson River Estuary Management Plan, Executive Summary</unittitle>
               <container type="box">45</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref522">
             <did>
               <container type="folder">8</container>
               <unittitle>Hudson River Estuary Management Plan</unittitle>
@@ -4072,7 +4072,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref523" level="subseries">
           <did>
             <unitid>3.5</unitid>
             <unittitle>Subseries 3.5: Energy</unittitle>
@@ -4087,63 +4087,63 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03>
+          <c03 id="ref524">
             <did>
               <container type="folder">1</container>
               <unittitle>N.Y.S. Energy Plan Vol. 1</unittitle>
               <container type="box">46</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref525">
             <did>
               <container type="folder">2</container>
               <unittitle>N.Y. S. Energy Plan Vol. 2</unittitle>
               <container type="box">46</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref526">
             <did>
               <container type="folder">3</container>
               <unittitle>N.Y.S. Energy Plan Vol. 3</unittitle>
               <container type="box">46</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref527">
             <did>
               <container type="folder">1</container>
               <unittitle>A Review of Utility Expenses</unittitle>
               <container type="box">47</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref528">
             <did>
               <container type="folder">2</container>
               <unittitle>The Potential for Electricity Conservation</unittitle>
               <container type="box">47</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref529">
             <did>
               <container type="folder">3</container>
               <unittitle>Biological Effects of Power Line Fields</unittitle>
               <container type="box">47</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref530">
             <did>
               <container type="folder">4</container>
               <unittitle>Newspaper Articles, Correspondence</unittitle>
               <container type="box">47</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref531">
             <did>
               <container type="folder">5</container>
               <unittitle>Information Sheets, Reports</unittitle>
               <container type="box">47</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref532">
             <did>
               <container type="folder">6</container>
               <unittitle>Notice of Public Comment Hearings on the Draft State Energy Plan</unittitle>
@@ -4151,7 +4151,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref533" level="subseries">
           <did>
             <unitid>3.6</unitid>
             <unittitle>Subseries 3.6: Resource Recovery</unittitle>
@@ -4163,35 +4163,35 @@
             <p>Series contains pamphlets and reports written to educate the public on the need to
 							recycle</p>
           </scopecontent>
-          <c03>
+          <c03 id="ref534">
             <did>
               <container type="folder">1</container>
               <unittitle>Principles of Recycling</unittitle>
               <container type="box">48</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref535">
             <did>
               <container type="folder">2</container>
               <unittitle>Resource Recovery Revenue Bonds</unittitle>
               <container type="box">48</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref536">
             <did>
               <container type="folder">3</container>
               <unittitle>Organized Crime’s Involvement in the Waste Hauling Industry</unittitle>
               <container type="box">48</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref537">
             <did>
               <container type="folder">4</container>
               <unittitle>6 NYCRR Part 360, Waste Management Facilities Vol.1-2</unittitle>
               <container type="box">48</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref538">
             <did>
               <container type="folder">5</container>
               <unittitle>New York State Waste-to-Energy 1989-1990 Update</unittitle>
@@ -4199,7 +4199,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref539" level="subseries">
           <did>
             <unitid>3.7</unitid>
             <unittitle>Subseries 3.7: Hudson Valley</unittitle>
@@ -4210,28 +4210,28 @@
           <scopecontent>
             <p>Series contains reports and documents on environmental issues in the Hudson Valley</p>
           </scopecontent>
-          <c03>
+          <c03 id="ref540">
             <did>
               <container type="folder">1</container>
               <unittitle>Drought Operation of the Hudson River Pumping Plant Vol.1</unittitle>
               <container type="box">49</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref541">
             <did>
               <container type="folder">2</container>
               <unittitle>Drought Operation of the Hudson River Pumping Plant Vol.2</unittitle>
               <container type="box">49</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref542">
             <did>
               <container type="folder">3</container>
               <unittitle>Report on the Endangered Short Nose Sturgeon</unittitle>
               <container type="box">49</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref543">
             <did>
               <container type="folder">4</container>
               <unittitle>Hudson River PCB Dredging</unittitle>
@@ -4239,7 +4239,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref544" level="subseries">
           <did>
             <unitid>3.8</unitid>
             <unittitle>Subseries 3.8: Electricity/Fuel</unittitle>
@@ -4254,63 +4254,63 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03>
+          <c03 id="ref545">
             <did>
               <container type="folder">1</container>
               <unittitle>N.Y.S. Energy Demand Forecast, 1987</unittitle>
               <container type="box">50</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref546">
             <did>
               <container type="folder">2</container>
               <unittitle>Energy Assessment, 1987</unittitle>
               <container type="box">50</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref547">
             <did>
               <container type="folder">3</container>
               <unittitle>Electric Supply Assessment</unittitle>
               <container type="box">50</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref548">
             <did>
               <container type="folder">4</container>
               <unittitle>Natural Gas Supply Assessment, 1987</unittitle>
               <container type="box">50</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref549">
             <did>
               <container type="folder">5</container>
               <unittitle>Petroleum Supply Assessment, 1987</unittitle>
               <container type="box">50</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref550">
             <did>
               <container type="folder">6</container>
               <unittitle>State Energy Master Plan, 1980</unittitle>
               <container type="box">50</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref551">
             <did>
               <container type="folder">7</container>
               <unittitle>Energy Supply Options for NYS, 1985</unittitle>
               <container type="box">50</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref552">
             <did>
               <container type="folder">8</container>
               <unittitle>Final Environmental Impact Statement, 1980</unittitle>
               <container type="box">50</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref553">
             <did>
               <container type="folder">9</container>
               <unittitle>DEP- A Guide to Buying Water<![CDATA[&amp;]]>Energy Saving Products</unittitle>
@@ -4318,7 +4318,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref554" level="subseries">
           <did>
             <unitid>3.9</unitid>
             <unittitle>Subseries 3.9: DEC Publications</unittitle>
@@ -4333,14 +4333,14 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03>
+          <c03 id="ref555">
             <did>
               <container type="folder">1</container>
               <unittitle>Draft Environmental Impact Statement</unittitle>
               <container type="box">51</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref556">
             <did>
               <container type="folder">2</container>
               <unittitle>Final Environmental Impact Statement and Responsiveness
@@ -4348,7 +4348,7 @@
               <container type="box">51</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref557">
             <did>
               <container type="folder">3</container>
               <unittitle>Appendix A to the Final Environmental Impact
@@ -4356,7 +4356,7 @@
               <container type="box">51</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref558">
             <did>
               <container type="folder">4</container>
               <unittitle>Appendix B To the Final Environmental Impact
@@ -4364,63 +4364,63 @@
               <container type="box">51</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref559">
             <did>
               <container type="folder">1</container>
               <unittitle>Hazardous Waste Facility Siting Plan</unittitle>
               <container type="box">52</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref560">
             <did>
               <container type="folder">2</container>
               <unittitle>6 NYCRR Part 360 Solid Waste Management Facilities</unittitle>
               <container type="box">52</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref561">
             <did>
               <container type="folder">3</container>
               <unittitle>Household Hazardous Waste Fact Sheets, October 1988</unittitle>
               <container type="box">52</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref562">
             <did>
               <container type="folder">4</container>
               <unittitle>Comprehensive Solid Waste Management Planning, February 1989</unittitle>
               <container type="box">52</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref563">
             <did>
               <container type="folder">5</container>
               <unittitle>Land Acquisition Program, 1990</unittitle>
               <container type="box">52</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref564">
             <did>
               <container type="folder">6</container>
               <unittitle>The Recycling Bulletin</unittitle>
               <container type="box">52</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref565">
             <did>
               <container type="folder">7</container>
               <unittitle>Mined Land Reclamation Program</unittitle>
               <container type="box">52</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref566">
             <did>
               <container type="folder">8</container>
               <unittitle>6 NYCRR Part 371 Identification and Listing of Hazardous Wastes</unittitle>
               <container type="box">52</container>
             </did>
           </c03>
-          <c03>
+          <c03 id="ref567">
             <did>
               <container type="folder">9</container>
               <unittitle>Freshwater Wetlands Permit Requirements Regulations</unittitle>
@@ -4429,7 +4429,7 @@
           </c03>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref568" level="series">
         <did>
           <unitid>4</unitid>
           <unittitle>4. Background materials and Business Files</unittitle>
@@ -4445,7 +4445,7 @@
         <arrangement>
           <p>By subject</p>
         </arrangement>
-        <c02 level="subseries">
+        <c02 id="ref569" level="subseries">
           <did>
             <unitid>4.1</unitid>
             <unittitle>Sub Series 4.1: Correspondence <![CDATA[&amp;]]> Board of
@@ -4462,7 +4462,7 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref570" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Hudson Valley Green Organizational Materials, Mission
@@ -4470,14 +4470,14 @@
               <container type="box">53</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref571" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Hudson Valley Green policy Statement</unittitle>
               <container type="box">53</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref572" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>List of Board of Directors / Board of Directors
@@ -4485,7 +4485,7 @@
               <container type="box">53</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref573" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Hudson Valley GREEN statement of By-Laws / Board
@@ -4493,7 +4493,7 @@
               <container type="box">53</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref574" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Agenda for Board Meetings, February 26, 1997, August 13,
@@ -4501,7 +4501,7 @@
               <container type="box">53</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref575" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Hudson Valley GREEN General Journal, Nov. and July
@@ -4509,49 +4509,49 @@
               <container type="box">53</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref576" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Grants and Fundraising, general info</unittitle>
               <container type="box">53</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref577" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Grants Submitted</unittitle>
               <container type="box">53</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref578" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Letters to the GREEN, 1984-1994</unittitle>
               <container type="box">53</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref579" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Correspondence Received, 1996-1997</unittitle>
               <container type="box">53</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref580" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>Correspondence Sent Out</unittitle>
               <container type="box">53</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref581" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>Letters of Support Sent Out to Other Groups</unittitle>
               <container type="box">53</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref582" level="file">
             <did>
               <container type="folder">13</container>
               <unittitle>Renewal Letters For Hudson Valley GREEN Subscriptions,
@@ -4559,14 +4559,14 @@
               <container type="box">53</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref583" level="file">
             <did>
               <container type="folder">14</container>
               <unittitle>Con-Ed Mailings</unittitle>
               <container type="box">53</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref584" level="file">
             <did>
               <container type="folder">15</container>
               <unittitle>GREEN Membership Info.</unittitle>
@@ -4574,7 +4574,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref585" level="subseries">
           <did>
             <unitid>4.2</unitid>
             <unittitle>Subseries 4.2: Planning Materials</unittitle>
@@ -4585,56 +4585,56 @@
           <scopecontent>
             <p>Series contains planning materials used in events organized by Hudson Valley GREEN; Projects and events organized and sponsored by Hudson Valley GREEN</p>
           </scopecontent>
-          <c03 level="file">
+          <c03 id="ref586" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Arm of the Sea, Fundraiser</unittitle>
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref587" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Concert Fundraiser, October 19, 1997</unittitle>
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref588" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Harvest Dinner, November 12, 1994</unittitle>
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref589" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Harvest Moon, Fundraiser, October 18, 1995</unittitle>
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref590" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>HVG Open House</unittitle>
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref591" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Promise and Betrayal, Fundraiser, April 15, 2000</unittitle>
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref592" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>UN Rally for Nuclear Disarmament, June 12</unittitle>
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref593" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>List of Politicians Involved in Environmental
@@ -4642,112 +4642,112 @@
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref594" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Letters From Representatives</unittitle>
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref595" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Letter from Green to Government Agencies</unittitle>
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref596" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>Environmental Action Recognition Award</unittitle>
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref597" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>Media Contacts</unittitle>
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref598" level="file">
             <did>
               <container type="folder">13</container>
               <unittitle>Book Reviews on Environmental Literature</unittitle>
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref599" level="file">
             <did>
               <container type="folder">14</container>
               <unittitle>Information on the Hudson Valley GREEN Website</unittitle>
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref600" level="file">
             <did>
               <container type="folder">15</container>
               <unittitle>Misc. Article for GREEN Times</unittitle>
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref601" level="file">
             <did>
               <container type="folder">16</container>
               <unittitle>Photos Used in Nuclear Campaign</unittitle>
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref602" level="file">
             <did>
               <container type="folder">17</container>
               <unittitle>Original Layouts for No Nucs Campaign</unittitle>
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref603" level="file">
             <did>
               <container type="folder">18</container>
               <unittitle>Flyers used for GREEN Events</unittitle>
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref604" level="file">
             <did>
               <container type="folder">19</container>
               <unittitle>Small, Medium, and Large Nuclear Graphics</unittitle>
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref605" level="file">
             <did>
               <container type="folder">20</container>
               <unittitle>Logo Ideas, Rough Sketches</unittitle>
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref606" level="file">
             <did>
               <container type="folder">21</container>
               <unittitle>Original Layouts for Green Flyers (Legal File)</unittitle>
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref607" level="file">
             <did>
               <container type="folder">22</container>
               <unittitle>Original Nuclear Graphics (Legal File)</unittitle>
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref608" level="file">
             <did>
               <container type="folder">23</container>
               <unittitle>Misc. GREEN Photos</unittitle>
               <container type="box">54</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref609" level="file">
             <did>
               <container type="folder">24</container>
               <unittitle>Black and White Photo of the Hudson River from Bear Mountain
@@ -4756,7 +4756,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref610" level="subseries">
           <did>
             <unitid>4.3</unitid>
             <unittitle>Subseries 4.3: GREEN Projects</unittitle>
@@ -4771,147 +4771,147 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref611" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Cars</unittitle>
               <container type="box">55</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref612" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Citizen Suit Bill</unittitle>
               <container type="box">55</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref613" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Clearwater Sail</unittitle>
               <container type="box">55</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref614" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Coal Port, Greene County, Newspaper Clippings</unittitle>
               <container type="box">55</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref615" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Coal Port, Green County</unittitle>
               <container type="box">55</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref616" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Critical Environmental Area Proposals</unittitle>
               <container type="box">55</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref617" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Earthday</unittitle>
               <container type="box">55</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref618" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Fast Track</unittitle>
               <container type="box">55</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref619" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Food Irradiation</unittitle>
               <container type="box">55</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref620" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Friends of Van Talmage</unittitle>
               <container type="box">55</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref621" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>Friends of Van Talmage, Campaign notes</unittitle>
               <container type="box">55</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref622" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>GREEN Conference</unittitle>
               <container type="box">55</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref623" level="file">
             <did>
               <container type="folder">13</container>
               <unittitle>Greenway Project</unittitle>
               <container type="box">55</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref624" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Hudson River Greenway</unittitle>
               <container type="box">56</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref625" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Landfill Policy</unittitle>
               <container type="box">56</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref626" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Lehigh Cement Plant</unittitle>
               <container type="box">56</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref627" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Mid Hudson at Risk</unittitle>
               <container type="box">56</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref628" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Open Space preservation</unittitle>
               <container type="box">56</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref629" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Protect Dutchess County</unittitle>
               <container type="box">56</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref630" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Red Hook Town Land File</unittitle>
               <container type="box">56</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref631" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Resources used for Green Times articles on
@@ -4919,49 +4919,49 @@
               <container type="box">56</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref632" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Schools</unittitle>
               <container type="box">56</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref633" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Stewart Airport</unittitle>
               <container type="box">56</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref634" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>PARC Europe Disposal</unittitle>
               <container type="box">56</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref635" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>Tour de Dump, Landfill fight</unittitle>
               <container type="box">56</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref636" level="file">
             <did>
               <container type="folder">13</container>
               <unittitle>Tour de Dump</unittitle>
               <container type="box">56</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref637" level="file">
             <did>
               <container type="folder">14</container>
               <unittitle>Transportation</unittitle>
               <container type="box">56</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref638" level="file">
             <did>
               <container type="folder">15</container>
               <unittitle>Wetlands</unittitle>
@@ -4969,7 +4969,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref639" level="subseries">
           <did>
             <unitid>4.4</unitid>
             <unittitle>Subseries 4.4: GREEN Environmental Education Materials</unittitle>
@@ -4977,49 +4977,49 @@
               <extent type="boxes">Box: 57</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref640" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Low Level Radioactive Waste</unittitle>
               <container type="box">57</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref641" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Water Education Materials</unittitle>
               <container type="box">57</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref642" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Pamphlets and handouts, various topics</unittitle>
               <container type="box">57</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref643" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Bumper Stickers</unittitle>
               <container type="box">57</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref644" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Fact sheets, originals</unittitle>
               <container type="box">57</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref645" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Posters</unittitle>
               <container type="box">57</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref646" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Center Hudson</unittitle>
@@ -5027,7 +5027,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref647" level="subseries">
           <did>
             <unitid>4.5</unitid>
             <unittitle>Subseries 4.5: Hudson Valley GREEN Board of Directors meeting minutes and Network meeting minutes</unittitle>
@@ -5043,98 +5043,98 @@
           <arrangement>
             <p>Chronological</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref648" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Misc. Board Minutes, 1981-1985</unittitle>
               <container type="box">58</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref649" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>GREEN Board Minutes, 1986</unittitle>
               <container type="box">58</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref650" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>GREEN Board Minutes, 1988</unittitle>
               <container type="box">58</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref651" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>GREEN Board Minutes, 1989</unittitle>
               <container type="box">58</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref652" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>GREEN Board Minutes, 1990</unittitle>
               <container type="box">58</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref653" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>GREEN Board Minutes, 1991</unittitle>
               <container type="box">58</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref654" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>GREEN Board Minutes, 1992</unittitle>
               <container type="box">58</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref655" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>GREEN Board Minutes, 1993</unittitle>
               <container type="box">58</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref656" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>GREEN Board Minutes, 1994</unittitle>
               <container type="box">58</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref657" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>GREEN Board Minutes, 1996</unittitle>
               <container type="box">58</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref658" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>Network Minutes, November 2, 1996</unittitle>
               <container type="box">58</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref659" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>Network Minutes, March 15, 1997</unittitle>
               <container type="box">58</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref660" level="file">
             <did>
               <container type="folder">13</container>
               <unittitle>Network Minutes, May 29, 1997</unittitle>
               <container type="box">58</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref661" level="file">
             <did>
               <container type="folder">14</container>
               <unittitle>Network Minutes, September 13, 1997</unittitle>
@@ -5143,7 +5143,7 @@
           </c03>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref662" level="series">
         <did>
           <unitid>5</unitid>
           <unittitle>5. Audio-Visual Arrangements</unittitle>
@@ -5159,7 +5159,7 @@
         <arrangement>
           <p>By subject</p>
         </arrangement>
-        <c02 level="subseries">
+        <c02 id="ref663" level="subseries">
           <did>
             <unitid>5.1</unitid>
             <unittitle>Subseries 5.1: DC Legislative and Red Hook Town Hall Meeting, and Nature
@@ -5173,84 +5173,84 @@
             <p>Series contains 35 mm slides of the DC Legislative and Red Hook Town Hall
 							Meetings, and Nature Slides</p>
           </scopecontent>
-          <c03 level="file">
+          <c03 id="ref664" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Red Hook Town Hall Meeting</unittitle>
               <container type="box">59</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref665" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Red Hook Town Hall meeting</unittitle>
               <container type="box">59</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref666" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Red Hook Town Hall meeting</unittitle>
               <container type="box">59</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref667" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Farm/ Orchard Pictures</unittitle>
               <container type="box">59</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref668" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Farm/Orchard Pictures</unittitle>
               <container type="box">59</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref669" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Farm/Orchard Pictures</unittitle>
               <container type="box">59</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref670" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Farm/Orchard Pictures</unittitle>
               <container type="box">59</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref671" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Clermont and Rive Pictures</unittitle>
               <container type="box">59</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref672" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Train tracks and landscape Pictures</unittitle>
               <container type="box">59</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref673" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Plant Pictures</unittitle>
               <container type="box">59</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref674" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>DC Legislative Meeting?</unittitle>
               <container type="box">59</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref675" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>DC Legislative Meeting?</unittitle>
@@ -5258,7 +5258,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref676" level="subseries">
           <did>
             <unitid>5.2</unitid>
             <unittitle>Subseries 5.2: Audio Tape</unittitle>
@@ -5269,7 +5269,7 @@
           <scopecontent>
             <p>Series contains ¼ reel of audio tape</p>
           </scopecontent>
-          <c03 level="file">
+          <c03 id="ref677" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Robert Redford PSA’s, “Alternatives” 29.5 sec, “Energy
@@ -5279,7 +5279,7 @@
           </c03>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref678" level="series">
         <did>
           <unitid>6</unitid>
           <unittitle>6. Archives Files</unittitle>
@@ -5295,147 +5295,147 @@
         <arrangement>
           <p>Chronological</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref679" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Volume 3 No.1-6</unittitle>
             <container type="box">61</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref680" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Volume 4 No. 1-6</unittitle>
             <container type="box">61</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref681" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Volume 5 No. 2-5</unittitle>
             <container type="box">61</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref682" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Volume 6 No.1-6</unittitle>
             <container type="box">61</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref683" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Volume 7 No. 1-5</unittitle>
             <container type="box">61</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref684" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Volume 8 No.1-5</unittitle>
             <container type="box">61</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref685" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Volume 9 No. 1-6</unittitle>
             <container type="box">61</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref686" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Volume 10 No.1-6</unittitle>
             <container type="box">61</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref687" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Volume 11 No.1-6</unittitle>
             <container type="box">61</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref688" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Volume 12 No. 1-4</unittitle>
             <container type="box">62</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref689" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Volume 14 No.1-4</unittitle>
             <container type="box">62</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref690" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Volume 15 No. 1-3</unittitle>
             <container type="box">62</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref691" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Volume 16 No.1-4</unittitle>
             <container type="box">62</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref692" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Volume 17 No.1-2</unittitle>
             <container type="box">62</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref693" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Volume 18 No.1-2</unittitle>
             <container type="box">62</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref694" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Volume 19 No1-2</unittitle>
             <container type="box">62</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref695" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Volume 20 No.1-3</unittitle>
             <container type="box">62</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref696" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Volume 21 No. 1-2</unittitle>
             <container type="box">62</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref697" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Volume 22 No. 1-3</unittitle>
             <container type="box">62</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref698" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Misc. Press Releases 1989-1993</unittitle>
             <container type="box">62</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref699" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Newspaper Clippings from Archive Binder (Originals)</unittitle>

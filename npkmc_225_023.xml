@@ -113,7 +113,7 @@
       <p>Collection is arranged into four series: 1) Time Tables of Reports and Interviews by John Tillman, 2) Original 16mm film (cores): WPIX, 3) Quarter Inch Audio News Reels, and 4) Record Industry Information</p>
     </arrangement>
     <dsc type="combined">
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. Time Tables of Reports and Interviews by John Tillman</unittitle>
@@ -123,7 +123,7 @@
             <extent type="boxes">Boxes: 1 - 2</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref2" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Details of the contribution of The John Tillman Collection to
@@ -132,7 +132,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref3" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Interview subjects</unittitle>
@@ -140,7 +140,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref4" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>‘On-The-Spot Coverage’- Reports and Interviews by John Tillman</unittitle>
@@ -148,7 +148,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref5" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>‘On-The-Spot Coverage’- Reports and Interviews by John Tillman</unittitle>
@@ -156,7 +156,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref6" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>‘On-The-Spot Coverage’- Reports and Interviews by John Tillman</unittitle>
@@ -164,7 +164,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref7" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>‘On-The-Spot Coverage’- Reports and Interviews by John Tillman</unittitle>
@@ -172,7 +172,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref8" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>‘On-The-Spot Coverage’- Reports and Interviews by John Tillman</unittitle>
@@ -180,7 +180,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref9" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>‘On-The-Spot Coverage’- Reports and Interviews by John Tillman</unittitle>
@@ -188,7 +188,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref10" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>‘On-The-Spot Coverage’- Reports and Interviews by John Tillman</unittitle>
@@ -196,7 +196,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref11" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>‘On-The-Spot Coverage’- Reports and Interviews by John Tillman</unittitle>
@@ -204,7 +204,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref12" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>‘On-The-Spot Coverage’- Reports and Interviews by John Tillman</unittitle>
@@ -212,7 +212,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref13" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>‘On-The-Spot Coverage’- Reports and Interviews by John Tillman</unittitle>
@@ -220,7 +220,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref14" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>‘On-The-Spot Coverage’- Reports and Interviews by John Tillman</unittitle>
@@ -228,7 +228,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref15" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>‘On-The-Spot Coverage’- Reports and Interviews by John Tillman</unittitle>
@@ -236,7 +236,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref16" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>‘On-The-Scene News Reporting’- Reports and Interviews by John
@@ -245,7 +245,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref17" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>‘On-The-Scene News Reporting’- Reports and Interviews by John
@@ -254,7 +254,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref18" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>‘On-The-Scene News Reporting’- Reports and Interviews by John
@@ -263,7 +263,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref19" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>‘On-The-Scene News Reporting’- Reports and Interviews by John
@@ -272,7 +272,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref20" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>‘On-The-Scene News Reporting’- Reports and Interviews by John
@@ -281,7 +281,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref21" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>‘On-The-Scene News Reporting’- Reports and Interviews by John
@@ -290,7 +290,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref22" level="file">
           <did>
             <container type="folder">21</container>
             <unittitle>‘On-The-Scene News Reporting’- Reports and Interviews by John
@@ -299,7 +299,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref23" level="file">
           <did>
             <container type="folder">22</container>
             <unittitle>‘On-The-Scene News Reporting’- Reports and Interviews by John
@@ -308,7 +308,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref24" level="file">
           <did>
             <container type="folder">23</container>
             <unittitle>‘On-The-Scene News Reporting’- Reports and Interviews by John
@@ -317,7 +317,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref25" level="file">
           <did>
             <container type="folder">24</container>
             <unittitle>‘On-The-Scene News Reporting’- Reports and Interviews by John
@@ -326,7 +326,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref26" level="file">
           <did>
             <container type="folder">25</container>
             <unittitle>‘On-The-Spot/ On-The-Scene News Reporting’- Reports and
@@ -335,7 +335,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref27" level="file">
           <did>
             <container type="folder">26</container>
             <unittitle>‘On-The-Scene News Reporting’- Reports and Interviews by John
@@ -344,7 +344,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref28" level="file">
           <did>
             <container type="folder">27</container>
             <unittitle>‘On-The-Scene News Reporting’- Reports and Interviews by John
@@ -353,7 +353,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref29" level="file">
           <did>
             <container type="folder">28</container>
             <unittitle>‘On-The-Scene News Reporting’- Reports and Interviews by John
@@ -362,7 +362,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref30" level="file">
           <did>
             <container type="folder">29</container>
             <unittitle>‘On-The-Scene News Reporting’- Reports and Interviews by John
@@ -371,7 +371,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref31" level="file">
           <did>
             <container type="folder">30</container>
             <unittitle>‘On-The-Scene News Reporting’- Reports and Interviews by John
@@ -380,7 +380,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref32" level="file">
           <did>
             <container type="folder">31</container>
             <unittitle>‘On-The-Spot Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -388,7 +388,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref33" level="file">
           <did>
             <container type="folder">32</container>
             <unittitle>‘On-The-Spot Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -396,7 +396,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref34" level="file">
           <did>
             <container type="folder">33</container>
             <unittitle>‘On-The-Spot Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -404,7 +404,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref35" level="file">
           <did>
             <container type="folder">34</container>
             <unittitle>‘On-The-Spot Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -412,7 +412,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref36" level="file">
           <did>
             <container type="folder">35</container>
             <unittitle>‘On-The-Spot Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -420,7 +420,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref37" level="file">
           <did>
             <container type="folder">36</container>
             <unittitle>‘On-The-Spot Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -428,7 +428,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref38" level="file">
           <did>
             <container type="folder">37</container>
             <unittitle>‘On-The-Spot Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -436,7 +436,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref39" level="file">
           <did>
             <container type="folder">38</container>
             <unittitle>‘On-The-Spot Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -444,7 +444,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref40" level="file">
           <did>
             <container type="folder">39</container>
             <unittitle>‘On-The-Spot Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -452,7 +452,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref41" level="file">
           <did>
             <container type="folder">40</container>
             <unittitle>‘On-The-Spot Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -460,7 +460,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref42" level="file">
           <did>
             <container type="folder">41</container>
             <unittitle>‘On-The-Spot Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -468,7 +468,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref43" level="file">
           <did>
             <container type="folder">42</container>
             <unittitle>‘On-The-Spot Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -476,7 +476,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref44" level="file">
           <did>
             <container type="folder">43</container>
             <unittitle>‘On-The-Spot Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -484,7 +484,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref45" level="file">
           <did>
             <container type="folder">44</container>
             <unittitle>‘On-The-Spot Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -492,7 +492,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref46" level="file">
           <did>
             <container type="folder">45</container>
             <unittitle>‘On-The-Spot Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -500,7 +500,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref47" level="file">
           <did>
             <container type="folder">46</container>
             <unittitle>‘On-The-Spot Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -508,7 +508,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref48" level="file">
           <did>
             <container type="folder">47</container>
             <unittitle>‘On-The-Spot Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -516,7 +516,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref49" level="file">
           <did>
             <container type="folder">48</container>
             <unittitle>‘On-The-Spot Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -524,7 +524,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref50" level="file">
           <did>
             <container type="folder">49</container>
             <unittitle>‘On-The-Scene Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -532,7 +532,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref51" level="file">
           <did>
             <container type="folder">50</container>
             <unittitle>‘On-The-Scene Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -540,7 +540,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref52" level="file">
           <did>
             <container type="folder">51</container>
             <unittitle>‘On-The-Scene Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -548,7 +548,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref53" level="file">
           <did>
             <container type="folder">52</container>
             <unittitle>‘On-The-Scene Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -556,7 +556,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref54" level="file">
           <did>
             <container type="folder">53</container>
             <unittitle>‘On-The-Scene Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -564,7 +564,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref55" level="file">
           <did>
             <container type="folder">54</container>
             <unittitle>‘On-The-Scene Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -572,7 +572,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref56" level="file">
           <did>
             <container type="folder">55</container>
             <unittitle>‘On-The-Scene Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -580,7 +580,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref57" level="file">
           <did>
             <container type="folder">56</container>
             <unittitle>‘On-The-Scene Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -588,7 +588,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref58" level="file">
           <did>
             <container type="folder">57</container>
             <unittitle>‘On-The-Scene Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -596,7 +596,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref59" level="file">
           <did>
             <container type="folder">58</container>
             <unittitle>‘On-The-Scene Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -604,7 +604,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref60" level="file">
           <did>
             <container type="folder">59</container>
             <unittitle>‘On-The-Scene Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -612,7 +612,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref61" level="file">
           <did>
             <container type="folder">60</container>
             <unittitle>‘On-The-Scene Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -620,7 +620,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref62" level="file">
           <did>
             <container type="folder">61</container>
             <unittitle>‘On-The-Scene Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -628,7 +628,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref63" level="file">
           <did>
             <container type="folder">62</container>
             <unittitle>‘On-The-Scene Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -636,7 +636,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref64" level="file">
           <did>
             <container type="folder">63</container>
             <unittitle>‘On-The-Scene Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -644,7 +644,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref65" level="file">
           <did>
             <container type="folder">64</container>
             <unittitle>‘On-The-Scene Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -652,7 +652,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref66" level="file">
           <did>
             <container type="folder">65</container>
             <unittitle>‘On-The-Scene Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -660,7 +660,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref67" level="file">
           <did>
             <container type="folder">66</container>
             <unittitle>‘On-The-Scene Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -668,7 +668,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref68" level="file">
           <did>
             <container type="folder">67</container>
             <unittitle>‘On-The-Scene Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -676,7 +676,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref69" level="file">
           <did>
             <container type="folder">68</container>
             <unittitle>‘On-The-Scene Reports’- Reports and Interviews by John Tillman</unittitle>
@@ -685,7 +685,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref70" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2. Original 16mm film (cores): WPIX</unittitle>
@@ -694,7 +694,7 @@
             <extent type="boxes">Box: 3</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref71" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Robert Moses at Triboro 30th Anniversary</unittitle>
@@ -702,7 +702,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref72" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Robert Moses at dedication Lehman 200</unittitle>
@@ -710,7 +710,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref73" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Robert Moses on New Bruckner Expressway</unittitle>
@@ -718,7 +718,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref74" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Robert Moses at NY World’s Fair with Indian Chief</unittitle>
@@ -726,7 +726,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref75" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Fire Island Highway Controversy; Interviews with residents;
@@ -735,7 +735,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref76" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Protestors at City Hall against Robert Moses, Breezy Pt.
@@ -744,7 +744,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref77" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Politician interview re: opposition to Breezy Pt. development</unittitle>
@@ -752,7 +752,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref78" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Rent control protestors, City Hall</unittitle>
@@ -760,7 +760,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref79" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Mayor John Lindsay on housing renewal</unittitle>
@@ -768,7 +768,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref80" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Mayor John Lindsay on Transit Strike</unittitle>
@@ -776,7 +776,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref81" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Paul Screvane on mayor’s power</unittitle>
@@ -784,7 +784,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref82" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Paul Screvane on L.I.E.</unittitle>
@@ -792,7 +792,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref83" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Boat trip around NYC; traffic commissioner Barnes Interview</unittitle>
@@ -800,7 +800,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref84" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>Bill Haddad</unittitle>
@@ -808,7 +808,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref85" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Bill Haddad on defective cars</unittitle>
@@ -816,7 +816,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref86" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Paley Park</unittitle>
@@ -824,7 +824,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref87" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>Paley Park Interview</unittitle>
@@ -832,7 +832,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref88" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>Pushcarts Bleeker Street</unittitle>
@@ -840,7 +840,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref89" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>Archival R2 Head</unittitle>
@@ -848,7 +848,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref90" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>? sd. neg.</unittitle>
@@ -857,7 +857,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref91" level="series">
         <did>
           <unitid>3</unitid>
           <unittitle>3. Quarter Inch Audio News Reels</unittitle>
@@ -866,7 +866,7 @@
             <extent type="boxes">Boxes: 4 - 5</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref92" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Reel-to-Reel (101-105)</unittitle>
@@ -874,7 +874,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref93" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Reel-to-Reel (1069-1075, 182)</unittitle>
@@ -882,7 +882,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref94" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Reel-to-Reel (896-904, 910)</unittitle>
@@ -890,7 +890,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref95" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Reel-to-Reel (686-695)</unittitle>
@@ -898,7 +898,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref96" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Reel-to-Reel (251-260)</unittitle>
@@ -906,7 +906,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref97" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Reel-to-Reel (363-370)</unittitle>
@@ -914,7 +914,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref98" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Reel-to Reel (371-378)</unittitle>
@@ -922,7 +922,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref99" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Reel-to-Reel (662-666, 668-670, 673-675)</unittitle>
@@ -930,7 +930,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref100" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Reel-to-Reel (106-110)</unittitle>
@@ -938,7 +938,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref101" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Information transcribed from the Reel-to-Reel:<lb/>1. R NY
@@ -951,7 +951,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref102" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Reel-to-Reel (387-399)</unittitle>
@@ -959,7 +959,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref103" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Reel-to-Reel (751-759)</unittitle>
@@ -967,7 +967,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref104" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Reel-to-Reel (450, 651-655, 657-661)</unittitle>
@@ -975,7 +975,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref105" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>Information transcribed from the Reel-to-Reel:<lb/>1.
@@ -987,7 +987,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref106" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Reel-to-Reel (696-697, 761, 662, 763-764, 767-768, 771-772)</unittitle>
@@ -995,7 +995,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref107" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Reel-to-Reel (379-386)</unittitle>
@@ -1003,7 +1003,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref108" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>Reel-to-Reel (265, 267, 355-362)</unittitle>
@@ -1011,7 +1011,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref109" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>Reel-to-Reel (676-679, 681-685)</unittitle>
@@ -1019,7 +1019,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref110" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>Reel-to-Reel (700, 772-780)</unittitle>
@@ -1027,7 +1027,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref111" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>Reel-to-Reel (781-793)</unittitle>
@@ -1035,7 +1035,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref112" level="file">
           <did>
             <container type="folder">21</container>
             <unittitle>Reel-to-Reel (797-805, 698-699)</unittitle>
@@ -1043,7 +1043,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref113" level="file">
           <did>
             <container type="folder">22</container>
             <unittitle>Reel-to-Reel (120-122, 81, 83-85, 91) 11/23/63- Spanish Man from
@@ -1052,7 +1052,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref114" level="file">
           <did>
             <container type="folder">23</container>
             <unittitle>Reel-to-Reel (69, 70, 64, 66)</unittitle>
@@ -1060,7 +1060,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref115" level="file">
           <did>
             <container type="folder">24</container>
             <unittitle>Reel-to-Reel (58-60, 62)</unittitle>
@@ -1068,7 +1068,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref116" level="file">
           <did>
             <container type="folder">25</container>
             <unittitle>Reel-to-Reel (1061-1068)</unittitle>
@@ -1076,7 +1076,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref117" level="file">
           <did>
             <container type="folder">26</container>
             <unittitle>Reel-to-Reel (114, 111)</unittitle>
@@ -1084,7 +1084,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref118" level="file">
           <did>
             <container type="folder">27</container>
             <unittitle>Reel-to-Reel (115-118)</unittitle>
@@ -1092,7 +1092,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref119" level="file">
           <did>
             <container type="folder">28</container>
             <unittitle>Reel-to-Reel (92-98, 100, 119-120)</unittitle>
@@ -1100,7 +1100,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref120" level="file">
           <did>
             <container type="folder">29</container>
             <unittitle>Reel-to-Reel (1076-1083, 184)</unittitle>
@@ -1108,7 +1108,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref121" level="file">
           <did>
             <container type="folder">30</container>
             <unittitle>Reel-to-Reel (112, 999, 998, 997, 996) MacArthur Memorial NYC
@@ -1118,7 +1118,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref122" level="series">
         <did>
           <unitid>4</unitid>
           <unittitle>4. Record Industry Information</unittitle>
@@ -1127,7 +1127,7 @@
             <extent type="boxes">Box: 6</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref123" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>78’s: 154 Labels</unittitle>
@@ -1135,7 +1135,7 @@
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref124" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Victor Record Catalog</unittitle>
@@ -1143,7 +1143,7 @@
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref125" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>List of new Victor Records</unittitle>
@@ -1151,7 +1151,7 @@
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref126" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>List of new Playtime Records</unittitle>
@@ -1159,7 +1159,7 @@
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref127" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>List of new Perfect 25 Records</unittitle>
@@ -1167,7 +1167,7 @@
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref128" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>List of new Brunswick Longer Playing Records</unittitle>
@@ -1175,7 +1175,7 @@
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref129" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>List of new Domino Records: November</unittitle>
@@ -1183,7 +1183,7 @@
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref130" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Top Hit Club of America record club order form</unittitle>
@@ -1191,7 +1191,7 @@
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref131" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>A Little Golden Record: Rock Candy Mountain; the Blue-Tail Fly
@@ -1200,7 +1200,7 @@
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref132" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Double Door Discabinets Catalog</unittitle>
@@ -1208,7 +1208,7 @@
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref133" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Notice: Help Save the Youth of America</unittitle>

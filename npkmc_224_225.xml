@@ -388,7 +388,7 @@
       <p>These records are organized into four series: 1) Textual Materials, with eleven subseries, 2) Ephemera, with two subseries, 3) Photographic Materials, with eight subseries, and 4) Audiovisual Materials, with three subseries</p>
     </arrangement>
     <dsc type="combined">
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. Textual Materials</unittitle>
@@ -406,7 +406,7 @@
         <arrangement>
           <p>Subject</p>
         </arrangement>
-        <c02 level="subseries">
+        <c02 id="ref2" level="subseries">
           <did>
             <unitid>1.1</unitid>
             <unittitle>Subseries 1.1: Articles - General</unittitle>
@@ -419,7 +419,7 @@
           <arrangement>
             <p>Chronological</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref3" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Clippings </unittitle>
@@ -427,7 +427,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref4" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Clippings </unittitle>
@@ -435,7 +435,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref5" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Clippings </unittitle>
@@ -444,7 +444,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref6" level="subseries">
           <did>
             <unitid>1.2</unitid>
             <unittitle>Subseries 1.2: Artwork and Appraisals</unittitle>
@@ -457,7 +457,7 @@
           <arrangement>
             <p>Alphabetical</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref7" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Art Appraisals </unittitle>
@@ -465,7 +465,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref8" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Art Appraisals </unittitle>
@@ -473,7 +473,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref9" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Art Appraisals </unittitle>
@@ -481,7 +481,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref10" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Art Appraisals </unittitle>
@@ -489,7 +489,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref11" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Artwork Commissioned by and Purchased by Raymond A. Rich </unittitle>
@@ -497,7 +497,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref12" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Auction Catalog - Dorotheum </unittitle>
@@ -505,7 +505,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref13" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Auction Catalog - Dorotheum </unittitle>
@@ -513,7 +513,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref14" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Auction Catalog - Dorotheum </unittitle>
@@ -521,7 +521,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref15" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Auction Catalog - Dorotheum </unittitle>
@@ -529,7 +529,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref16" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Auction Catalog - Dorotheum </unittitle>
@@ -537,7 +537,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref17" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Auction Catalog - Dorotheum </unittitle>
@@ -545,7 +545,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref18" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Auction Catalog - Dorotheum </unittitle>
@@ -553,7 +553,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref19" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Auction Catalog - Dorotheum </unittitle>
@@ -561,7 +561,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref20" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Auction Catalog - Dorotheum </unittitle>
@@ -569,7 +569,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref21" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Auction Catalog - Dorotheum </unittitle>
@@ -577,7 +577,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref22" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Auction Catalog - Dorotheum </unittitle>
@@ -585,7 +585,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref23" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Auction Catalog - Dorotheum </unittitle>
@@ -593,7 +593,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref24" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Auction Catalog - Dorotheum </unittitle>
@@ -601,7 +601,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref25" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Auction Catalog - Dorotheum </unittitle>
@@ -609,7 +609,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref26" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Auction Catalog - Dorotheum </unittitle>
@@ -617,7 +617,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref27" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Auction Catalog - Dorotheum </unittitle>
@@ -625,7 +625,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref28" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Auction Catalog - Dorotheum </unittitle>
@@ -633,7 +633,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref29" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Auction Catalog - Dorotheum </unittitle>
@@ -641,7 +641,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref30" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Auction Catalog - Dorotheum </unittitle>
@@ -649,7 +649,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref31" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>David L. Pakterm M.A., M.F.A - Master Portrait Painter </unittitle>
@@ -657,7 +657,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref32" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>William Doyle Galleries Auction Catalog </unittitle>
@@ -665,7 +665,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref33" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>Materials Concerning the Reproduction of van Dyck Painting
@@ -674,7 +674,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref34" level="file">
             <did>
               <container type="folder">13</container>
               <unittitle>Pricing list </unittitle>
@@ -683,7 +683,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref35" level="subseries">
           <did>
             <unitid>1.3</unitid>
             <unittitle>Subseries 1.3: Business</unittitle>
@@ -696,7 +696,7 @@
           <arrangement>
             <p>Alphabetical</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref36" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>American Stock Exchange </unittitle>
@@ -704,7 +704,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref37" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Ashland Oil Inc. - Annual Reports </unittitle>
@@ -712,7 +712,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref38" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>AVCO </unittitle>
@@ -720,7 +720,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref39" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>AVCO </unittitle>
@@ -728,7 +728,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref40" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>AVCO </unittitle>
@@ -736,7 +736,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref41" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Bank of Tucson - annual reports </unittitle>
@@ -744,7 +744,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref42" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Bank of Tucson </unittitle>
@@ -752,7 +752,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref43" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Bankers Trust Private Banking </unittitle>
@@ -760,7 +760,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref44" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Canadian Homestead Oils - annual reports </unittitle>
@@ -768,7 +768,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref45" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Canadian Hydrocarbons Limited - annual reports </unittitle>
@@ -776,7 +776,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref46" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>Canadian Hydrocarbons Limited - annual reports </unittitle>
@@ -784,7 +784,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref47" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Canadian Hydrocarbons Limited </unittitle>
@@ -792,7 +792,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref48" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Filtrol Corporation - annual reports </unittitle>
@@ -800,7 +800,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref49" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Filtrol </unittitle>
@@ -808,7 +808,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref50" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>First Pittsburgh Corporation [see oversized box RAR-01] </unittitle>
@@ -816,7 +816,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref51" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>First Pittsburgh Corporation </unittitle>
@@ -824,7 +824,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref52" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>General Electric </unittitle>
@@ -832,7 +832,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref53" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Glass Blowers Association </unittitle>
@@ -840,7 +840,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref54" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Great Northern Capital Company, LTD and Consolidated Toronto
@@ -849,7 +849,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref55" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Great Western Bank </unittitle>
@@ -857,7 +857,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref56" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Great Western Corporation - a subsidiary of the Patagonia
@@ -866,7 +866,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref57" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>Great Western Corporation </unittitle>
@@ -874,7 +874,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref58" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>Holmes &amp;amp;amp; Narver </unittitle>
@@ -882,7 +882,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref59" level="file">
             <did>
               <container type="folder">13</container>
               <unittitle>J. P. Morgan </unittitle>
@@ -890,7 +890,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref60" level="file">
             <did>
               <container type="folder">14</container>
               <unittitle>Knox Glass </unittitle>
@@ -898,7 +898,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref61" level="file">
             <did>
               <container type="folder">15</container>
               <unittitle>Koehring </unittitle>
@@ -906,7 +906,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref62" level="file">
             <did>
               <container type="folder">16</container>
               <unittitle>Lucent Technologies </unittitle>
@@ -914,7 +914,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref63" level="file">
             <did>
               <container type="folder">17</container>
               <unittitle>Maine Central Railroad Company </unittitle>
@@ -922,7 +922,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref64" level="file">
             <did>
               <container type="folder">18</container>
               <unittitle>Patagonia - annual reports </unittitle>
@@ -930,7 +930,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref65" level="file">
             <did>
               <container type="folder">19</container>
               <unittitle>Patagonia - annual reports </unittitle>
@@ -938,7 +938,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref66" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Patagonia </unittitle>
@@ -946,7 +946,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref67" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Pima Savings and Loan Association </unittitle>
@@ -954,7 +954,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref68" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Philco </unittitle>
@@ -962,7 +962,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref69" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>The Riley Company </unittitle>
@@ -970,7 +970,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref70" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>The Slick Corporation </unittitle>
@@ -978,7 +978,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref71" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Slick Corporation </unittitle>
@@ -986,7 +986,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref72" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Slick Corporation </unittitle>
@@ -994,7 +994,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref73" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>United States Filter Corporation - Slick Corporation Merger </unittitle>
@@ -1002,7 +1002,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref74" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>United States Filter Corporation - annual reports </unittitle>
@@ -1010,7 +1010,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref75" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>United States Filter Corporation - annual reports </unittitle>
@@ -1018,7 +1018,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref76" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>United States Filter Corporation </unittitle>
@@ -1026,7 +1026,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref77" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>United States Filter Corporation </unittitle>
@@ -1034,7 +1034,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref78" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>United States Filter Corporation </unittitle>
@@ -1042,7 +1042,7 @@
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref79" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>United States Filter Corporation </unittitle>
@@ -1050,7 +1050,7 @@
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref80" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>United States Filter Corporation </unittitle>
@@ -1058,7 +1058,7 @@
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref81" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Van Doren, Nowland &amp;amp;amp; Schladermundt Industrial Designers </unittitle>
@@ -1066,7 +1066,7 @@
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref82" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Waddel and Reed </unittitle>
@@ -1074,7 +1074,7 @@
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref83" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>York Research Limited Partnership (York Research Computer
@@ -1083,7 +1083,7 @@
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref84" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Miscellany </unittitle>
@@ -1091,7 +1091,7 @@
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref85" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Miscellany </unittitle>
@@ -1100,7 +1100,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref86" level="subseries">
           <did>
             <unitid>1.4</unitid>
             <unittitle>Subseries 1.4: Business Correspondence</unittitle>
@@ -1113,7 +1113,7 @@
           <arrangement>
             <p>Chronological</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref87" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Business Correspondence - General </unittitle>
@@ -1121,7 +1121,7 @@
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref88" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Thank You Letters to Raymond A. Rich for Talks Given to
@@ -1131,7 +1131,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref89" level="subseries">
           <did>
             <unitid>1.5</unitid>
             <unittitle>Subseries 1.5: Committee for Economic Development</unittitle>
@@ -1144,7 +1144,7 @@
           <arrangement>
             <p>Chronological</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref90" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>Committee for Economic Development </unittitle>
@@ -1152,7 +1152,7 @@
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref91" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>Committee for Economic Development </unittitle>
@@ -1160,7 +1160,7 @@
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref92" level="file">
             <did>
               <container type="folder">13</container>
               <unittitle>Committee for Economic Development </unittitle>
@@ -1169,7 +1169,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref93" level="subseries">
           <did>
             <unitid>1.6</unitid>
             <unittitle>Subseries 1.6: Correspondence</unittitle>
@@ -1182,7 +1182,7 @@
           <arrangement>
             <p>Chronological</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref94" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Correspondence </unittitle>
@@ -1190,7 +1190,7 @@
               <container type="box">8</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref95" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Correspondence </unittitle>
@@ -1198,7 +1198,7 @@
               <container type="box">8</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref96" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Correspondence </unittitle>
@@ -1206,7 +1206,7 @@
               <container type="box">8</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref97" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Correspondence </unittitle>
@@ -1214,7 +1214,7 @@
               <container type="box">8</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref98" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Correspondence </unittitle>
@@ -1223,7 +1223,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref99" level="subseries">
           <did>
             <unitid>1.7</unitid>
             <unittitle>Subseries 1.7: Oliver Hazard Payne Estate (or Omega Mansion, or
@@ -1237,7 +1237,7 @@
           <arrangement>
             <p>Alphabetical</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref100" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Blueprints of Payne Mansion - 'House for Mrs. Fuller, Esopus'
@@ -1247,7 +1247,7 @@
               <container type="box">8</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref101" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Boathouse </unittitle>
@@ -1255,7 +1255,7 @@
               <container type="box">8</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref102" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Boathouse </unittitle>
@@ -1263,7 +1263,7 @@
               <container type="box">8</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref103" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Boathouse </unittitle>
@@ -1271,7 +1271,7 @@
               <container type="box">8</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref104" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Boathouse </unittitle>
@@ -1279,7 +1279,7 @@
               <container type="box">8</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref105" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Boathouse </unittitle>
@@ -1287,7 +1287,7 @@
               <container type="box">9</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref106" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Boathouse </unittitle>
@@ -1295,7 +1295,7 @@
               <container type="box">9</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref107" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Construction </unittitle>
@@ -1303,7 +1303,7 @@
               <container type="box">9</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref108" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Construction </unittitle>
@@ -1311,7 +1311,7 @@
               <container type="box">9</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref109" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Correspondence </unittitle>
@@ -1319,7 +1319,7 @@
               <container type="box">9</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref110" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Correspondence concerning surrounding land and Town of Esopus
@@ -1328,7 +1328,7 @@
               <container type="box">9</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref111" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>History - 'Colonel Payne's West Park Legacy,' by Julie
@@ -1337,7 +1337,7 @@
               <container type="box">9</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref112" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>History - 'Colonel Payne's West Park Legacy,' by Julie
@@ -1346,7 +1346,7 @@
               <container type="box">9</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref113" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>History - Oliver Hazard Payne and the Payne Mansion </unittitle>
@@ -1354,7 +1354,7 @@
               <container type="box">9</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref114" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>History - Town of Esopus </unittitle>
@@ -1362,7 +1362,7 @@
               <container type="box">10</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref115" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Maps - Esopus Estate property map </unittitle>
@@ -1370,7 +1370,7 @@
               <container type="box">10</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref116" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Maps - maps and preservation </unittitle>
@@ -1378,7 +1378,7 @@
               <container type="box">10</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref117" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Maps - Property map prepared for Thomas S. Weary, Trustee of
@@ -1387,7 +1387,7 @@
               <container type="box">10</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref118" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Dr. Richard Foy (contains photographic prints) </unittitle>
@@ -1395,7 +1395,7 @@
               <container type="box">10</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref119" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Marist Brothers and Omega Trust </unittitle>
@@ -1403,7 +1403,7 @@
               <container type="box">10</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref120" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Marist Brothers and Omega Trust </unittitle>
@@ -1411,7 +1411,7 @@
               <container type="box">10</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref121" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Marist Brothers and Omega Trust </unittitle>
@@ -1419,7 +1419,7 @@
               <container type="box">10</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref122" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Marist Brothers and Omega Trust </unittitle>
@@ -1427,7 +1427,7 @@
               <container type="box">10</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref123" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Marist Brothers and Omega Trust </unittitle>
@@ -1435,7 +1435,7 @@
               <container type="box">10</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref124" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Property taxes </unittitle>
@@ -1443,7 +1443,7 @@
               <container type="box">11</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref125" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Property taxes </unittitle>
@@ -1451,7 +1451,7 @@
               <container type="box">11</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref126" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Register of Historic Places </unittitle>
@@ -1459,7 +1459,7 @@
               <container type="box">11</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref127" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Zoning </unittitle>
@@ -1468,7 +1468,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref128" level="subseries">
           <did>
             <unitid>1.8</unitid>
             <unittitle>Subseries 1.8: Personal and Biographical Information</unittitle>
@@ -1481,7 +1481,7 @@
           <arrangement>
             <p>Alphabetical</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref129" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Ancient Order of the Beefeater </unittitle>
@@ -1489,7 +1489,7 @@
               <container type="box">11</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref130" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Biographical Information </unittitle>
@@ -1497,7 +1497,7 @@
               <container type="box">11</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref131" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Birth Certificates </unittitle>
@@ -1505,7 +1505,7 @@
               <container type="box">11</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref132" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Career narratives </unittitle>
@@ -1513,7 +1513,7 @@
               <container type="box">11</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref133" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Castles </unittitle>
@@ -1521,7 +1521,7 @@
               <container type="box">11</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref134" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Civic Players </unittitle>
@@ -1529,7 +1529,7 @@
               <container type="box">11</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref135" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>Clubs - Union Club </unittitle>
@@ -1537,7 +1537,7 @@
               <container type="box">11</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref136" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Clubs - University Club </unittitle>
@@ -1545,7 +1545,7 @@
               <container type="box">12</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref137" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Coat of Arms </unittitle>
@@ -1553,7 +1553,7 @@
               <container type="box">12</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref138" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Identification Cards </unittitle>
@@ -1561,7 +1561,7 @@
               <container type="box">12</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref139" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Iowa State College </unittitle>
@@ -1569,7 +1569,7 @@
               <container type="box">12</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref140" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Marriage record </unittitle>
@@ -1577,7 +1577,7 @@
               <container type="box">12</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref141" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Lucy I. Rich Death Certificate </unittitle>
@@ -1585,7 +1585,7 @@
               <container type="box">12</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref142" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Theodore Roosevelt High School </unittitle>
@@ -1593,7 +1593,7 @@
               <container type="box">12</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref143" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>University of Arizona </unittitle>
@@ -1601,7 +1601,7 @@
               <container type="box">12</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref144" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Miscellany </unittitle>
@@ -1610,7 +1610,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref145" level="subseries">
           <did>
             <unitid>1.9</unitid>
             <unittitle>Subseries 1.9: Published Materials</unittitle>
@@ -1623,7 +1623,7 @@
           <arrangement>
             <p>Alphabetical</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref146" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Bellevue 1, January 1999 (article in German on Raymond A.
@@ -1632,7 +1632,7 @@
               <container type="box">12</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref147" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>Bellevue 1, January 1999 (article in German on Raymond A.
@@ -1641,7 +1641,7 @@
               <container type="box">12</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref148" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>Down East: The Magazine of Maine </unittitle>
@@ -1649,7 +1649,7 @@
               <container type="box">12</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref149" level="file">
             <did>
               <container type="folder">13</container>
               <unittitle>Forbes (article on AVCO p. 15-18) </unittitle>
@@ -1657,7 +1657,7 @@
               <container type="box">12</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref150" level="file">
             <did>
               <container type="folder">14</container>
               <unittitle>Forbes (400 richest people) </unittitle>
@@ -1665,7 +1665,7 @@
               <container type="box">12</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref151" level="file">
             <did>
               <container type="folder">15</container>
               <unittitle>Forbes (the 500 annual directory) </unittitle>
@@ -1673,7 +1673,7 @@
               <container type="box">12</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref152" level="file">
             <did>
               <container type="folder">16</container>
               <unittitle>Fortune (article concerning Raymond A. Rich p.146-151,
@@ -1682,7 +1682,7 @@
               <container type="box">12</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref153" level="file">
             <did>
               <container type="folder">17</container>
               <unittitle>Fortune (article concerning Raymond A. Rich p.146-151,
@@ -1691,7 +1691,7 @@
               <container type="box">12</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref154" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Fortune (article concerning Raymond A. Rich p.146-151,
@@ -1700,7 +1700,7 @@
               <container type="box">13</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref155" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Fortune (article concerning Raymond A. Rich p.146-151,
@@ -1709,7 +1709,7 @@
               <container type="box">13</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref156" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Investor's Future (article on AVCO p. 19-21) </unittitle>
@@ -1717,7 +1717,7 @@
               <container type="box">13</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref157" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Saturday Review [found within June 1965 Fortune] </unittitle>
@@ -1726,7 +1726,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref158" level="subseries">
           <did>
             <unitid>1.10</unitid>
             <unittitle>Subseries 1.10: Speeches</unittitle>
@@ -1739,7 +1739,7 @@
           <arrangement>
             <p>Chronological</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref159" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Raymond A. Rich Speeches </unittitle>
@@ -1747,7 +1747,7 @@
               <container type="box">13</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref160" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Raymond A. Rich Speeches </unittitle>
@@ -1756,7 +1756,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref161" level="subseries">
           <did>
             <unitid>1.11</unitid>
             <unittitle>Subseries 1.11: World War II</unittitle>
@@ -1769,7 +1769,7 @@
           <arrangement>
             <p>Alphabetical by Subject</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref162" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Additional Information for Application for [Naval]
@@ -1778,7 +1778,7 @@
               <container type="box">13</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref163" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Correspondence </unittitle>
@@ -1786,7 +1786,7 @@
               <container type="box">13</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref164" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>General Information </unittitle>
@@ -1794,7 +1794,7 @@
               <container type="box">13</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref165" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Letters Written in Support of Raymond A. Rich�s Application
@@ -1803,7 +1803,7 @@
               <container type="box">13</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref166" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>Letters Congratulating Raymond A. Rich Regarding His Naval
@@ -1812,7 +1812,7 @@
               <container type="box">13</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref167" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>Letters Congratulating Raymond A. Rich Regarding His Naval
@@ -1823,7 +1823,7 @@
           </c03>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref168" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2. Ephemera</unittitle>
@@ -1838,7 +1838,7 @@
         <arrangement>
           <p>Type</p>
         </arrangement>
-        <c02 level="subseries">
+        <c02 id="ref169" level="subseries">
           <did>
             <unitid>2.1</unitid>
             <unittitle>Subseries 2.1: Memorabilia</unittitle>
@@ -1851,7 +1851,7 @@
           <arrangement>
             <p>Type</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref170" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Desk trinket - Canadian Hydrocarbons Limited acrylic stock
@@ -1860,7 +1860,7 @@
               <container type="box">14</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref171" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Desk trinket - Patagonia Corporation acrylic stock offering
@@ -1869,7 +1869,7 @@
               <container type="box">14</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref172" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Desk trinket - United States Filter Corporation acrylic stock
@@ -1878,7 +1878,7 @@
               <container type="box">14</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref173" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Desk trinket - United States Filter Corporation acrylic
@@ -1887,7 +1887,7 @@
               <container type="box">14</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref174" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Desk trinket - United States Filter Corporation acrylic
@@ -1896,7 +1896,7 @@
               <container type="box">14</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref175" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Desk trinket - United States Filter Corporation acrylic
@@ -1905,7 +1905,7 @@
               <container type="box">15</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref176" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Desk trinket - United States Filter Corporation acrylic
@@ -1914,7 +1914,7 @@
               <container type="box">15</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref177" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Desk trinket - United States Filter Corporation acrylic
@@ -1923,7 +1923,7 @@
               <container type="box">15</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref178" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Desk trinket - United States Filter Corporation acrylic
@@ -1932,7 +1932,7 @@
               <container type="box">15</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref179" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Desk trinket - United States Filter Corporation acrylic
@@ -1941,7 +1941,7 @@
               <container type="box">15</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref180" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Desk trinket - Patagonia Corporation acquisition of Model
@@ -1950,7 +1950,7 @@
               <container type="box">15</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref181" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Desk trinket - United States Filter Corporation acrylic
@@ -1959,7 +1959,7 @@
               <container type="box">15</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref182" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Desk trinket - United States Filter Corporation acrylic
@@ -1968,7 +1968,7 @@
               <container type="box">15</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref183" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Plaque - Patagonia Corporation stock offering </unittitle>
@@ -1976,7 +1976,7 @@
               <container type="box">16</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref184" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Plaque - Patagonia Corporation stock offering </unittitle>
@@ -1984,7 +1984,7 @@
               <container type="box">16</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref185" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Plaque - Patagonia Corporation stock offering </unittitle>
@@ -1992,7 +1992,7 @@
               <container type="box">16</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref186" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Plaque - U.S. Filter Corporation Fortune 500 number 465 </unittitle>
@@ -2001,7 +2001,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref187" level="subseries">
           <did>
             <unitid>2.2</unitid>
             <unittitle>Subseries 2.2: Objects</unittitle>
@@ -2013,7 +2013,7 @@
           <arrangement>
             <p>Alphabetical by Type</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref188" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Ashtray - First Navajo National Bank </unittitle>
@@ -2021,7 +2021,7 @@
               <container type="box">17</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref189" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Ashtray - First Navajo National Bank </unittitle>
@@ -2029,7 +2029,7 @@
               <container type="box">17</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref190" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Ashtray - First Navajo National Bank </unittitle>
@@ -2037,7 +2037,7 @@
               <container type="box">17</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref191" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Kodak Carousel Transvue 140 slide tray </unittitle>
@@ -2045,7 +2045,7 @@
               <container type="box">17</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref192" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>3.5in floppy diskette "Ray Rich Ranch RR Ranch" [contains
@@ -2054,7 +2054,7 @@
               <container type="box">17</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref193" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>3.5in floppy diskette "Ray Rich Ranch RR Ranch" [contains
@@ -2063,7 +2063,7 @@
               <container type="box">17</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref194" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>3.5in floppy diskette "Ray Rich Ranch RR Ranch" [contains
@@ -2072,7 +2072,7 @@
               <container type="box">17</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref195" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>3.5in floppy diskette "Ray Rich Ranch RR Ranch" [contains
@@ -2081,7 +2081,7 @@
               <container type="box">17</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref196" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>3.5in floppy diskette "Ray Rich Ranch RR Ranch" [contains
@@ -2092,7 +2092,7 @@
           </c03>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref197" level="series">
         <did>
           <unitid>3</unitid>
           <unittitle>3. Photographic Materials</unittitle>
@@ -2109,7 +2109,7 @@
         <arrangement>
           <p>By subject</p>
         </arrangement>
-        <c02 level="subseries">
+        <c02 id="ref198" level="subseries">
           <did>
             <unitid>3.1</unitid>
             <unittitle>Subseries 3.1: Artwork</unittitle>
@@ -2122,7 +2122,7 @@
           <arrangement>
             <p>By Subject</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref199" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Artwork </unittitle>
@@ -2130,7 +2130,7 @@
               <container type="box">18</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref200" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Artwork in Raymond A. Rich&amp;amp;#39;s Homes </unittitle>
@@ -2138,7 +2138,7 @@
               <container type="box">18</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref201" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Artwork in Raymond A. Rich&amp;amp;#39;s Homes </unittitle>
@@ -2146,7 +2146,7 @@
               <container type="box">18</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref202" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Raymond A. Rich with Van Dyck Painting </unittitle>
@@ -2155,7 +2155,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref203" level="subseries">
           <did>
             <unitid>3.2</unitid>
             <unittitle>Subseries 3.2: Business</unittitle>
@@ -2168,7 +2168,7 @@
           <arrangement>
             <p>Alphabetical by Subject</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref204" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Avco - Miscellaneous </unittitle>
@@ -2176,7 +2176,7 @@
               <container type="box">18</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref205" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Avco - Raymond A. Rich Touring Fort Dodge Plant </unittitle>
@@ -2184,7 +2184,7 @@
               <container type="box">18</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref206" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Avco - Raymond A. Rich Visit to Coldwater </unittitle>
@@ -2192,7 +2192,7 @@
               <container type="box">18</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref207" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Avco - Raymond A. Rich, Recently Elected President, Visiting
@@ -2201,7 +2201,7 @@
               <container type="box">18</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref208" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Avco - Raymond A. Rich Visit to Lycoming Division,
@@ -2210,7 +2210,7 @@
               <container type="box">18</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref209" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Business Dinners at Raymond A. Rich&amp;amp;#39;s Homes </unittitle>
@@ -2218,7 +2218,7 @@
               <container type="box">18</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref210" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>Business Dinners at Raymond A. Rich&amp;amp;#39;s Homes </unittitle>
@@ -2226,7 +2226,7 @@
               <container type="box">18</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref211" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>Business Dinners at Raymond A. Rich&amp;amp;#39;s Homes </unittitle>
@@ -2234,7 +2234,7 @@
               <container type="box">18</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref212" level="file">
             <did>
               <container type="folder">13</container>
               <unittitle>Business Dinners at Raymond A. Rich&amp;amp;#39;s Homes </unittitle>
@@ -2242,7 +2242,7 @@
               <container type="box">18</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref213" level="file">
             <did>
               <container type="folder">14</container>
               <unittitle>Business Dinners at Raymond A. Rich&amp;amp;#39;s Homes </unittitle>
@@ -2250,7 +2250,7 @@
               <container type="box">18</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref214" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Business Dinners at Raymond A. Rich&amp;amp;#39;s Homes </unittitle>
@@ -2258,7 +2258,7 @@
               <container type="box">19</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref215" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Business Dinners at Raymond A. Rich&amp;amp;#39;s Homes </unittitle>
@@ -2266,7 +2266,7 @@
               <container type="box">19</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref216" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Business Dinners at Raymond A. Rich&amp;amp;#39;s Homes </unittitle>
@@ -2274,7 +2274,7 @@
               <container type="box">19</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref217" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Business Events </unittitle>
@@ -2282,7 +2282,7 @@
               <container type="box">19</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref218" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Canadian Gasoline Event (See Oversized Box 7 File 1) </unittitle>
@@ -2290,7 +2290,7 @@
               <container type="box">19</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref219" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Dinner Events at the Waldorf-Astoria </unittitle>
@@ -2298,7 +2298,7 @@
               <container type="box">19</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref220" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Dinner Events at the Waldorf-Astoria </unittitle>
@@ -2306,7 +2306,7 @@
               <container type="box">19</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref221" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Early Business Career Photos (See Oversized Box 6 File 1) </unittitle>
@@ -2314,7 +2314,7 @@
               <container type="box">19</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref222" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Fitrol Corporation </unittitle>
@@ -2322,7 +2322,7 @@
               <container type="box">19</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref223" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Fitrol Corporation Board Event </unittitle>
@@ -2330,7 +2330,7 @@
               <container type="box">19</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref224" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>General Electric </unittitle>
@@ -2338,7 +2338,7 @@
               <container type="box">19</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref225" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>Miscellaneous </unittitle>
@@ -2346,7 +2346,7 @@
               <container type="box">19</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref226" level="file">
             <did>
               <container type="folder">13</container>
               <unittitle>Philco Convention </unittitle>
@@ -2354,7 +2354,7 @@
               <container type="box">19</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref227" level="file">
             <did>
               <container type="folder">14</container>
               <unittitle>Philco Convention </unittitle>
@@ -2362,7 +2362,7 @@
               <container type="box">19</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref228" level="file">
             <did>
               <container type="folder">15</container>
               <unittitle>Philco Conventions </unittitle>
@@ -2370,7 +2370,7 @@
               <container type="box">19</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref229" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Philco Corporation </unittitle>
@@ -2378,7 +2378,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref230" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Rail X Ranch Meeting </unittitle>
@@ -2386,7 +2386,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref231" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Rail X Ranch Meeting </unittitle>
@@ -2394,7 +2394,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref232" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Rail X Ranch Meeting </unittitle>
@@ -2402,7 +2402,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref233" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Rail X Ranch Meeting </unittitle>
@@ -2410,7 +2410,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref234" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Raymond A. Rich Business Events </unittitle>
@@ -2418,7 +2418,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref235" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Raymond A. Rich Business Events (See Oversized Box 7 File 2) </unittitle>
@@ -2426,7 +2426,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref236" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Raymond A. Rich Early Business Career </unittitle>
@@ -2434,7 +2434,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref237" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Raymond A. Rich Early Business Career </unittitle>
@@ -2442,7 +2442,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref238" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Raymond A. Rich Early Business Career </unittitle>
@@ -2450,7 +2450,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref239" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>Raymond A. Rich in the Boardroom (See Oversized Box 7 File 3) </unittitle>
@@ -2458,7 +2458,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref240" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>Raymond A. Rich in the Boardroom </unittitle>
@@ -2466,7 +2466,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref241" level="file">
             <did>
               <container type="folder">13</container>
               <unittitle>Raymond A. Rich in the Boardroom </unittitle>
@@ -2474,7 +2474,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref242" level="file">
             <did>
               <container type="folder">14</container>
               <unittitle>Sale of GWB Event </unittitle>
@@ -2482,7 +2482,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref243" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Scrapbook of Business Events at Raymond A. Rich&amp;amp;#39;s Homes
@@ -2491,7 +2491,7 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref244" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Scrapbook of the US Filter Corporation Controller Conference
@@ -2500,7 +2500,7 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref245" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Slides of Business Dinners at Raymond A. Rich&amp;amp;#39;s Homes </unittitle>
@@ -2508,7 +2508,7 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref246" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>US Filter Board of Directors (See Oversized Box 7 File 4) </unittitle>
@@ -2516,7 +2516,7 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref247" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>US Filter Controller Conference </unittitle>
@@ -2524,7 +2524,7 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref248" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>United States Filter Corporation Events </unittitle>
@@ -2532,7 +2532,7 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref249" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>United States Filter Corporation - Riley/USF Dinner </unittitle>
@@ -2540,7 +2540,7 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref250" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>United State Filter Corporation - the Flick Group Reception </unittitle>
@@ -2548,7 +2548,7 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref251" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>US Filter Event at Burg Wartenstein (See Oversized Box 7 File
@@ -2557,7 +2557,7 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref252" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>United States Filter - Tiger Award Dinner </unittitle>
@@ -2565,7 +2565,7 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref253" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>Van Daren, Nowland, and Schaldermundt </unittitle>
@@ -2574,7 +2574,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref254" level="subseries">
           <did>
             <unitid>3.3</unitid>
             <unittitle>Subseries 3.3: Committee for Economic Development</unittitle>
@@ -2587,7 +2587,7 @@
           <arrangement>
             <p>Chronological</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref255" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>Committee for Economic Development</unittitle>
@@ -2596,7 +2596,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref256" level="subseries">
           <did>
             <unitid>3.4</unitid>
             <unittitle>Subseries 3.4: O.H. Payne</unittitle>
@@ -2605,7 +2605,7 @@
               <extent type="folders">Folders: 13 - 15, 1 - 4</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref257" level="file">
             <did>
               <container type="folder">13</container>
               <unittitle>Early Payne Mansion Photos </unittitle>
@@ -2613,7 +2613,7 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref258" level="file">
             <did>
               <container type="folder">14</container>
               <unittitle>Early Payne Mansion Photos - Marist Brothers Chapel </unittitle>
@@ -2621,7 +2621,7 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref259" level="file">
             <did>
               <container type="folder">15</container>
               <unittitle>Early Payne Mansion Photo Negatives </unittitle>
@@ -2629,7 +2629,7 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref260" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>O.H. Payne </unittitle>
@@ -2637,7 +2637,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref261" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>O.H. Payne - Aphrodite </unittitle>
@@ -2645,7 +2645,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref262" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>O.H. Payne Mansion </unittitle>
@@ -2653,7 +2653,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref263" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Payne Mansion Property Advertisement </unittitle>
@@ -2662,7 +2662,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref264" level="subseries">
           <did>
             <unitid>3.5</unitid>
             <unittitle>Subseries 3.5: Omega Mansion</unittitle>
@@ -2675,7 +2675,7 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref265" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Omega Mansion </unittitle>
@@ -2683,7 +2683,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref266" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Omega Mansion - Construction </unittitle>
@@ -2691,7 +2691,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref267" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Omega Mansion Construction (See Oversized Box 6 File 2) </unittitle>
@@ -2699,7 +2699,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref268" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Omega Mansion Decor </unittitle>
@@ -2707,7 +2707,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref269" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Omega Mansion - Exterior </unittitle>
@@ -2715,7 +2715,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref270" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Omega Mansion - Exterior (See Oversized Box 7 File 6) </unittitle>
@@ -2723,7 +2723,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref271" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>Omega Mansion - Exterior (See Oversized Box 6 File 3) </unittitle>
@@ -2731,7 +2731,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref272" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>Omega Mansion - Exterior Shots </unittitle>
@@ -2739,7 +2739,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref273" level="file">
             <did>
               <container type="folder">13</container>
               <unittitle>Omega Mansion - Interior </unittitle>
@@ -2747,7 +2747,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref274" level="file">
             <did>
               <container type="folder">14</container>
               <unittitle>Omega Mansion - Interior </unittitle>
@@ -2755,7 +2755,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref275" level="file">
             <did>
               <container type="folder">15</container>
               <unittitle>Omega Mansion - Interior and Detail Shots </unittitle>
@@ -2763,7 +2763,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref276" level="file">
             <did>
               <container type="folder">16</container>
               <unittitle>Omega Mansion - Interior and exterior Shots, some with
@@ -2772,7 +2772,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref277" level="file">
             <did>
               <container type="folder">17</container>
               <unittitle>Omega Mansion - Pre-Construction </unittitle>
@@ -2780,7 +2780,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref278" level="file">
             <did>
               <container type="folder">18</container>
               <unittitle>Omega Mansion Scrapbook (See Oversized Box 4) </unittitle>
@@ -2789,7 +2789,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref279" level="subseries">
           <did>
             <unitid>3.6</unitid>
             <unittitle>Subseries 3.6: Personal</unittitle>
@@ -2799,7 +2799,7 @@
               <extent type="folders">Folders: 19 - 23, 1 - 18, 1 - 8</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref280" level="file">
             <did>
               <container type="folder">19</container>
               <unittitle>Early Photos from Friends </unittitle>
@@ -2807,7 +2807,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref281" level="file">
             <did>
               <container type="folder">20</container>
               <unittitle>Early Raymond A. Rich and Family Photos </unittitle>
@@ -2815,7 +2815,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref282" level="file">
             <did>
               <container type="folder">21</container>
               <unittitle>Early Raymond A. Rich and Family </unittitle>
@@ -2823,7 +2823,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref283" level="file">
             <did>
               <container type="folder">22</container>
               <unittitle>Raymond A. Rich and Family </unittitle>
@@ -2831,7 +2831,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref284" level="file">
             <did>
               <container type="folder">23</container>
               <unittitle>Raymond A. Rich and Family </unittitle>
@@ -2839,7 +2839,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref285" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Raymond A. Rich and Family at Omega Mansion </unittitle>
@@ -2847,7 +2847,7 @@
               <container type="box">23</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref286" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Raymond A. Rich and his Boat (See Oversized Box 7 File 7) </unittitle>
@@ -2855,7 +2855,7 @@
               <container type="box">23</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref287" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Raymond A. Rich at his Homes (See Oversized Box 6 File 4) </unittitle>
@@ -2863,7 +2863,7 @@
               <container type="box">23</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref288" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Raymond A. Rich at his Homes </unittitle>
@@ -2871,7 +2871,7 @@
               <container type="box">23</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref289" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Raymond A. Rich at his Homes </unittitle>
@@ -2879,7 +2879,7 @@
               <container type="box">23</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref290" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Raymond A. Rich at his Homes </unittitle>
@@ -2887,7 +2887,7 @@
               <container type="box">23</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref291" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Raymond A. Rich at his Homes (See Oversized Box 7 File 8) </unittitle>
@@ -2895,7 +2895,7 @@
               <container type="box">23</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref292" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Raymond A. Rich Early Years - with his Friends </unittitle>
@@ -2903,7 +2903,7 @@
               <container type="box">23</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref293" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Raymond A. Rich Headshots </unittitle>
@@ -2911,7 +2911,7 @@
               <container type="box">23</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref294" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Raymond A. Rich Headshots (See Oversized Box 7 File 9) </unittitle>
@@ -2919,7 +2919,7 @@
               <container type="box">23</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref295" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>Raymond A. Rich Headshot (See Oversized Box 3) </unittitle>
@@ -2927,7 +2927,7 @@
               <container type="box">23</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref296" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>Raymond A. Rich Headshots </unittitle>
@@ -2935,7 +2935,7 @@
               <container type="box">23</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref297" level="file">
             <did>
               <container type="folder">13</container>
               <unittitle>Raymond A. Rich Headshots </unittitle>
@@ -2943,7 +2943,7 @@
               <container type="box">23</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref298" level="file">
             <did>
               <container type="folder">14</container>
               <unittitle>Raymond A. Rich Headshot Negatives </unittitle>
@@ -2951,7 +2951,7 @@
               <container type="box">23</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref299" level="file">
             <did>
               <container type="folder">15</container>
               <unittitle>Raymond A. Rich&amp;amp;#39;s Homes </unittitle>
@@ -2959,7 +2959,7 @@
               <container type="box">23</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref300" level="file">
             <did>
               <container type="folder">16</container>
               <unittitle>Raymond A. Rich&amp;amp;#39;s Homes </unittitle>
@@ -2967,7 +2967,7 @@
               <container type="box">23</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref301" level="file">
             <did>
               <container type="folder">17</container>
               <unittitle>Raymond A. Rich&amp;amp;#39;s Homes (See Oversized Box 6 File 5) </unittitle>
@@ -2975,7 +2975,7 @@
               <container type="box">23</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref302" level="file">
             <did>
               <container type="folder">18</container>
               <unittitle>Raymond A. Rich&amp;amp;#39;s Homes (See Oversized Box 6 File 6) </unittitle>
@@ -2983,7 +2983,7 @@
               <container type="box">23</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref303" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Raymond A. Rich&amp;amp;#39;s Homes </unittitle>
@@ -2991,7 +2991,7 @@
               <container type="box">24</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref304" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Raymond A. Rich&amp;amp;#39;s Homes </unittitle>
@@ -2999,7 +2999,7 @@
               <container type="box">24</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref305" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Raymond A. Rich&amp;amp;#39;s Homes </unittitle>
@@ -3007,7 +3007,7 @@
               <container type="box">24</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref306" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Raymond A. Rich&amp;amp;#39;s Homes </unittitle>
@@ -3015,7 +3015,7 @@
               <container type="box">24</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref307" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Raymond A. Rich&amp;amp;#39;s Homes (See Oversized Box 7 File 10) </unittitle>
@@ -3023,7 +3023,7 @@
               <container type="box">24</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref308" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Raymond A. Rich&amp;amp;#39;s Homes (See oversized Box 6 File 7) </unittitle>
@@ -3031,7 +3031,7 @@
               <container type="box">24</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref309" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Raymond A. Rich&amp;amp;#39;s Homes (See Oversized Box 6 File 8) </unittitle>
@@ -3039,7 +3039,7 @@
               <container type="box">24</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref310" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Travel Photos of Raymond A. Rich (See Oversized Box 6 File 9) </unittitle>
@@ -3048,7 +3048,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref311" level="subseries">
           <did>
             <unitid>3.7</unitid>
             <unittitle>Subseries 3.7: Miscellaneous</unittitle>
@@ -3058,7 +3058,7 @@
               <extent type="folders">Folders: 9 - 11</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref312" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Miscellaneous </unittitle>
@@ -3066,7 +3066,7 @@
               <container type="box">24</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref313" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Miscellaneous </unittitle>
@@ -3074,7 +3074,7 @@
               <container type="box">24</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref314" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>Miscellaneous (See Oversized Box 7 File 11) </unittitle>
@@ -3083,7 +3083,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref315" level="subseries">
           <did>
             <unitid>3.8</unitid>
             <unittitle>Subseries 3.8: World War II</unittitle>
@@ -3096,7 +3096,7 @@
           <arrangement>
             <p>Alphabetical by Subject</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref316" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>Fort Schuyler </unittitle>
@@ -3104,7 +3104,7 @@
               <container type="box">24</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref317" level="file">
             <did>
               <container type="folder">13</container>
               <unittitle>&amp;amp;#34;Japan Ray&amp;amp;#34; </unittitle>
@@ -3112,7 +3112,7 @@
               <container type="box">24</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref318" level="file">
             <did>
               <container type="folder">14</container>
               <unittitle>Official US Army Photos - Set No. 163 - Okinawa Offensive </unittitle>
@@ -3120,7 +3120,7 @@
               <container type="box">24</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref319" level="file">
             <did>
               <container type="folder">15</container>
               <unittitle>Official US Marine Corps Photos - Set No. 16 - Okinawa
@@ -3129,7 +3129,7 @@
               <container type="box">24</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref320" level="file">
             <did>
               <container type="folder">16</container>
               <unittitle>Postcards </unittitle>
@@ -3137,7 +3137,7 @@
               <container type="box">24</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref321" level="file">
             <did>
               <container type="folder">17</container>
               <unittitle>Raymond A. Rich Military Photos </unittitle>
@@ -3145,7 +3145,7 @@
               <container type="box">24</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref322" level="file">
             <did>
               <container type="folder">18</container>
               <unittitle>Raymond A. Rich and Shipmates </unittitle>
@@ -3155,7 +3155,7 @@
           </c03>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref323" level="series">
         <did>
           <unitid>4</unitid>
           <unittitle>4. Audiovisual Materials</unittitle>
@@ -3167,7 +3167,7 @@
         <scopecontent>
           <p>Series contains videos from businesses, personal, and commerical</p>
         </scopecontent>
-        <c02 level="subseries">
+        <c02 id="ref324" level="subseries">
           <did>
             <unitid>4.1</unitid>
             <unittitle>Subseries 4.1: Business</unittitle>
@@ -3177,7 +3177,7 @@
               <extent type="folders">Items: 1 - 19 </extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref325" level="file">
             <did>
               <unitid>Item 1</unitid>
               <unittitle>United States Filter Corporation - Raymond A. Rich
@@ -3186,7 +3186,7 @@
               <container type="box">25</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref326" level="file">
             <did>
               <unitid>Item 2</unitid>
               <unittitle>United States Filter Corporation - Raymond A. Rich
@@ -3195,7 +3195,7 @@
               <container type="box">25</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref327" level="file">
             <did>
               <unitid>Item 3</unitid>
               <unittitle>Burg Wartenstein - Raymond A. Rich [see oversized box RAR-06] </unittitle>
@@ -3203,7 +3203,7 @@
               <container type="box">25</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref328" level="file">
             <did>
               <unitid>Item 4</unitid>
               <unittitle>U.S. Filter Corp. - &amp;amp;#34;R.A.R. Appreciation Dinner&amp;amp;#34; -
@@ -3212,7 +3212,7 @@
               <container type="box">25</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref329" level="file">
             <did>
               <unitid>Item 5</unitid>
               <unittitle>U.S. Filter Corp. - &amp;amp;#34;R.A.R. Appreciation Dinner&amp;amp;#34; -
@@ -3221,7 +3221,7 @@
               <container type="box">25</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref330" level="file">
             <did>
               <unitid>Item 6</unitid>
               <unittitle>U.S. Filter Corp. - &amp;amp;#34;R.A.R. Appreciation Dinner&amp;amp;#34;-
@@ -3230,7 +3230,7 @@
               <container type="box">25</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref331" level="file">
             <did>
               <unitid>Item 7</unitid>
               <unittitle>U.S. Filter Corp.-&amp;amp;#34;R.A.R. Appreciation
@@ -3240,7 +3240,7 @@
               <container type="box">25</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref332" level="file">
             <did>
               <unitid>Item 8</unitid>
               <unittitle>The Chartmakers, U.S. Filter Corp. - R.A.R. Appreciation
@@ -3249,7 +3249,7 @@
               <container type="box">25</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref333" level="file">
             <did>
               <unitid>Item 9</unitid>
               <unittitle>The Chartmakers, U.S. Filter Corp. - R.A.R. Appreciation
@@ -3258,7 +3258,7 @@
               <container type="box">25</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref334" level="file">
             <did>
               <unitid>Item 10</unitid>
               <unittitle>U.S. Filter Corp. --&amp;amp;#34; R.A.R. Appreciation
@@ -3267,7 +3267,7 @@
               <container type="box">25</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref335" level="file">
             <did>
               <unitid>Item 11</unitid>
               <unittitle>U.S. Filter Corp. --&amp;amp;#34;R.A.R. Appreciation Dinner&amp;amp;#34;-Reel
@@ -3276,7 +3276,7 @@
               <container type="box">25</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref336" level="file">
             <did>
               <unitid>Item 12</unitid>
               <unittitle>U.S. Filter Corp.-&amp;amp;#34;R.A.R. Appreciation Dinner&amp;amp;#34;-Reel
@@ -3285,7 +3285,7 @@
               <container type="box">25</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref337" level="file">
             <did>
               <unitid>Item 13</unitid>
               <unittitle>U.S. Filter Corp.-&amp;amp;#34;R.A.R. Appreciation Dinner&amp;amp;#34;-Reel
@@ -3294,7 +3294,7 @@
               <container type="box">25</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref338" level="file">
             <did>
               <unitid>Item 14</unitid>
               <unittitle>U.S. Filter Corp.-&amp;amp;#34;R.A.R. Appreciation
@@ -3304,7 +3304,7 @@
               <container type="box">25</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref339" level="file">
             <did>
               <unitid>Item 15</unitid>
               <unittitle>Burg Wartenstein-R.A.R. (VHS) </unittitle>
@@ -3312,7 +3312,7 @@
               <container type="box">25</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref340" level="file">
             <did>
               <unitid>Item 16</unitid>
               <unittitle>Wartenstein (VHS) </unittitle>
@@ -3320,7 +3320,7 @@
               <container type="box">25</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref341" level="file">
             <did>
               <unitid>Item 17</unitid>
               <unittitle>Waldorf Dinner (VHS) </unittitle>
@@ -3328,7 +3328,7 @@
               <container type="box">25</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref342" level="file">
             <did>
               <unitid>Item 18</unitid>
               <unittitle>Waldorf Dinner (VHS) </unittitle>
@@ -3336,7 +3336,7 @@
               <container type="box">25</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref343" level="file">
             <did>
               <unitid>Item 19</unitid>
               <unittitle>Waldorf Dinner (VHS) </unittitle>
@@ -3345,7 +3345,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref344" level="subseries">
           <did>
             <unitid>4.2</unitid>
             <unittitle>Subseries 4.2: Personal</unittitle>
@@ -3354,7 +3354,7 @@
               <extent type="folders">Items: 1 - 28 </extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref345" level="file">
             <did>
               <unitid>Item 1</unitid>
               <unittitle>Christmas Carols at Omega - Home Video (VHS) </unittitle>
@@ -3362,7 +3362,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref346" level="file">
             <did>
               <unitid>Item 2</unitid>
               <unittitle>2147A, 1700A - Home Video (VHS) </unittitle>
@@ -3370,7 +3370,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref347" level="file">
             <did>
               <unitid>Item 3</unitid>
               <unittitle>Rich/Marist Bulkhead (c4) Underwater Inspection (VHS) </unittitle>
@@ -3378,7 +3378,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref348" level="file">
             <did>
               <unitid>Item 4</unitid>
               <unittitle>Ray Rich Boathouse Inspection (VHS) </unittitle>
@@ -3386,7 +3386,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref349" level="file">
             <did>
               <unitid>Item 5</unitid>
               <unittitle>Ray Rich Boathouse - Repairs - U/W Inspection (VHS) </unittitle>
@@ -3394,7 +3394,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref350" level="file">
             <did>
               <unitid>Item 6</unitid>
               <unittitle>Ray Rich Boathouse - Repairs - U/W Inspection - Hudson
@@ -3403,7 +3403,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref351" level="file">
             <did>
               <unitid>Item 7</unitid>
               <unittitle>Marco - Home Video (VHS) </unittitle>
@@ -3411,7 +3411,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref352" level="file">
             <did>
               <unitid>Item 8</unitid>
               <unittitle>II Creeks Ranch 1,400,000 - Home Video (VHS) - Includes card:
@@ -3421,7 +3421,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref353" level="file">
             <did>
               <unitid>Item 9</unitid>
               <unittitle>332 Acres - Home Video (VHS) </unittitle>
@@ -3429,7 +3429,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref354" level="file">
             <did>
               <unitid>Item 10</unitid>
               <unittitle>Old Master Replicas by David Pakter - Home Video (VHS) </unittitle>
@@ -3437,7 +3437,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref355" level="file">
             <did>
               <unitid>Item 11</unitid>
               <unittitle>E.T.: The Extra-Terrestrial - Home Video (VHS) </unittitle>
@@ -3445,7 +3445,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref356" level="file">
             <did>
               <unitid>Item 12</unitid>
               <unittitle>James Bond Thunderball - Home Video (VHS) </unittitle>
@@ -3453,7 +3453,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref357" level="file">
             <did>
               <unitid>Item 13</unitid>
               <unittitle>1) Revenge of the Pink Panther - Peter Sellers, Herbert Lom,
@@ -3464,7 +3464,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref358" level="file">
             <did>
               <unitid>Item 14</unitid>
               <unittitle>Unlabeled Video Cassette (VHS) </unittitle>
@@ -3472,7 +3472,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref359" level="file">
             <did>
               <unitid>Item 15</unitid>
               <unittitle>Unlabeled Video Cassette (VHS) </unittitle>
@@ -3480,7 +3480,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref360" level="file">
             <did>
               <unitid>Item 16</unitid>
               <unittitle>Unlabeled Video Cassette (VHS) </unittitle>
@@ -3488,7 +3488,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref361" level="file">
             <did>
               <unitid>Item 17</unitid>
               <unittitle>Unlabeled Video Cassette (VHS) </unittitle>
@@ -3496,7 +3496,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref362" level="file">
             <did>
               <unitid>Item 18</unitid>
               <unittitle>Blank Sealed Video Cassette (VHS) </unittitle>
@@ -3504,7 +3504,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref363" level="file">
             <did>
               <unitid>Item 19</unitid>
               <unittitle>Blank Sealed Video Cassette (VHS) </unittitle>
@@ -3512,7 +3512,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref364" level="file">
             <did>
               <unitid>Item 20</unitid>
               <unittitle>Back to Bataan - J. Wayne - Home Video (Beta) </unittitle>
@@ -3520,7 +3520,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref365" level="file">
             <did>
               <unitid>Item 21</unitid>
               <unittitle>1) Kentucky Derby - 5; 2) Captain Blood; 3) Eagle Has Landed
@@ -3529,7 +3529,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref366" level="file">
             <did>
               <unitid>Item 22</unitid>
               <unittitle>The Longest Day: W.W. II - Home Video (Beta) </unittitle>
@@ -3537,7 +3537,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref367" level="file">
             <did>
               <unitid>Item 23</unitid>
               <unittitle>Yellowbeard - Home Video (Beta) </unittitle>
@@ -3545,7 +3545,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref368" level="file">
             <did>
               <unitid>Item 24</unitid>
               <unittitle>The Maltese Falcon - Home Video (Beta) </unittitle>
@@ -3553,7 +3553,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref369" level="file">
             <did>
               <unitid>Item 25</unitid>
               <unittitle>Easy Money - Home Video (Beta) </unittitle>
@@ -3561,7 +3561,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref370" level="file">
             <did>
               <unitid>Item 26</unitid>
               <unittitle>Oklahoma - Home Video (Beta) </unittitle>
@@ -3569,7 +3569,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref371" level="file">
             <did>
               <unitid>Item 27</unitid>
               <unittitle>Sony Dynamicron L-750 Video Cassette - Blank sealed (Beta) </unittitle>
@@ -3577,7 +3577,7 @@
               <container type="box">26</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref372" level="file">
             <did>
               <unitid>Item 28</unitid>
               <unittitle>Unmarked Video Cassette without case (Beta) </unittitle>
@@ -3586,7 +3586,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref373" level="subseries">
           <did>
             <unitid>4.3</unitid>
             <unittitle>Subseries 4.3: Commercial</unittitle>
@@ -3596,7 +3596,7 @@
               <extent type="folders">Items: 1 - 34</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref374" level="file">
             <did>
               <unitid>Item 1</unitid>
               <unittitle>Great Castles of Europe - France and Spain - The Learning
@@ -3605,7 +3605,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref375" level="file">
             <did>
               <unitid>Item 2</unitid>
               <unittitle>Edinburgh Military Tattoo 1987 From the Castle Esplanade
@@ -3614,7 +3614,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref376" level="file">
             <did>
               <unitid>Item 3</unitid>
               <unittitle>Seeing the West Highlands of Scotland - West Ardnamurchan -
@@ -3624,7 +3624,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref377" level="file">
             <did>
               <unitid>Item 4</unitid>
               <unittitle>Seeing the West Highlands of Scotland - West Ardnamurchan -
@@ -3634,7 +3634,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref378" level="file">
             <did>
               <unitid>Item 5</unitid>
               <unittitle>Peter de Savary Esq. - Glenborrodale Castle (VHS) </unittitle>
@@ -3642,7 +3642,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref379" level="file">
             <did>
               <unitid>Item 6</unitid>
               <unittitle>The Frick Collection: An Introduction (VHS) </unittitle>
@@ -3650,7 +3650,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref380" level="file">
             <did>
               <unitid>Item 7</unitid>
               <unittitle>Carreras Domingo Pavarotti in concert MEHTA - Terme di
@@ -3659,7 +3659,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref381" level="file">
             <did>
               <unitid>Item 8</unitid>
               <unittitle>Video Film Classics - Flying Deuces (1939) - Laurel &amp;amp;amp;
@@ -3668,7 +3668,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref382" level="file">
             <did>
               <unitid>Item 9</unitid>
               <unittitle>Video Film Classics - Thief of Bagdad (1924 - Silent Film) -
@@ -3677,7 +3677,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref383" level="file">
             <did>
               <unitid>Item 10</unitid>
               <unittitle>Columbia Pictures Presents the Sam Spiegel-David Lean
@@ -3686,7 +3686,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref384" level="file">
             <did>
               <unitid>Item 11</unitid>
               <unittitle>Columbia Pictures Presents the Sam Spiegel-David Lean
@@ -3695,7 +3695,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref385" level="file">
             <did>
               <unitid>Item 12</unitid>
               <unittitle>Columbia Pictures Presents a Sam Spiegel Production of "The
@@ -3705,7 +3705,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref386" level="file">
             <did>
               <unitid>Item 13</unitid>
               <unittitle>Columbia Pictures Presents a Sam Spiegel Production of "The
@@ -3715,7 +3715,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref387" level="file">
             <did>
               <unitid>Item 14</unitid>
               <unittitle>The Nostalgia Merchant - Sinbad the Sailor(1947) - Douglas
@@ -3725,7 +3725,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref388" level="file">
             <did>
               <unitid>Item 15</unitid>
               <unittitle>The Nostalgia Merchant - The Hunchback of Notre Dame (1939) -
@@ -3735,7 +3735,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref389" level="file">
             <did>
               <unitid>Item 16</unitid>
               <unittitle>Patton - A Twentieth Century-Fox Film - George C. Scott and
@@ -3744,7 +3744,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref390" level="file">
             <did>
               <unitid>Item 17</unitid>
               <unittitle>Patton - A Twentieth Century-Fox Film - George C. Scott and
@@ -3753,7 +3753,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref391" level="file">
             <did>
               <unitid>Item 18</unitid>
               <unittitle>An MGM/CBS Home Video Presentation - Charlton Heston in Ben
@@ -3762,7 +3762,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref392" level="file">
             <did>
               <unitid>Item 19</unitid>
               <unittitle>An MGM/CBS Home Video Presentation - Charlton Heston in Ben
@@ -3771,7 +3771,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref393" level="file">
             <did>
               <unitid>Item 20</unitid>
               <unittitle>Paramount Pictures Presents Hal Wallis&amp;amp;#39; Production of
@@ -3780,7 +3780,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref394" level="file">
             <did>
               <unitid>Item 21</unitid>
               <unittitle>Paramount Pictures Presents Hal Wallis&amp;amp;#39; Production of
@@ -3789,7 +3789,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref395" level="file">
             <did>
               <unitid>Item 22</unitid>
               <unittitle>Indiana Jones and the Last Crusade (VHS) </unittitle>
@@ -3797,7 +3797,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref396" level="file">
             <did>
               <unitid>Item 23</unitid>
               <unittitle>CBS Fox Video - Patton (1969) - George C. Scott and Karl
@@ -3806,7 +3806,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref397" level="file">
             <did>
               <unitid>Item 24</unitid>
               <unittitle>Harvey - James Stewart - MCA Home Video (VHS) </unittitle>
@@ -3814,7 +3814,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref398" level="file">
             <did>
               <unitid>Item 25</unitid>
               <unittitle>Red River - John Wayne - MGM/UA Home Video - Restored
@@ -3823,7 +3823,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref399" level="file">
             <did>
               <unitid>Item 26</unitid>
               <unittitle>Embassy Home Entertainment - Victory at Sea - Special
@@ -3832,7 +3832,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref400" level="file">
             <did>
               <unitid>Item 27</unitid>
               <unittitle>Embassy Home Entertainment - Victory at Sea - Special
@@ -3841,7 +3841,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref401" level="file">
             <did>
               <unitid>Item 28</unitid>
               <unittitle>Embassy Home Entertainment - Victory at Sea - Special
@@ -3850,7 +3850,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref402" level="file">
             <did>
               <unitid>Item 29</unitid>
               <unittitle>Embassy Home Entertainment - Victory at Sea - Special
@@ -3859,7 +3859,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref403" level="file">
             <did>
               <unitid>Item 30</unitid>
               <unittitle>Embassy Home Entertainment - Victory at Sea - Special
@@ -3868,7 +3868,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref404" level="file">
             <did>
               <unitid>Item 31</unitid>
               <unittitle>The Aviator: A Martin Scorsese Picture - Leonardo DiCaprio -
@@ -3877,7 +3877,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref405" level="file">
             <did>
               <unitid>Item 32</unitid>
               <unittitle>Master and Commander: The Far Side of the World - Russell
@@ -3886,7 +3886,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref406" level="file">
             <did>
               <unitid>Item 33</unitid>
               <unittitle>The Ultimate Gift - From the best-selling novel by Jim
@@ -3896,7 +3896,7 @@
               <container type="box">27</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref407" level="file">
             <did>
               <unitid>Item 34</unitid>
               <unittitle>Leonard Berstein conducts West Side Story - Kiri Te Kanawa,

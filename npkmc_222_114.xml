@@ -89,7 +89,7 @@
       <p>Materials are arranged by subject.</p>
     </arrangement>
     <dsc type="combined">
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. Documents</unittitle>
@@ -106,112 +106,112 @@
         <arrangement>
           <p>By subject</p>
         </arrangement>
-        <c02>
+        <c02 id="ref2">
           <did>
             <container type="folder">1</container>
             <unittitle>C.E.R.T. constitution and by-laws</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref3">
           <did>
             <container type="folder">2</container>
             <unittitle>Awards</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref4">
           <did>
             <container type="folder">3</container>
             <unittitle>Involvement Drama</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref5">
           <did>
             <container type="folder">4</container>
             <unittitle>C.E.R.T. members</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref6">
           <did>
             <container type="folder">5</container>
             <unittitle>Newspaper articles</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref7">
           <did>
             <container type="folder">6</container>
             <unittitle>C.E.R.T. Board minutes and Financial Reports: 1975</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref8">
           <did>
             <container type="folder">7</container>
             <unittitle>C.E.R.T. Board minutes and Financial Reports: 1976</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref9">
           <did>
             <container type="folder">8</container>
             <unittitle>C.E.R.T. Board minutes and Financial Reports: 1977</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref10">
           <did>
             <container type="folder">9</container>
             <unittitle>C.E.R.T. Board minutes and Financial Reports: 1978</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref11">
           <did>
             <container type="folder">10</container>
             <unittitle>C.E.R.T. Board minutes and Financial Reports: 1979</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref12">
           <did>
             <container type="folder">11</container>
             <unittitle>C.E.R.T. Board minutes and Financial Reports: 1980</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref13">
           <did>
             <container type="folder">12</container>
             <unittitle>C.E.R.T. Board minutes and Financial Reports: 1981</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref14">
           <did>
             <container type="folder">13</container>
             <unittitle>C.E.R.T. Board minutes and Financial Reports: 1982</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref15">
           <did>
             <container type="folder">14</container>
             <unittitle>C.E.R.T. Board minutes and Financial Reports: 1983</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref16">
           <did>
             <container type="folder">15</container>
             <unittitle>C.E.R.T. Papers</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref17">
           <did>
             <container type="folder">16</container>
             <unittitle>C.E.R.T. Ads</unittitle>
@@ -219,7 +219,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref18" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2. Slides, Photographs, and Photo Negatives</unittitle>
@@ -234,294 +234,294 @@
         <arrangement>
           <p>Alphabetical</p>
         </arrangement>
-        <c02>
+        <c02 id="ref19">
           <did>
             <container type="folder">17</container>
             <unittitle>“12N” Slides</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref20">
           <did>
             <container type="folder">18</container>
             <unittitle>Amelia Bedelia slides, photographs and negatives</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref21">
           <did>
             <container type="folder">19</container>
             <unittitle>Androcles and the Lion slides and photographs</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref22">
           <did>
             <container type="folder">20</container>
             <unittitle>April, 1989 slides</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref23">
           <did>
             <container type="folder">21</container>
             <unittitle>Arkansaw Bear slides and photographs</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref24">
           <did>
             <container type="folder">22</container>
             <unittitle>A Case for Two Spies photographs and negatives</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref25">
           <did>
             <container type="folder">23</container>
             <unittitle>C.E.R.T. School of Performing Arts slides</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref26">
           <did>
             <container type="folder">24</container>
             <unittitle>Charlotte’s Web slides</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref27">
           <did>
             <container type="folder">25</container>
             <unittitle>A Christmas Carol negatives</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref28">
           <did>
             <container type="folder">26</container>
             <unittitle>Circus in the Wind photographs</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref29">
           <did>
             <container type="folder">27</container>
             <unittitle>Dance slides</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref30">
           <did>
             <container type="folder">28</container>
             <unittitle>Diary of Anne Frank slides</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref31">
           <did>
             <container type="folder">29</container>
             <unittitle>Duck slides</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref32">
           <did>
             <container type="folder">30</container>
             <unittitle>Fame photographs</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref33">
           <did>
             <container type="folder">31</container>
             <unittitle>Fish slides</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref34">
           <did>
             <container type="folder">32</container>
             <unittitle>Glass Menagerie slides</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref35">
           <did>
             <container type="folder">33</container>
             <unittitle>The Great Zingu photographs</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref36">
           <did>
             <container type="folder">34</container>
             <unittitle>Harvey Eastman Remembered photographs</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref37">
           <did>
             <container type="folder">35</container>
             <unittitle>Heidi 3/21/86 slides</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref38">
           <did>
             <container type="folder">36</container>
             <unittitle>Indian slides</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref39">
           <did>
             <container type="folder">37</container>
             <unittitle>The Invention photographs and negatives</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref40">
           <did>
             <container type="folder">38</container>
             <unittitle>June, 1989 slides</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref41">
           <did>
             <container type="folder">39</container>
             <unittitle>Lion I slides</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref42">
           <did>
             <container type="folder">40</container>
             <unittitle>The Lion, the Witch and the Wardrobe photographs</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref43">
           <did>
             <container type="folder">41</container>
             <unittitle>Marmalade Gumdrops photographs</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref44">
           <did>
             <container type="folder">42</container>
             <unittitle>OK Theatre photographs and negatives</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref45">
           <did>
             <container type="folder">43</container>
             <unittitle>Poughkeepsie Tri-centennial photographs</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref46">
           <did>
             <container type="folder">44</container>
             <unittitle>Professor How? Vanderbilt slides</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref47">
           <did>
             <container type="folder">45</container>
             <unittitle>Puppeteer slides</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref48">
           <did>
             <container type="folder">46</container>
             <unittitle>Rags to Riches photographs</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref49">
           <did>
             <container type="folder">47</container>
             <unittitle>Ransom of Red Chief slides</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref50">
           <did>
             <container type="folder">48</container>
             <unittitle>The Red Shoes photographs</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref51">
           <did>
             <container type="folder">49</container>
             <unittitle>The Reluctant Dragon photographs and negatives</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref52">
           <did>
             <container type="folder">50</container>
             <unittitle>Rip Van Winkle photographs</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref53">
           <did>
             <container type="folder">51</container>
             <unittitle>Tour slides</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref54">
           <did>
             <container type="folder">52</container>
             <unittitle>Treasure Island slides</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref55">
           <did>
             <container type="folder">53</container>
             <unittitle>Slide positive photographs</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref56">
           <did>
             <container type="folder">54</container>
             <unittitle>8x10 production photographs (1 of 2)</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref57">
           <did>
             <container type="folder">55</container>
             <unittitle>8x10 production photographs (2 of 2)</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref58">
           <did>
             <container type="folder">56</container>
             <unittitle>Miscellaneous slides</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref59">
           <did>
             <container type="folder">57</container>
             <unittitle>Miscellaneous photographs</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref60">
           <did>
             <container type="folder">58</container>
             <unittitle>Miscellaneous negatives</unittitle>
@@ -529,7 +529,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref61" level="series">
         <did>
           <unitid>3</unitid>
           <unittitle>3. Scrapbooks</unittitle>
@@ -546,49 +546,49 @@
         <arrangement>
           <p>Chronological</p>
         </arrangement>
-        <c02>
+        <c02 id="ref62">
           <did>
             <container type="folder">59</container>
             <unittitle>1976</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref63">
           <did>
             <container type="folder">60</container>
             <unittitle>1976-1980 (1 of 2)</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref64">
           <did>
             <container type="folder">61</container>
             <unittitle>1976-1980 (2 of 2)</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref65">
           <did>
             <container type="folder">62</container>
             <unittitle>1980-1983 (1 of 3)</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref66">
           <did>
             <container type="folder">63</container>
             <unittitle>1980-1983 (2 of 3)</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref67">
           <did>
             <container type="folder">64</container>
             <unittitle>1980-1983 (3 of 3)</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref68">
           <did>
             <container type="folder">65</container>
             <unittitle>1986 page</unittitle>
@@ -596,7 +596,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref69" level="series">
         <did>
           <unitid>4</unitid>
           <unittitle>4.Miscellany</unittitle>
@@ -612,7 +612,7 @@
         <arrangement>
           <p>By subject</p>
         </arrangement>
-        <c02>
+        <c02 id="ref70">
           <did>
             <container type="folder">66</container>
             <unittitle>1983 Jim Britt Memorial Award plaque</unittitle>

@@ -104,7 +104,7 @@
       <p>Materials are arranged chronologically or alphabetically</p>
     </arrangement>
     <dsc type="combined">
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. The Hudson Valley Philharmonic Orchestra</unittitle>
@@ -122,7 +122,7 @@
         <arrangement>
           <p>Chronological</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref2" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Hudson Valley Philharmonic Orchestra concert program
@@ -130,7 +130,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref3" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Hudson Valley Philharmonic Orchestra concert program
@@ -138,7 +138,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref4" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Hudson Valley Philharmonic Orchestra concert programs
@@ -146,7 +146,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref5" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Hudson Valley Philharmonic Orchestra concert programs
@@ -154,7 +154,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref6" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Hudson Valley Philharmonic Orchestra concert programs
@@ -162,7 +162,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref7" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Hudson Valley Philharmonic Orchestra concert programs
@@ -170,7 +170,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref8" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Hudson Valley Philharmonic Orchestra concert programs
@@ -178,7 +178,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref9" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Hudson Valley Philharmonic Orchestra concert programs
@@ -186,7 +186,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref10" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Hudson Valley Philharmonic Orchestra concert programs
@@ -194,7 +194,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref11" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Hudson Valley Philharmonic Orchestra concert programs
@@ -202,7 +202,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref12" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Hudson Valley Philharmonic Orchestra concert programs
@@ -210,7 +210,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref13" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Hudson Valley Philharmonic Orchestra concert programs
@@ -218,7 +218,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref14" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Hudson Valley Philharmonic Orchestra concert programs
@@ -226,7 +226,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref15" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>Hudson Valley Philharmonic Orchestra concert programs
@@ -234,7 +234,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref16" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Hudson Valley Philharmonic Orchestra concert programs
@@ -242,7 +242,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref17" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Hudson Valley Philharmonic Youth Orchestra concert
@@ -250,7 +250,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref18" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>Hudson Valley Philharmonic Virtuosi-In-Progress
@@ -258,7 +258,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref19" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>Hudson Valley Philharmonic Youth Orchestra concert program
@@ -266,7 +266,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref20" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>Hudson Valley Philharmonic Junior String Ensemble concert program
@@ -274,7 +274,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref21" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>Hudson Valley Philharmonic Junior String Ensemble concert
@@ -282,7 +282,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref22" level="file">
           <did>
             <container type="folder">21</container>
             <unittitle>Hudson Valley Philharmonic Orchestra memorial concert concert
@@ -290,14 +290,14 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref23" level="file">
           <did>
             <container type="folder">22</container>
             <unittitle>1981-82 season promotional poster</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref24" level="file">
           <did>
             <container type="folder">23</container>
             <unittitle>“Open-Air Symphony Music at Rose Hill” program, postcards
@@ -305,14 +305,14 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref25" level="file">
           <did>
             <container type="folder">24</container>
             <unittitle>Ford Foundation Grant newspaper article</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref26" level="file">
           <did>
             <container type="folder">25</container>
             <unittitle>Hudson Valley Philharmonic Orchestra early
@@ -320,14 +320,14 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref27" level="file">
           <did>
             <container type="folder">26</container>
             <unittitle>Hudson Valley Philharmonic Orchestra donation card</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref28" level="file">
           <did>
             <container type="folder">27</container>
             <unittitle>Itzhak Perlman performance advertisement</unittitle>
@@ -335,7 +335,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref29" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2.Vassar College Department of Music</unittitle>
@@ -353,7 +353,7 @@
         <arrangement>
           <p>Chronological </p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref30" level="file">
           <did>
             <container type="folder">28</container>
             <unittitle>Vassar College Department of Music concert program May 4,
@@ -361,7 +361,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref31" level="file">
           <did>
             <container type="folder">29</container>
             <unittitle>Vassar College Department of Music concert program December 13,
@@ -369,7 +369,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref32" level="file">
           <did>
             <container type="folder">30</container>
             <unittitle>Vassar College Department of Music concert program March 5,
@@ -377,14 +377,14 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref33" level="file">
           <did>
             <container type="folder">31</container>
             <unittitle>Vassar College Choir concert program April 21, 1968</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref34" level="file">
           <did>
             <container type="folder">32</container>
             <unittitle>Vassar College Department of Music concert program April 28,
@@ -392,7 +392,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref35" level="file">
           <did>
             <container type="folder">33</container>
             <unittitle>Vassar College Department of Music concert program May 5,
@@ -400,7 +400,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref36" level="file">
           <did>
             <container type="folder">34</container>
             <unittitle>Vassar College Department of Music concert program October 15,
@@ -408,7 +408,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref37" level="file">
           <did>
             <container type="folder">35</container>
             <unittitle>Vassar College Department of Music presents The Hungarian String
@@ -416,7 +416,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref38" level="file">
           <did>
             <container type="folder">36</container>
             <unittitle>Vassar College Department of Music concert program February 13,
@@ -424,7 +424,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref39" level="file">
           <did>
             <container type="folder">37</container>
             <unittitle>Vassar College Department of Music concert program April 3,
@@ -432,7 +432,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref40" level="file">
           <did>
             <container type="folder">38</container>
             <unittitle>Vassar College Department of Music concert program April 30,
@@ -440,7 +440,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref41" level="file">
           <did>
             <container type="folder">39</container>
             <unittitle>Vassar College Department of Music concert program September 24,
@@ -448,7 +448,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref42" level="file">
           <did>
             <container type="folder">40</container>
             <unittitle>Vassar College Department of Music concert program October 22,
@@ -456,7 +456,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref43" level="file">
           <did>
             <container type="folder">41</container>
             <unittitle>Vassar College Department of Music concert program April 22, 1970
@@ -464,7 +464,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref44" level="file">
           <did>
             <container type="folder">42</container>
             <unittitle>Vassar College Department of Music concert program November 18,
@@ -472,7 +472,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref45" level="file">
           <did>
             <container type="folder">43</container>
             <unittitle>Vassar College Department of Music concert program December 8,
@@ -480,7 +480,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref46" level="file">
           <did>
             <container type="folder">44</container>
             <unittitle>Vassar College Department of Music concert program May 10,
@@ -488,7 +488,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref47" level="file">
           <did>
             <container type="folder">45</container>
             <unittitle>Vassar College Department of Music concert program April 16,
@@ -496,7 +496,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref48" level="file">
           <did>
             <container type="folder">46</container>
             <unittitle>Vassar College Department of Music concert program May 2,
@@ -504,7 +504,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref49" level="file">
           <did>
             <container type="folder">47</container>
             <unittitle>Vassar College Department of Music concert program October 3,
@@ -512,7 +512,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref50" level="file">
           <did>
             <container type="folder">48</container>
             <unittitle>Vassar College Department of Music concert program April 3,
@@ -520,7 +520,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref51" level="file">
           <did>
             <container type="folder">49</container>
             <unittitle>Vassar College Department of Music concert program May 1,
@@ -528,7 +528,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref52" level="file">
           <did>
             <container type="folder">50</container>
             <unittitle>Vassar College Department of Music concert program October 25,
@@ -536,14 +536,14 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref53" level="file">
           <did>
             <container type="folder">51</container>
             <unittitle>Vassar College Choir concert program April 20, 1975</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref54" level="file">
           <did>
             <container type="folder">52</container>
             <unittitle>Vassar College Department of Music concert program November -24,
@@ -551,7 +551,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref55" level="file">
           <did>
             <container type="folder">53</container>
             <unittitle>Vassar College Department of Music concert program February 5,
@@ -559,7 +559,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref56" level="file">
           <did>
             <container type="folder">54</container>
             <unittitle>Vassar College Department of Music concert program September 15,
@@ -567,7 +567,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref57" level="file">
           <did>
             <container type="folder">55</container>
             <unittitle>Vassar College Department of Music concert program February 23,
@@ -575,7 +575,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref58" level="file">
           <did>
             <container type="folder">56</container>
             <unittitle>Vassar College Department of Music concert program March 4,
@@ -583,7 +583,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref59" level="file">
           <did>
             <container type="folder">57</container>
             <unittitle>Vassar College Department of Music concert program September 19,
@@ -591,7 +591,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref60" level="file">
           <did>
             <container type="folder">58</container>
             <unittitle>Vassar College Department of Music concert program October 17,
@@ -599,7 +599,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref61" level="file">
           <did>
             <container type="folder">59</container>
             <unittitle>Vassar College Department of Music concert program March 28,
@@ -607,7 +607,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref62" level="file">
           <did>
             <container type="folder">60</container>
             <unittitle>Vassar College Department of Music concert program April 11,
@@ -615,7 +615,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref63" level="file">
           <did>
             <container type="folder">61</container>
             <unittitle>Vassar College Department of Music concert program May 2,
@@ -623,7 +623,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref64" level="file">
           <did>
             <container type="folder">62</container>
             <unittitle>Vassar College Department of Music concert program January 25,
@@ -631,7 +631,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref65" level="file">
           <did>
             <container type="folder">63</container>
             <unittitle>Vassar College Department of Music concert program February 15,
@@ -639,7 +639,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref66" level="file">
           <did>
             <container type="folder">64</container>
             <unittitle>Vassar College Department of Music presents the First Annual
@@ -648,7 +648,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref67" level="file">
           <did>
             <container type="folder">65</container>
             <unittitle>Vassar College Department of Music Band and Choir concert program
@@ -656,7 +656,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref68" level="file">
           <did>
             <container type="folder">66</container>
             <unittitle>Vassar College Department of Music concert program March 25,
@@ -664,7 +664,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref69" level="file">
           <did>
             <container type="folder">67</container>
             <unittitle>Vassar College Department of Music concert program March 28,
@@ -672,7 +672,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref70" level="file">
           <did>
             <container type="folder">68</container>
             <unittitle>Vassar College Choir presents Mozart’s Requiem April 5,
@@ -680,7 +680,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref71" level="file">
           <did>
             <container type="folder">69</container>
             <unittitle>Vassar College Department of Music concert program April 26,
@@ -688,7 +688,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref72" level="file">
           <did>
             <container type="folder">70</container>
             <unittitle>Vassar College Department of Music concert program October 9,
@@ -696,7 +696,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref73" level="file">
           <did>
             <container type="folder">71</container>
             <unittitle>Vassar College Department of Music Music Major Alumni concert
@@ -704,7 +704,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref74" level="file">
           <did>
             <container type="folder">72</container>
             <unittitle>Vassar College Department of Music concert program April 14,
@@ -712,7 +712,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref75" level="file">
           <did>
             <container type="folder">73</container>
             <unittitle>Vassar College Department of Music concert program April 21,
@@ -720,7 +720,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref76" level="file">
           <did>
             <container type="folder">74</container>
             <unittitle>Vassar College Department of Music concert program April 28,
@@ -728,7 +728,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref77" level="file">
           <did>
             <container type="folder">75</container>
             <unittitle>Vassar College Department of Music concert program August 29,
@@ -736,7 +736,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref78" level="file">
           <did>
             <container type="folder">76</container>
             <unittitle>Vassar College Department of Music concert program September 29,
@@ -744,7 +744,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref79" level="file">
           <did>
             <container type="folder">77</container>
             <unittitle>Vassar College Department of Music concert program October 21,
@@ -752,7 +752,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref80" level="file">
           <did>
             <container type="folder">78</container>
             <unittitle>Vassar College Department of Music concert program November 21,
@@ -760,7 +760,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref81" level="file">
           <did>
             <container type="folder">79</container>
             <unittitle>Vassar College Department of Music concert program November 23,
@@ -768,7 +768,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref82" level="file">
           <did>
             <container type="folder">80</container>
             <unittitle>Vassar College Choir and Madrigal Singers present Lessons and
@@ -776,7 +776,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref83" level="file">
           <did>
             <container type="folder">81</container>
             <unittitle>Vassar College Department of Music concert program April 6,
@@ -784,7 +784,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref84" level="file">
           <did>
             <container type="folder">82</container>
             <unittitle>Vassar College Department of Music concert program April 17,
@@ -792,7 +792,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref85" level="file">
           <did>
             <container type="folder">83</container>
             <unittitle>Vassar College Department of Music concert program April 27,
@@ -800,7 +800,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref86" level="file">
           <did>
             <container type="folder">84</container>
             <unittitle>Vassar College Department of Music concert program August 28,
@@ -808,7 +808,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref87" level="file">
           <did>
             <container type="folder">85</container>
             <unittitle>Vassar College Department of Music concert program September 14,
@@ -816,7 +816,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref88" level="file">
           <did>
             <container type="folder">86</container>
             <unittitle>Vassar College Department of Music concert program October 26,
@@ -824,7 +824,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref89" level="file">
           <did>
             <container type="folder">87</container>
             <unittitle>Vassar College Department of Music concert program November 2,
@@ -832,7 +832,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref90" level="file">
           <did>
             <container type="folder">88</container>
             <unittitle>Vassar College Department of Music concert program February -10,
@@ -841,7 +841,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref91" level="series">
         <did>
           <unitid>3</unitid>
           <unittitle>3. Vassar Brothers Institute</unittitle>
@@ -859,77 +859,77 @@
         <arrangement>
           <p>Chronological </p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref92" level="file">
           <did>
             <container type="folder">89</container>
             <unittitle>concert program: Ninety-second Year 1974-1975</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref93" level="file">
           <did>
             <container type="folder">90</container>
             <unittitle>concert program: Ninety-third Year 1975-1976</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref94" level="file">
           <did>
             <container type="folder">91</container>
             <unittitle>concert program: Ninety-fourth Year 1976-1977</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref95" level="file">
           <did>
             <container type="folder">92</container>
             <unittitle>concert program: Ninety-fifth Year 1977-1978</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref96" level="file">
           <did>
             <container type="folder">93</container>
             <unittitle>concert program: Ninety-sixth Year 1978-1979</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref97" level="file">
           <did>
             <container type="folder">94</container>
             <unittitle>concert program: Ninety-seventh Year 1979-1980</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref98" level="file">
           <did>
             <container type="folder">95</container>
             <unittitle>concert program: Ninety-eighth Year 1980-1981</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref99" level="file">
           <did>
             <container type="folder">96</container>
             <unittitle>concert program: Ninety-ninth Year 1981-1982</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref100" level="file">
           <did>
             <container type="folder">97</container>
             <unittitle>concert program: One Hundredth Year 1982-1983</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref101" level="file">
           <did>
             <container type="folder">98</container>
             <unittitle>concert program: One Hundred first Year 1983-1984</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref102" level="file">
           <did>
             <container type="folder">99</container>
             <unittitle>“Music from the Pen of Charles Gilbert Spross” concert
@@ -938,7 +938,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref103" level="series">
         <did>
           <unitid>4</unitid>
           <unittitle>4. Middlebury College</unittitle>
@@ -956,7 +956,7 @@
         <arrangement>
           <p>Chronological</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref104" level="file">
           <did>
             <container type="folder">100</container>
             <unittitle>Middlebury College Orchestra concert program May 2,
@@ -964,7 +964,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref105" level="file">
           <did>
             <container type="folder">101</container>
             <unittitle>Middlebury College Women’s Glee Club concert program May 1,
@@ -972,7 +972,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref106" level="file">
           <did>
             <container type="folder">102</container>
             <unittitle>Middlebury College Orchestra concert program May 15,
@@ -980,7 +980,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref107" level="file">
           <did>
             <container type="folder">103</container>
             <unittitle>Twilight Musicale concert program June 14, 1931</unittitle>
@@ -988,7 +988,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref108" level="series">
         <did>
           <unitid>5</unitid>
           <unittitle>5. The Bardavon Opera House</unittitle>
@@ -1006,42 +1006,42 @@
         <arrangement>
           <p>Chronological </p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref109" level="file">
           <did>
             <container type="folder">104</container>
             <unittitle>Benefit Recital concert program December 9, 1979</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref110" level="file">
           <did>
             <container type="folder">105</container>
             <unittitle>Benefit Recital concert program May 4, 1980</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref111" level="file">
           <did>
             <container type="folder">106</container>
             <unittitle>Program for the 1980-81 Season</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref112" level="file">
           <did>
             <container type="folder">107</container>
             <unittitle>Concert Artists Guild One Plus One concert program</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref113" level="file">
           <did>
             <container type="folder">108</container>
             <unittitle>P-rogram for the 1982-83 Season</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref114" level="file">
           <did>
             <container type="folder">109</container>
             <unittitle>Concert Artists Guild the Arden Trio concert program
@@ -1049,7 +1049,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref115" level="file">
           <did>
             <container type="folder">110</container>
             <unittitle>Concert Artists Guild Alexander String Quartet concert program
@@ -1058,7 +1058,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref116" level="series">
         <did>
           <unitid>6</unitid>
           <unittitle>6. Nadia Koutzen</unittitle>
@@ -1076,14 +1076,14 @@
         <arrangement>
           <p>Chronological </p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref117" level="file">
           <did>
             <container type="folder">111</container>
             <unittitle>Town Hall Concert October 5, 1969</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref118" level="file">
           <did>
             <container type="folder">112</container>
             <unittitle>Alice Tully Hall at Lincoln Center Concert October 20,
@@ -1091,7 +1091,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref119" level="file">
           <did>
             <container type="folder">113</container>
             <unittitle>Alice Tully Hall at Lincoln Center Concert November 10,
@@ -1099,7 +1099,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref120" level="file">
           <did>
             <container type="folder">114</container>
             <unittitle>Trio Concert: Inez, Nadia and George Koutzen March 23,
@@ -1107,14 +1107,14 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref121" level="file">
           <did>
             <container type="folder">115</container>
             <unittitle>Nadia Koutzen Press Release</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref122" level="file">
           <did>
             <container type="folder">116</container>
             <unittitle>Newspaper Article: Violinist: Nadia Koutzen</unittitle>
@@ -1122,7 +1122,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref123" level="series">
         <did>
           <unitid>7</unitid>
           <unittitle>7. Miscellaneous Concert Programs</unittitle>
@@ -1139,14 +1139,14 @@
         <arrangement>
           <p>Alphabetical </p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref124" level="file">
           <did>
             <container type="folder">117</container>
             <unittitle>Bucknell University Chorale 1980/81 concert tour</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref125" level="file">
           <did>
             <container type="folder">118</container>
             <unittitle>Cadets Fine Arts Forum presents Jean-Pierre Rampal (2
@@ -1154,49 +1154,49 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref126" level="file">
           <did>
             <container type="folder">119</container>
             <unittitle>“Camelot”</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref127" level="file">
           <did>
             <container type="folder">120</container>
             <unittitle>Caramoor Center for Music and Arts</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref128" level="file">
           <did>
             <container type="folder">121</container>
             <unittitle>Cecilwood Summer Theatre</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref129" level="file">
           <did>
             <container type="folder">122</container>
             <unittitle>Chamber Music at First Presbyterian Church</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref130" level="file">
           <did>
             <container type="folder">123</container>
             <unittitle>Community United Methodist Church</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref131" level="file">
           <did>
             <container type="folder">124</container>
             <unittitle>Dartmouth Festival Orchestra</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref132" level="file">
           <did>
             <container type="folder">125</container>
             <unittitle>First Evangelical Lutheran Church Noontime Music
@@ -1204,14 +1204,14 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref133" level="file">
           <did>
             <container type="folder">126</container>
             <unittitle>“For Unto Us A Child Is Born”</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref134" level="file">
           <did>
             <container type="folder">127</container>
             <unittitle>Furman University Department of Music presents Keith Alan
@@ -1219,56 +1219,56 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref135" level="file">
           <did>
             <container type="folder">128</container>
             <unittitle>Haverford College Orchestra</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref136" level="file">
           <did>
             <container type="folder">129</container>
             <unittitle>Hudson Valley Chamber Players</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref137" level="file">
           <did>
             <container type="folder">130</container>
             <unittitle>Jacob’s Pillow Dance Festival</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref138" level="file">
           <did>
             <container type="folder">131</container>
             <unittitle>Maverick Sunday Concerts</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref139" level="file">
           <did>
             <container type="folder">132</container>
             <unittitle>Old Southeast Church</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref140" level="file">
           <did>
             <container type="folder">133</container>
             <unittitle>State University of New Paltz</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref141" level="file">
           <did>
             <container type="folder">134</container>
             <unittitle>The Concord String Quartet</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref142" level="file">
           <did>
             <container type="folder">135</container>
             <unittitle>The Dutchess Community College presents The Guarneri String
@@ -1276,7 +1276,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref143" level="file">
           <did>
             <container type="folder">136</container>
             <unittitle>The Dutchess Hall Board of Managers presents Young Uck
@@ -1284,7 +1284,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref144" level="file">
           <did>
             <container type="folder">137</container>
             <unittitle>The East Fishkill Historical Society presents “Christmas Through
@@ -1292,7 +1292,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref145" level="file">
           <did>
             <container type="folder">138</container>
             <unittitle>The fifth annual American Statistical Association Variety
@@ -1300,7 +1300,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref146" level="file">
           <did>
             <container type="folder">139</container>
             <unittitle>The Hudson Valley Chamber Music Circle presents Laura George and
@@ -1308,7 +1308,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref147" level="file">
           <did>
             <container type="folder">140</container>
             <unittitle>Vassar College Department of Drama and Africana Studies Program
@@ -1316,7 +1316,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref148" level="file">
           <did>
             <container type="folder">141</container>
             <unittitle>Violin Recital</unittitle>
@@ -1324,7 +1324,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref149" level="series">
         <did>
           <unitid>8</unitid>
           <unittitle>8. Miscellany</unittitle>
@@ -1341,49 +1341,49 @@
         <arrangement>
           <p>Alphabetical </p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref150" level="file">
           <did>
             <container type="folder">142</container>
             <unittitle>“100% Chance of Rain”</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref151" level="file">
           <did>
             <container type="folder">143</container>
             <unittitle>Brewster Flute Festival flyer</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref152" level="file">
           <did>
             <container type="folder">144</container>
             <unittitle>Guarneri String Quartet</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref153" level="file">
           <did>
             <container type="folder">145</container>
             <unittitle>Michael Rabin</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref154" level="file">
           <did>
             <container type="folder">146</container>
             <unittitle>“Notebooks of Designs” and “Approximations”</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref155" level="file">
           <did>
             <container type="folder">147</container>
             <unittitle>The Sergio Peresson Violin and Viola</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref156" level="file">
           <did>
             <container type="folder">148</container>
             <unittitle>Vassar College Conferring of Degrees June 2, 1968</unittitle>

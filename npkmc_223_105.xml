@@ -90,7 +90,7 @@
       <p>Materials are arranged chronologically.</p>
     </arrangement>
     <dsc type="combined">
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. Concert Program Scrapbooks</unittitle>
@@ -111,56 +111,56 @@
         <arrangement>
           <p>Chronological</p>
         </arrangement>
-        <c02 level="item">
+        <c02 id="ref2" level="item">
           <did>
             <unitid>1</unitid>
             <unittitle>1931-1937</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref3" level="item">
           <did>
             <unitid>2</unitid>
             <unittitle>1938-1945</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref4" level="item">
           <did>
             <unitid>3</unitid>
             <unittitle>1945-1950</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref5" level="item">
           <did>
             <unitid>4</unitid>
             <unittitle>1950-1953</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref6" level="item">
           <did>
             <unitid>5</unitid>
             <unittitle>1953-1956</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref7" level="item">
           <did>
             <unitid>6</unitid>
             <unittitle>1956-1961</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref8" level="item">
           <did>
             <unitid>7</unitid>
             <unittitle>1961-1965</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref9" level="item">
           <did>
             <unitid>8</unitid>
             <unittitle>1965-1968</unittitle>
@@ -168,7 +168,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref10" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2. Baseball Scrapbooks</unittitle>
@@ -188,21 +188,21 @@
         <arrangement>
           <p>Chronological</p>
         </arrangement>
-        <c02 level="item">
+        <c02 id="ref11" level="item">
           <did>
             <unitid>9</unitid>
             <unittitle>1906-1907</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref12" level="item">
           <did>
             <unitid>10</unitid>
             <unittitle>1907-1908</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref13" level="item">
           <did>
             <unitid>11</unitid>
             <unittitle>Elmer Steele</unittitle>

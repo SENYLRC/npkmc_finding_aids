@@ -113,7 +113,7 @@
       <p>Materials are arranged chronologically or by subject</p>
     </arrangement>
     <dsc type="combined">
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. Ship Documents</unittitle>
@@ -124,7 +124,7 @@
             <extent type="items">Number of Items: 4</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref2" level="file">
           <did>
             <unitid>1</unitid>
             <unittitle>Bill of Sale of the Schooner “Victory of Hempsted” to Gilbert D.
@@ -134,7 +134,7 @@
             <container type="folder">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref3" level="file">
           <did>
             <unitid>2</unitid>
             <unittitle>Bill of Sale of the “Marshall of Coxsackie” to William Sherwood
@@ -144,7 +144,7 @@
             <container type="folder">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref4" level="file">
           <did>
             <unitid>3</unitid>
             <unittitle>Bill of Sale of a sloop to William Sherwood by Byron
@@ -154,7 +154,7 @@
             <container type="folder">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref5" level="file">
           <did>
             <unitid>4</unitid>
             <unittitle>Lists of Hudson River Steamboats, Sloops, Barges, Brick and Hay
@@ -166,7 +166,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref6" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2. Bills and Receipts</unittitle>
@@ -177,7 +177,7 @@
             <extent type="items">Number of Items: 28</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref7" level="file">
           <did>
             <unitid>1</unitid>
             <unittitle>Receipt of funds from Stewart<![CDATA[&amp;]]> Townsend by John B.
@@ -187,7 +187,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref8" level="file">
           <did>
             <unitid>2</unitid>
             <unittitle>Receipt of funds from Stewart<![CDATA[&amp;]]> Townsend by Benjamin
@@ -197,7 +197,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref9" level="file">
           <did>
             <unitid>3</unitid>
             <unittitle>Receipt of funds from Stewart<![CDATA[&amp;]]> Townsend by Alexander
@@ -207,7 +207,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref10" level="file">
           <did>
             <unitid>4</unitid>
             <unittitle>Receipt from Stewart<![CDATA[&amp;]]> Townsend by John Bifsel for
@@ -217,7 +217,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref11" level="file">
           <did>
             <unitid>5</unitid>
             <unittitle>Bill to Captain Stewart from Thomas Gould.</unittitle>
@@ -226,7 +226,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref12" level="file">
           <did>
             <unitid>6</unitid>
             <unittitle>Receipt of funds from Captain Olmsted by George Ramsay for
@@ -236,7 +236,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref13" level="file">
           <did>
             <unitid>7</unitid>
             <unittitle>Receipt of funds from Captain Thomas Carpinter by John Pintard
@@ -246,7 +246,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref14" level="file">
           <did>
             <unitid>8</unitid>
             <unittitle>Bill and receipt of funds from Captain Monted by V.J.
@@ -256,7 +256,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref15" level="file">
           <did>
             <unitid>9</unitid>
             <unittitle>Receipt of funds from Stewart<![CDATA[&amp;]]> Townsend by Francis
@@ -266,7 +266,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref16" level="file">
           <did>
             <unitid>10</unitid>
             <unittitle>Receipt of funds from Isaiah Townsend by John Vernon.</unittitle>
@@ -275,7 +275,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref17" level="file">
           <did>
             <unitid>11</unitid>
             <unittitle>Bill and receipt of funds from Captain Stewart by Thomas and
@@ -285,7 +285,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref18" level="file">
           <did>
             <unitid>12</unitid>
             <unittitle>Measuring Bill to Robert Mott from Andrew Hegeman for
@@ -295,7 +295,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref19" level="file">
           <did>
             <unitid>13</unitid>
             <unittitle>Receipt of funds from Captain Craft of the Schooner “Mary Elmy”
@@ -305,7 +305,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref20" level="file">
           <did>
             <unitid>14</unitid>
             <unittitle>Receipt of funds from Captain Craft of the Schooner “Mary Elmy”
@@ -315,7 +315,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref21" level="file">
           <did>
             <unitid>15</unitid>
             <unittitle>Note from the Collector’s Office to Thomas Adams concerning the
@@ -325,7 +325,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref22" level="file">
           <did>
             <unitid>16</unitid>
             <unittitle>Bill and receipt of funds from the Sloop “Marshall” by Waldron
@@ -335,7 +335,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref23" level="file">
           <did>
             <unitid>17</unitid>
             <unittitle>Bill and receipt of funds from Captain Adams by Ira Hutchinson
@@ -345,7 +345,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref24" level="file">
           <did>
             <unitid>18</unitid>
             <unittitle>Bill and receipt of funds from Mr. Adams by C.<![CDATA[&amp;]]> J.L.
@@ -355,7 +355,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref25" level="file">
           <did>
             <unitid>19</unitid>
             <unittitle>Bill and receipt of funds from Gilbert Craft by Richard Browen
@@ -365,7 +365,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref26" level="file">
           <did>
             <unitid>20</unitid>
             <unittitle>Bill and receipt from Thomas Adams for freight.</unittitle>
@@ -374,7 +374,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref27" level="file">
           <did>
             <unitid>21</unitid>
             <unittitle>Bill to Boat “Meagor” for Towing.</unittitle>
@@ -383,7 +383,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref28" level="file">
           <did>
             <unitid>22</unitid>
             <unittitle>Bill and receipt of funds from Mr. Adams by Ward, Leonard
@@ -393,7 +393,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref29" level="file">
           <did>
             <unitid>23</unitid>
             <unittitle>Bill to the Canal Boat “Major” from William Bradley for
@@ -403,7 +403,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref30" level="file">
           <did>
             <unitid>24</unitid>
             <unittitle>Bill and receipt of funds from Thomas Ackerman by Everson
@@ -413,7 +413,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref31" level="file">
           <did>
             <unitid>25</unitid>
             <unittitle>Bill from the Delaware and Hudson Canal Company to Charles R.
@@ -423,7 +423,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref32" level="file">
           <did>
             <unitid>26</unitid>
             <unittitle>Trimming bill and receipt of funds from the Sloop
@@ -433,7 +433,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref33" level="file">
           <did>
             <unitid>27</unitid>
             <unittitle>Trimming bill and receipt of funds from the Sloop
@@ -443,7 +443,7 @@
             <container type="folder">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref34" level="file">
           <did>
             <unitid>28</unitid>
             <unittitle>Bill for Seasonwork on the Schooner “Mary Almy”</unittitle>
@@ -453,7 +453,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref35" level="series">
         <did>
           <unitid>3</unitid>
           <unittitle>3. Letters, Journals, Poems and Songs</unittitle>
@@ -464,7 +464,7 @@
             <extent type="items">Number of Items: 11</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref36" level="file">
           <did>
             <unitid>1</unitid>
             <unittitle>Letter to D.W. Wilson from Beekman.</unittitle>
@@ -473,7 +473,7 @@
             <container type="folder">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref37" level="file">
           <did>
             <unitid>2</unitid>
             <unittitle>Letter to Thomas Reed from his cousin Kate.</unittitle>
@@ -482,7 +482,7 @@
             <container type="folder">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref38" level="file">
           <did>
             <unitid>3</unitid>
             <unittitle>Letter to Cora Van Keuren from her cousin Jacob F.
@@ -492,7 +492,7 @@
             <container type="folder">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref39" level="file">
           <did>
             <unitid>4</unitid>
             <unittitle>Letter to Cora from her brother Leonard A. Reily.</unittitle>
@@ -501,7 +501,7 @@
             <container type="folder">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref40" level="file">
           <did>
             <unitid>5</unitid>
             <unittitle>Pages from “The Life and Adventures of Captain Thomas
@@ -511,7 +511,7 @@
             <container type="folder">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref41" level="file">
           <did>
             <unitid>6</unitid>
             <unittitle>Pages from “The Life and Adventures of Captain Thomas
@@ -521,7 +521,7 @@
             <container type="folder">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref42" level="file">
           <did>
             <unitid>7</unitid>
             <unittitle>Pages from “The Life and Adventures of Captain Thomas
@@ -531,7 +531,7 @@
             <container type="folder">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref43" level="file">
           <did>
             <unitid>8</unitid>
             <unittitle>Pages from “The Life and Adventures of Captain Thomas
@@ -541,7 +541,7 @@
             <container type="folder">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref44" level="file">
           <did>
             <unitid>9</unitid>
             <unittitle>Pages from “The Life and Adventures of Captain Thomas
@@ -551,7 +551,7 @@
             <container type="folder">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref45" level="file">
           <did>
             <unitid>10</unitid>
             <unittitle>“The Hudson River”, a poem composed by Sadye A. Beaver of
@@ -561,7 +561,7 @@
             <container type="folder">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref46" level="file">
           <did>
             <unitid>11</unitid>
             <unittitle>“The New Song of Bonapart”.</unittitle>
@@ -571,7 +571,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref47" level="series">
         <did>
           <unitid>4</unitid>
           <unittitle>4. Images</unittitle>
@@ -581,7 +581,7 @@
             <extent type="items">Number of Items: 7</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref48" level="file">
           <did>
             <unitid>1</unitid>
             <unittitle>Picture of the “Adirondack”</unittitle>
@@ -590,7 +590,7 @@
             <container type="folder">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref49" level="file">
           <did>
             <unitid>2</unitid>
             <unittitle>Picture of the Steamer “Albany”</unittitle>
@@ -599,7 +599,7 @@
             <container type="folder">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref50" level="file">
           <did>
             <unitid>3</unitid>
             <unittitle>Picture: The Hudson River Day Line Steamer “Albany”</unittitle>
@@ -608,7 +608,7 @@
             <container type="folder">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref51" level="file">
           <did>
             <unitid>4</unitid>
             <unittitle>Picture: Steamer “C. W. Morse”</unittitle>
@@ -617,7 +617,7 @@
             <container type="folder">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref52" level="file">
           <did>
             <unitid>5</unitid>
             <unittitle>Picture: New Steamer, “Rensselaer,” Citizens Line</unittitle>
@@ -626,7 +626,7 @@
             <container type="folder">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref53" level="file">
           <did>
             <unitid>6</unitid>
             <unittitle>Picture of a Boat, “Russells”</unittitle>
@@ -635,7 +635,7 @@
             <container type="folder">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref54" level="file">
           <did>
             <unitid>7</unitid>
             <unittitle>Page of Kodax Panatomic X Film showing pictures from ‘Picturesque

@@ -92,7 +92,7 @@
       <p>Materials retain their original order</p>
     </arrangement>
     <dsc type="combined">
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. Diary Excerpts</unittitle>
@@ -111,7 +111,7 @@
         <arrangement>
           <p>Original Order</p>
         </arrangement>
-        <c02 level="item">
+        <c02 id="ref2" level="item">
           <did>
             <unitid>1</unitid>
             <unittitle>Life in Poughkeepsie From 1841 to 1849</unittitle>
@@ -119,7 +119,7 @@
             <container type="folder">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref3" level="item">
           <did>
             <unitid>2</unitid>
             <unittitle>Life in Poughkeepsie From 1849 to 1851</unittitle>
@@ -127,7 +127,7 @@
             <container type="folder">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref4" level="item">
           <did>
             <unitid>3</unitid>
             <unittitle>Life in Poughkeepsie in 1860.</unittitle>
@@ -135,7 +135,7 @@
             <container type="folder">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref5" level="item">
           <did>
             <unitid>4</unitid>
             <unittitle>The Stirring Events of the First Year of the War. 1861.</unittitle>
@@ -143,7 +143,7 @@
             <container type="folder">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref6" level="item">
           <did>
             <unitid>5</unitid>
             <unittitle>Events in the Second Year of the War. 1862.</unittitle>
@@ -151,7 +151,7 @@
             <container type="folder">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref7" level="item">
           <did>
             <unitid>6</unitid>
             <unittitle>Life in Poughkeepsie From 1851 to 1854</unittitle>
@@ -159,7 +159,7 @@
             <container type="folder">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref8" level="item">
           <did>
             <unitid>7</unitid>
             <unittitle>Life in Poughkeepsie From 1854 to 1856</unittitle>
@@ -167,7 +167,7 @@
             <container type="folder">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref9" level="item">
           <did>
             <unitid>8</unitid>
             <unittitle>Events in Poughkeepsie From 1858 to 1860</unittitle>
@@ -175,7 +175,7 @@
             <container type="folder">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref10" level="item">
           <did>
             <unitid>9</unitid>
             <unittitle>Events in Poughkeepsie During the Last Year of the War.</unittitle>
@@ -183,7 +183,7 @@
             <container type="folder">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref11" level="item">
           <did>
             <unitid>10</unitid>
             <unittitle>Poughkeepsie Events in 1865 and 1866</unittitle>
@@ -191,7 +191,7 @@
             <container type="folder">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref12" level="item">
           <did>
             <unitid>11</unitid>
             <unittitle>Events in Poughkeepsie During the Busy Years 1867, 1868, 1869</unittitle>
@@ -199,7 +199,7 @@
             <container type="folder">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref13" level="item">
           <did>
             <unitid>12</unitid>
             <unittitle>Poughkeepsie Events in the Boom Years of 1870 and 1871</unittitle>
@@ -207,7 +207,7 @@
             <container type="folder">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref14" level="item">
           <did>
             <unitid>13</unitid>
             <unittitle>Life in Poughkeepsie From 1872 to 1875</unittitle>
@@ -215,7 +215,7 @@
             <container type="folder">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref15" level="item">
           <did>
             <unitid>14</unitid>
             <unittitle>Events in Poughkeepsie From 1875 to June 1880</unittitle>
@@ -224,7 +224,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref16" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2. Miscellaneous</unittitle>
@@ -243,7 +243,7 @@
         <arrangement>
           <p>Original Order</p>
         </arrangement>
-        <c02 level="item">
+        <c02 id="ref17" level="item">
           <did>
             <unitid>15</unitid>
             <unittitle>Public Officers and Boards. 1938. Poughkeepsie, New York</unittitle>
@@ -251,7 +251,7 @@
             <container type="folder">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref18" level="item">
           <did>
             <unitid>16</unitid>
             <unittitle>Franklin D. Roosevelt Home Club. Preamble and By-Laws. 1931.</unittitle>
@@ -259,7 +259,7 @@
             <container type="folder">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref19" level="item">
           <did>
             <unitid>17</unitid>
             <unittitle>Police Manual. Rules and Regulations for the Government of the

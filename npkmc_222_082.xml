@@ -167,7 +167,7 @@
       <p>Materials in series are arranged chronologically.</p>
     </arrangement>
     <dsc type="combined">
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <container type="episode">1</container>
           <unittitle>1. Episodes airing in 1986</unittitle>
@@ -181,14 +181,14 @@
         <arrangement>
           <p>Chronological</p>
         </arrangement>
-        <c02 level="item">
+        <c02 id="ref2" level="item">
           <did>
             <container type="episode">1.1</container>
             <unittitle>Voyage on the Clearwater: Riverkeeper Concept(First Copy)</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref3" level="item">
           <did>
             <container type="episode">1.2</container>
             <unittitle>Voyage on the Clearwater: Riverkeeper Concept (second copy, no
@@ -196,7 +196,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref4" level="item">
           <did>
             <container type="episode">2</container>
             <unittitle>Fishermen, barge repairs, tourism, lighthouses(Hudson River Task
@@ -204,35 +204,35 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref5" level="item">
           <did>
             <container type="episode">3</container>
             <unittitle>Dutchess County tourism, Maritime Center, and Scenic Hudson</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref6" level="item">
           <did>
             <container type="episode">4</container>
             <unittitle>Artist Elizabeth Mowry, Sailing</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref7" level="item">
           <did>
             <container type="episode">5</container>
             <unittitle>Warren McKeon, Rondout Bell, Pirate Canoe Club</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref8" level="item">
           <did>
             <container type="episode">6</container>
             <unittitle>A River Spirit</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref9" level="item">
           <did>
             <container type="episode">7</container>
             <unittitle>William O'Benson yacht, Open Space Institute, Artist Don Nice,
@@ -240,35 +240,35 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref10" level="item">
           <did>
             <container type="episode">8.1</container>
             <unittitle>Part I: Port of Albany - Ralph Manna</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref11" level="item">
           <did>
             <container type="episode">8.2</container>
             <unittitle>Part III: Port of Albany - Ralph Manna</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref12" level="item">
           <did>
             <container type="episode">9.1</container>
             <unittitle>(Segment from show) The Navigator</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref13" level="item">
           <did>
             <container type="episode">9.2</container>
             <unittitle>(Full Episode) The Navigator, Esopus Beach</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref14" level="item">
           <did>
             <container type="episode">10</container>
             <unittitle>Hudson River Museum, Hudson Valley Winery, and the Hudson River
@@ -276,70 +276,70 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref15" level="item">
           <did>
             <container type="episode">11</container>
             <unittitle>The DEC, Photographer Laura Feldman</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref16" level="item">
           <did>
             <container type="episode">12</container>
             <unittitle>Hinchey<![CDATA[&amp;]]>Ingalsbe Debate</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref17" level="item">
           <did>
             <container type="episode">13.1</container>
             <unittitle>(segment, no DVD) Steamship Society - Roger Mabie</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref18" level="item">
           <did>
             <container type="episode">13.2</container>
             <unittitle>(Full Episode) Steamship Society, Grumman Goose</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref19" level="item">
           <did>
             <container type="episode">14</container>
             <unittitle>Duck Hunters, Museum of the Hudson Hughlands</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref20" level="item">
           <did>
             <container type="episode">15</container>
             <unittitle>Wilderstein Mansion</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref21" level="item">
           <did>
             <container type="episode">16</container>
             <unittitle>Peter Dwyer, Certified Marine Services</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref22" level="item">
           <did>
             <container type="episode">17</container>
             <unittitle>Black Bear Trading Post, Clean Water Act</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref23" level="item">
           <did>
             <container type="episode">18</container>
             <unittitle>Photography by Ted Spiegel, the Poughkeepsie Railroad Bridge</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref24" level="item">
           <did>
             <container type="episode">19</container>
             <unittitle>David Crawford Mansion</unittitle>
@@ -347,7 +347,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref25" level="series">
         <did>
           <container type="episode">2</container>
           <unittitle>2. Episodes airing in 1987</unittitle>
@@ -361,56 +361,56 @@
         <arrangement>
           <p>Chronological</p>
         </arrangement>
-        <c02 level="item">
+        <c02 id="ref26" level="item">
           <did>
             <container type="episode">21</container>
             <unittitle>Ice Buoys</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref27" level="item">
           <did>
             <container type="episode">22</container>
             <unittitle>"How to Build a Boat"</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref28" level="item">
           <did>
             <container type="episode">23</container>
             <unittitle>The Eleanor Tug Boat, Bait Shop</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref29" level="item">
           <did>
             <container type="episode">24</container>
             <unittitle>Clearwater Winter Maintenance, IBM Photo Display</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref30" level="item">
           <did>
             <container type="episode">25.1</container>
             <unittitle>(original airing) Trailside Museum</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref31" level="item">
           <did>
             <container type="episode">25.2</container>
             <unittitle>(second copy) Trailside Museum</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref32" level="item">
           <did>
             <container type="episode">26.1</container>
             <unittitle>(original airing) Sewage Treatment, Photographer Ernest Warnacke</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref33" level="item">
           <did>
             <container type="episode">26.2</container>
             <unittitle>(second copy 3/4 in. tape only) Sewage Treatment, Photographer
@@ -418,28 +418,28 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref34" level="item">
           <did>
             <container type="episode">27</container>
             <unittitle>Ice Fishing, Old Photos, Mansions</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref35" level="item">
           <did>
             <container type="episode">28</container>
             <unittitle>Hudson Valley Boat Show</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref36" level="item">
           <did>
             <container type="episode">29</container>
             <unittitle>World Fishing and Outdoor Expo, Ice Yachting</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref37" level="item">
           <did>
             <container type="episode">30.1</container>
             <unittitle>(original airing 3/4 in. tape only) Fly Fishing (jumpy tape,
@@ -447,35 +447,35 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref38" level="item">
           <did>
             <container type="episode">30.2</container>
             <unittitle>(second copy) Fly Fishing</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref39" level="item">
           <did>
             <container type="episode">31</container>
             <unittitle>Bald Eagles, The "Innocent Eye" Exhibit</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref40" level="item">
           <did>
             <container type="episode">32</container>
             <unittitle>John Sanders and the PCB's in the River</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref41" level="item">
           <did>
             <container type="episode">33</container>
             <unittitle>Cleaning PCB's off Fish</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref42" level="item">
           <did>
             <container type="episode">34</container>
             <unittitle>John Cronin (Representative) Hudson River Fishermen's Association
@@ -483,70 +483,70 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref43" level="item">
           <did>
             <container type="episode">35</container>
             <unittitle>Stanley Graham - Hudson River Valley Video</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref44" level="item">
           <did>
             <container type="episode">36</container>
             <unittitle>Shad Fishing</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref45" level="item">
           <did>
             <container type="episode">37</container>
             <unittitle>Boat Safety and Regulations - U.S. Power Squadron Ralph Smith Jr.</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref46" level="item">
           <did>
             <container type="episode">38</container>
             <unittitle>Clearwater-Educational Sail</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref47" level="item">
           <did>
             <container type="episode">39</container>
             <unittitle>Woody Guthrie with Pete Seger</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref48" level="item">
           <did>
             <container type="episode">40</container>
             <unittitle>Dr. John Johnsen - Geologist</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref49" level="item">
           <did>
             <container type="episode">41</container>
             <unittitle>Andy Kahnle - DEC, Laura Keyes</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref50" level="item">
           <did>
             <container type="episode">42</container>
             <unittitle>Patrol Boats of Dutchess and Ulster County</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref51" level="item">
           <did>
             <container type="episode">43</container>
             <unittitle>Troy</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref52" level="item">
           <did>
             <container type="episode">44</container>
             <unittitle>Dr. Andrew Hendricks and the Dutch Influence and the Replica of
@@ -554,175 +554,175 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref53" level="item">
           <did>
             <container type="episode">45</container>
             <unittitle>Steve Nack and Bass Spawning, NYC Environmental Conference</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref54" level="item">
           <did>
             <container type="episode">46</container>
             <unittitle>Regatta, Skigakker, Revival of the Waterfront</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref55" level="item">
           <did>
             <container type="episode">47</container>
             <unittitle>Troy Lock and Dam</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref56" level="item">
           <did>
             <container type="episode">48</container>
             <unittitle>Water Chestnuts</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref57" level="item">
           <did>
             <container type="episode">49</container>
             <unittitle>Antique Boat Society, the Driftwood Showboat</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref58" level="item">
           <did>
             <container type="episode">50</container>
             <unittitle>Coxsackie</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref59" level="item">
           <did>
             <container type="episode">51</container>
             <unittitle>Hudson River Cruising Guide, Hudson River Symposium</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref60" level="item">
           <did>
             <container type="episode">52</container>
             <unittitle>Rip Van Winkle Boat - Sightseeing</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref61" level="item">
           <did>
             <container type="episode">53</container>
             <unittitle>Iona Land Marsh</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref62" level="item">
           <did>
             <container type="episode">54</container>
             <unittitle>Verplank Fish Hatchery</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref63" level="item">
           <did>
             <container type="episode">55</container>
             <unittitle>Hudson River Dayliner</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref64" level="item">
           <did>
             <container type="episode">56.1</container>
             <unittitle>(original airing) Little Red Lighthouse</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref65" level="item">
           <did>
             <container type="episode">56.2</container>
             <unittitle>(second copy) Little Red Lighthouse</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref66" level="item">
           <did>
             <container type="episode">56.3</container>
             <unittitle>(third copy 3/4 in. tape only) Little Red Lighthouse</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref67" level="item">
           <did>
             <container type="episode">57</container>
             <unittitle>Clermont State Historical Site</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref68" level="item">
           <did>
             <container type="episode">58</container>
             <unittitle>Photo Exhibit - Robert Ketchum, Do It Yourself Boat Building</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref69" level="item">
           <did>
             <container type="episode">60</container>
             <unittitle>Hudson River Sailboat Race</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref70" level="item">
           <did>
             <container type="episode">61</container>
             <unittitle>Driftwood, J.P. Cruise Lines</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref71" level="item">
           <did>
             <container type="episode">62</container>
             <unittitle>Historic Hudson Valley Diner Gala Event in NYC</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref72" level="item">
           <did>
             <container type="episode">63</container>
             <unittitle>Hudson River Lighthouse</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref73" level="item">
           <did>
             <container type="episode">64</container>
             <unittitle>Lil' Rip Tugboat</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref74" level="item">
           <did>
             <container type="episode">65</container>
             <unittitle>Wave Hill</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref75" level="item">
           <did>
             <container type="episode">66</container>
             <unittitle>Norrie Point Aquarium</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref76" level="item">
           <did>
             <container type="episode">67</container>
             <unittitle>A Rondout Christmas</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref77" level="item">
           <did>
             <container type="episode">68</container>
             <unittitle>Railroads</unittitle>
@@ -730,7 +730,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref78" level="series">
         <did>
           <container type="episode">3</container>
           <unittitle>3. Episodes airing in 1988</unittitle>
@@ -744,98 +744,98 @@
         <arrangement>
           <p>Chronological</p>
         </arrangement>
-        <c02 level="item">
+        <c02 id="ref79" level="item">
           <did>
             <container type="episode">69</container>
             <unittitle>Chelsea Proposed Developments</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref80" level="item">
           <did>
             <container type="episode">70</container>
             <unittitle>Hudson River Greenway Proposition</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref81" level="item">
           <did>
             <container type="episode">71</container>
             <unittitle>Bowdoin Park</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref82" level="item">
           <did>
             <container type="episode">72</container>
             <unittitle>Ned Leadbetter's Photo Exhibit</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref83" level="item">
           <did>
             <container type="episode">73</container>
             <unittitle>Hunting and Fishing Expo in Kingston Armory</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref84" level="item">
           <did>
             <container type="episode">74</container>
             <unittitle>Beach Combing</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref85" level="item">
           <did>
             <container type="episode">75</container>
             <unittitle>Water Testing - Sawmill River</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref86" level="item">
           <did>
             <container type="episode">76</container>
             <unittitle>Lenoir Preserve</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref87" level="item">
           <did>
             <container type="episode">77</container>
             <unittitle>Ice Breaker - Coast Guard Cutter Raritan</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref88" level="item">
           <did>
             <container type="episode">78</container>
             <unittitle>Boat Show and Outdoor World Expo</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref89" level="item">
           <did>
             <container type="episode">79</container>
             <unittitle>Washington Headquarters - State Historic Site</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref90" level="item">
           <did>
             <container type="episode">80</container>
             <unittitle>Brick Industry</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref91" level="item">
           <did>
             <container type="episode">81</container>
             <unittitle>Albany Steamboat Festival</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref92" level="item">
           <did>
             <container type="episode">82</container>
             <unittitle>Preparing for Spring - the Clearwater, Frank Parslow, the
@@ -843,77 +843,77 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref93" level="item">
           <did>
             <container type="episode">83</container>
             <unittitle>The Electic Launch Company</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref94" level="item">
           <did>
             <container type="episode">84</container>
             <unittitle>Bass Fishing</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref95" level="item">
           <did>
             <container type="episode">85</container>
             <unittitle>Shad Fishing</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref96" level="item">
           <did>
             <container type="episode">86</container>
             <unittitle>Bannerman's Island</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref97" level="item">
           <did>
             <container type="episode">87</container>
             <unittitle>Waterfront Planning</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref98" level="item">
           <did>
             <container type="episode">88</container>
             <unittitle>Poughkeepsie Regatta, Kingston Shad Festival</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref99" level="item">
           <did>
             <container type="episode">89.1</container>
             <unittitle>(original airing) "Funny Fish"</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref100" level="item">
           <did>
             <container type="episode">89.2</container>
             <unittitle>(second copy 3/4 in. tape only) "Funny Fish"</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref101" level="item">
           <did>
             <container type="episode">90</container>
             <unittitle>79th Street Boat Basin</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref102" level="item">
           <did>
             <container type="episode">91.1</container>
             <unittitle>(original airing) Constitution Island Marsh Canoe Trip</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref103" level="item">
           <did>
             <container type="episode">91.2</container>
             <unittitle>(second copy 3/4 in. tape only) Constitution Island Marsh Canoe
@@ -921,98 +921,98 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref104" level="item">
           <did>
             <container type="episode">92</container>
             <unittitle>Trolley Museum, Steam Voices</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref105" level="item">
           <did>
             <container type="episode">93</container>
             <unittitle>Sea Planes, Gondolas</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref106" level="item">
           <did>
             <container type="episode">94</container>
             <unittitle>The Red Hot Mamas</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref107" level="item">
           <did>
             <container type="episode">95</container>
             <unittitle>Painter John Gould, Pilot's Club Dinner</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref108" level="item">
           <did>
             <container type="episode">96</container>
             <unittitle>Peregrine Falcon</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref109" level="item">
           <did>
             <container type="episode">97</container>
             <unittitle>On the River's Second Anniversary</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref110" level="item">
           <did>
             <container type="episode">98</container>
             <unittitle>Highland Falls Marina, My Derse House</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref111" level="item">
           <did>
             <container type="episode">99</container>
             <unittitle>the Sequoia</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref112" level="item">
           <did>
             <container type="episode">100</container>
             <unittitle>Exhibit - Hudson River Ship Models</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref113" level="item">
           <did>
             <container type="episode">101</container>
             <unittitle>The Nature Conservancy and Marshes</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref114" level="item">
           <did>
             <container type="episode">102</container>
             <unittitle>Marlborough's Bicentennial</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref115" level="item">
           <did>
             <container type="episode">103</container>
             <unittitle>"The Rattlesnake," Caviar</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref116" level="item">
           <did>
             <container type="episode">104</container>
             <unittitle>Scenic Hudson's 25th Anniversary</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref117" level="item">
           <did>
             <container type="episode">105</container>
             <unittitle>Bass Tournament</unittitle>
@@ -1020,7 +1020,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref118" level="series">
         <did>
           <container type="episode">4</container>
           <unittitle>4. Episodes airing in 1989</unittitle>
@@ -1034,7 +1034,7 @@
         <arrangement>
           <p>Chronological</p>
         </arrangement>
-        <c02 level="item">
+        <c02 id="ref119" level="item">
           <did>
             <container type="episode">106</container>
             <unittitle>River Estates - Mills Mansion, Vanderbilt Mansion, and the Morse
@@ -1042,7 +1042,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref120" level="item">
           <did>
             <container type="episode">107.1</container>
             <unittitle>(original airing) Religious Estates - Marist Brothers Monastery,
@@ -1050,7 +1050,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref121" level="item">
           <did>
             <container type="episode">107.2</container>
             <unittitle>(second copy) Religious Estates - Marist Brothers Monastery, The
@@ -1058,126 +1058,126 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref122" level="item">
           <did>
             <container type="episode">108</container>
             <unittitle>Indian Point 2 Nuclear Power Plant</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref123" level="item">
           <did>
             <container type="episode">109</container>
             <unittitle>Mid-Hudson Boat Show</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref124" level="item">
           <did>
             <container type="episode">110</container>
             <unittitle>Ice-Breaker - Sturgeon Bay</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref125" level="item">
           <did>
             <container type="episode">112</container>
             <unittitle>Animal Tracking - Norrie State Park</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref126" level="item">
           <did>
             <container type="episode">113</container>
             <unittitle>Maple Syruping</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref127" level="item">
           <did>
             <container type="episode">114</container>
             <unittitle>Spring Rush, Hudson River Environmental Society Symposium</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref128" level="item">
           <did>
             <container type="episode">115</container>
             <unittitle>White Water Rafting</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref129" level="item">
           <did>
             <container type="episode">116</container>
             <unittitle>The Intrepid</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref130" level="item">
           <did>
             <container type="episode">117</container>
             <unittitle>Stockport Flats, Hudson River Club, Half Moon Replica</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref131" level="item">
           <did>
             <container type="episode">118</container>
             <unittitle>West Point Band - 1812 Overture</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref132" level="item">
           <did>
             <container type="episode">120</container>
             <unittitle>Bass River Project</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref133" level="item">
           <did>
             <container type="episode">121.1</container>
             <unittitle>(original airing) Ferry Captain, Venezuelan Explorer</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref134" level="item">
           <did>
             <container type="episode">121.2</container>
             <unittitle>(second copy 3/4 in. tape only) Ferry Captin, Venezuelan Explorer</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref135" level="item">
           <did>
             <container type="episode">123</container>
             <unittitle>Peregrine Falcon</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref136" level="item">
           <did>
             <container type="episode">124</container>
             <unittitle>Ellis Island, Sea History</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref137" level="item">
           <did>
             <container type="episode">125</container>
             <unittitle>Ashokan Reservoir</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref138" level="item">
           <did>
             <container type="episode">126.1</container>
             <unittitle>(segment) Christmas Eve at Olana</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref139" level="item">
           <did>
             <container type="episode">126.2</container>
             <unittitle>(full episode) Christmas Special at Olana, Handbell Ringers</unittitle>
@@ -1185,7 +1185,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref140" level="series">
         <did>
           <container type="episode">5</container>
           <unittitle>5. Episodes airing in 1990</unittitle>
@@ -1199,42 +1199,42 @@
         <arrangement>
           <p>Chronological</p>
         </arrangement>
-        <c02 level="item">
+        <c02 id="ref141" level="item">
           <did>
             <container type="episode">127</container>
             <unittitle>West Point Museum</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref142" level="item">
           <did>
             <container type="episode">128</container>
             <unittitle>D<![CDATA[&amp;]]> H Canal Museum</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref143" level="item">
           <did>
             <container type="episode">129</container>
             <unittitle>Wappinger Creek Bridge Controversy</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref144" level="item">
           <did>
             <container type="episode">130</container>
             <unittitle>Anton Otto Fischer - Marine Artist</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref145" level="item">
           <did>
             <container type="episode">132</container>
             <unittitle>Earth Day Special</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref146" level="item">
           <did>
             <container type="episode">133.1</container>
             <unittitle>(original airing) Model Boat Builder, Saugerties Lighthouse
@@ -1242,7 +1242,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref147" level="item">
           <did>
             <container type="episode">133.2</container>
             <unittitle>(second copy 3/4 in. tape only) Model Boat Builder, Saugerties
@@ -1250,7 +1250,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref148" level="item">
           <did>
             <container type="episode">134</container>
             <unittitle>Albany Crew, Harverstarw Marina</unittitle>
@@ -1258,7 +1258,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref149" level="series">
         <did>
           <container type="episode">6</container>
           <unittitle>6. Episodes airing in 1991 - 1993</unittitle>
@@ -1272,133 +1272,133 @@
         <arrangement>
           <p>Chronological</p>
         </arrangement>
-        <c02 level="item">
+        <c02 id="ref150" level="item">
           <did>
             <container type="episode">135</container>
             <unittitle>History of Blacks in the Hudson Valley</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref151" level="item">
           <did>
             <container type="episode">136</container>
             <unittitle>History of Whaling in the Hudson River</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref152" level="item">
           <did>
             <container type="episode">137</container>
             <unittitle>Montgomery Place</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref153" level="item">
           <did>
             <container type="episode">138</container>
             <unittitle>Benson Lossing</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref154" level="item">
           <did>
             <container type="episode">139</container>
             <unittitle>John Burroughs Part I</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref155" level="item">
           <did>
             <container type="episode">140</container>
             <unittitle>John Burroughs Part II</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref156" level="item">
           <did>
             <container type="episode">141</container>
             <unittitle>Olana Mansion</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref157" level="item">
           <did>
             <container type="episode">142</container>
             <unittitle>Desmond Estate</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref158" level="item">
           <did>
             <container type="episode">143</container>
             <unittitle>John Jay Homestead</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref159" level="item">
           <did>
             <container type="episode">144</container>
             <unittitle>Beekman Arms</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref160" level="item">
           <did>
             <container type="episode">145</container>
             <unittitle>Samuel F.B. Morse and Locust Grove</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref161" level="item">
           <did>
             <container type="episode">146</container>
             <unittitle>Roland Van Zandt</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref162" level="item">
           <did>
             <container type="episode">147</container>
             <unittitle>The Life and Times of Mathew Vassar</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref163" level="item">
           <did>
             <container type="episode">148</container>
             <unittitle>Poughkeepsie Railroad Bridge</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref164" level="item">
           <did>
             <container type="episode">149</container>
             <unittitle>New York State Military Academy</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref165" level="item">
           <did>
             <container type="episode">150</container>
             <unittitle>Conversation with Robert F. Kennedy Jr.</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref166" level="item">
           <did>
             <container type="episode">151</container>
             <unittitle>Lowell Thomas Parts I<![CDATA[&amp;]]>II</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref167" level="item">
           <did>
             <container type="episode">152</container>
             <unittitle>Early History of Central Hudson</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref168" level="item">
           <did>
             <container type="episode">153</container>
             <unittitle>Zebra Mussels in the Hudson River</unittitle>
@@ -1406,7 +1406,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref169" level="series">
         <did>
           <container type="episode">7</container>
           <unittitle>7. Extra clip videos, archives, and work tapes</unittitle>
@@ -1420,35 +1420,35 @@
         <arrangement>
           <p>Subject</p>
         </arrangement>
-        <c02 level="item">
+        <c02 id="ref170" level="item">
           <did>
             <container type="episode">Extras 1</container>
             <unittitle>Freedom Row '89</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref171" level="item">
           <did>
             <container type="episode">Extras 2</container>
             <unittitle>West Point, Bear Mountain, River Scenes, Birds</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref172" level="item">
           <did>
             <container type="episode">Extras 3</container>
             <unittitle>Various Hudson River Scenes</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref173" level="item">
           <did>
             <container type="episode">Extras 4</container>
             <unittitle>Woodstock '94 Special</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref174" level="item">
           <did>
             <container type="episode">Archive 24</container>
             <unittitle>Extra Clips - Bannerman's Island, the Clearwater, the Commander
@@ -1456,35 +1456,35 @@
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref175" level="item">
           <did>
             <container type="episode">Archive 27</container>
             <unittitle>Washington's Headquarters</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref176" level="item">
           <did>
             <container type="episode">Archive 38</container>
             <unittitle>Shots aboard the Clearwater</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref177" level="item">
           <did>
             <container type="episode">Archive 60</container>
             <unittitle>West Point Concert, Poughkeepsie Rural Cemetery</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref178" level="item">
           <did>
             <container type="episode">Archive 65</container>
             <unittitle>Extra Clips</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref179" level="item">
           <did>
             <container type="episode">Worktape 87</container>
             <unittitle>Waterfront planning (3/4 inch tape only)</unittitle>

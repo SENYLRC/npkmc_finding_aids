@@ -103,7 +103,7 @@
 				James A. Cannavino Library, Marist University.</p>
     </prefercite>
     <dsc type="combined">
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. Material on Marist Brothers</unittitle>
@@ -116,63 +116,63 @@
         <arrangement>
           <p>By subject</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref2" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Stella Maris</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref3" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Bulletin of Studies</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref4" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Holy pictures and mementos of Marist Brothers</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref5" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Memento Cards</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref6" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Post cards</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref7" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Principles of Christian and Religious Perfection</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref8" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Marcellin Champagnat pamphlet</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref9" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Playbills and programs</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref10" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>The Decade: 1946 Central Catholic High School
@@ -180,7 +180,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref11" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Marist University catalog</unittitle>
@@ -188,7 +188,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref12" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2. Personal Possessions of Thomas Steininger</unittitle>
@@ -201,91 +201,91 @@
         <arrangement>
           <p>By subject</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref13" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Letters to parents</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref14" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>1940 Retreat notes</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref15" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Photos</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref16" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>Prayer books</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref17" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Misc. papers</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref18" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Cardinal Mercier pamphlet</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref19" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>Crucifix</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref20" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>Holy water vial</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref21" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>Rosary</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref22" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>Box of crucifixes, pins and religious items</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref23" level="file">
           <did>
             <container type="folder">21</container>
             <unittitle>Box with crucifix</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref24" level="file">
           <did>
             <container type="folder">22</container>
             <unittitle>Cardinal collar</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref25" level="file">
           <did>
             <container type="folder">23</container>
             <unittitle>Rope cincture</unittitle>

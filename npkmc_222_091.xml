@@ -133,7 +133,7 @@
       <p>[Description of item, date, location of item in order of series, box  number, folder number ], in the Cornwall Pumped Storage Collection, Archives and Special Collections, James A. Cannavino Library, Marist University.</p>
     </prefercite>
     <dsc type="combined">
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. Reports</unittitle>
@@ -150,7 +150,7 @@
         <arrangement>
           <p>By subject, chronological</p>
         </arrangement>
-        <c02 level="subseries">
+        <c02 id="ref2" level="subseries">
           <did>
             <unitid>1.1</unitid>
             <unittitle>Subseries 1.1: Hudson River Ecological Studies</unittitle>
@@ -159,7 +159,7 @@
               <extent type="boxes">Box: 1 - 2</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref3" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Hudson River Ecological Study: in the area of Indian Point, April
@@ -167,7 +167,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref4" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Hudson River Ecological Study: in the area of Indian Point, Nov.
@@ -175,7 +175,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref5" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Hudson River Ecological Study: in the area of Indian Point, 1973
@@ -183,7 +183,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref6" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Hudson River Ecological Study: in the area of Indian Point, 1974
@@ -191,7 +191,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref7" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Hudson River Ecological Study: in the area of Indian Point, 1975
@@ -199,7 +199,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref8" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Semi-Annual Progress Report for Hudson River Ecological Study: in
@@ -207,7 +207,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref9" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Hudson River Ecological Study: in the area of Indian Point, 1976
@@ -215,7 +215,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref10" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Hudson River Ecological Study: in the area of Indian Point -
@@ -223,7 +223,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref11" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Hudson River Ecological Study: in the area of Indian Point, 1977
@@ -231,7 +231,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref12" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Hudson River Ecological Study: in the area of Indian Point, 1978
@@ -240,7 +240,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref13" level="subseries">
           <did>
             <unitid>1.2</unitid>
             <unittitle>Subseries 1.2: Hudson River Ecosystems Studies</unittitle>
@@ -249,7 +249,7 @@
               <extent type="boxes">Box: 3 - 4</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref14" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Hudson River Ecosystem Studies: Effects of Entrainment by the
@@ -258,7 +258,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref15" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Hudson River Ecosystem Studies: Effects of Entrainment by the
@@ -267,7 +267,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref16" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Hudson River Ecosystem Studies: Effects of Entrainment by the
@@ -276,7 +276,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref17" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Hudson River Ecosystem Studies: Semi-Annual Progress Report, 1
@@ -284,7 +284,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref18" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Hudson River Ecosystem Studies: Effects of Entrainment by the
@@ -293,7 +293,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref19" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Hudson River Ecosystem Studies: Effects of Temperature and
@@ -301,7 +301,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref20" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Hudson River Ecosystem Studies: Effects of Entrainment by the
@@ -310,7 +310,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref21" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Hudson River Ecosystem Studies: Effects of Entrainment by the
@@ -320,7 +320,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref22" level="subseries">
           <did>
             <unitid>1.3</unitid>
             <unittitle>Subseries 1.3: Multi-Plant Impact Study</unittitle>
@@ -329,7 +329,7 @@
               <extent type="boxes">Box: 4 - 6</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref23" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>1974 Year-Class Report for the Multi-Plant Impact Study of the
@@ -337,7 +337,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref24" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>1974 Year-Class Report for the Multi-Plant Impact Study of the
@@ -345,7 +345,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref25" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>1974 Year-Class Report for the Multi-Plant Impact Study of the
@@ -353,7 +353,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref26" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>1975 Year-Class Report for the Multi-Plant Impact Study of the
@@ -361,7 +361,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref27" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Semi-Annual Progress Report for the Multi-Plant Impact Study of
@@ -369,7 +369,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref28" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>First Annual Report for the Multi-Plant Impact Study of the
@@ -377,7 +377,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref29" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>First Annual Report for the Multi-Plant Impact Study of the
@@ -385,7 +385,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref30" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>1976 Year-Class Report for the Multi-Plant Impact Study of the
@@ -393,7 +393,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref31" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>1977 Year-Class Report for the Multi-Plant Impact Study of the
@@ -401,7 +401,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref32" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>1978 Year-Class Report for the Multi-Plant Impact Study of the
@@ -410,7 +410,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref33" level="subseries">
           <did>
             <unitid>1.4</unitid>
             <unittitle>Subseries 1.4: Indian Point Studies</unittitle>
@@ -419,28 +419,28 @@
               <extent type="boxes">Box: 7 - 10</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref34" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Indian Point Flume Study: First Progress Report, Aug. 1975</unittitle>
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref35" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Indian Point Flume Study: Final Report, July 1976</unittitle>
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref36" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Indian Point Generating Station a 316(a) Demonstration</unittitle>
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref37" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Indian Point Generating Station a 316(a) Demonstration, Appendix
@@ -448,7 +448,7 @@
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref38" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Indian Point Generating Station Entrainment Survival and Related
@@ -456,7 +456,7 @@
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref39" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Indian Point Generating Station Entrainment Survival and Related
@@ -464,7 +464,7 @@
               <container type="box">8</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref40" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Indian Point Generating Plants: A Hydraulic Model Study of Hudson
@@ -472,7 +472,7 @@
               <container type="box">8</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref41" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Indian Point Impingement Study Report for the Period 15 June 1972
@@ -480,7 +480,7 @@
               <container type="box">8</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref42" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Indian Point Impingement Study Report for the Period 1 January
@@ -488,7 +488,7 @@
               <container type="box">8</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref43" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Indian Point Impingement Study Report for the Period 1 January
@@ -496,7 +496,7 @@
               <container type="box">8</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref44" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Indian Point Unit No. 2<![CDATA[&amp;]]>3 - Near-Field Effects of
@@ -505,7 +505,7 @@
               <container type="box">8</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref45" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Indian Point Unit No. 2<![CDATA[&amp;]]>3 - Near-Field Effects of
@@ -513,7 +513,7 @@
               <container type="box">9</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref46" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Influence of Indian Point Unit 2 and Other Steam Electric
@@ -522,7 +522,7 @@
               <container type="box">9</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref47" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Influence of Indian Point Unit 2 and Other Steam Electric
@@ -531,7 +531,7 @@
               <container type="box">10</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref48" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Errata for: “Supplement 1 to Influence of Indian Point Unit 2 and
@@ -541,7 +541,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref49" level="subseries">
           <did>
             <unitid>1.5</unitid>
             <unittitle>Subseries 1.5: Culturing and Stocking Striped Bass
@@ -551,7 +551,7 @@
               <extent type="boxes">Box: 11 - 13</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref50" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Feasibility of Culturing and Stocking Hudson River Striped Bass:
@@ -559,7 +559,7 @@
               <container type="box">11</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref51" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Feasibility of Culturing and Stocking Hudson River Striped Bass,
@@ -567,7 +567,7 @@
               <container type="box">11</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref52" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Second Semi-Annual Report Related to the Feasibility Study for
@@ -576,7 +576,7 @@
               <container type="box">11</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref53" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Feasibility of Culturing and Stocking Hudson River Striped Bass,
@@ -584,7 +584,7 @@
               <container type="box">11</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref54" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Feasibility of Culturing and Stocking Hudson River Striped Bass,
@@ -593,7 +593,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref55" level="subseries">
           <did>
             <unitid>1.6</unitid>
             <unittitle>Subseries 1.6: Fish and Fisheries Studies</unittitle>
@@ -602,7 +602,7 @@
               <extent type="boxes">Box: 11 - 12</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref56" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Catch Efficiency of 100-ft Beach Seins for Estimating Density 
@@ -611,7 +611,7 @@
               <container type="box">11</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref57" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Cytogenetic Study of the Striped Bass from the Hudson River, Sept. 
@@ -619,7 +619,7 @@
               <container type="box">11</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref58" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>The Effects of Changes in Hydrostatic Pressure on some Hudson 
@@ -627,7 +627,7 @@
               <container type="box">11</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref59" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>The Effects of changes in Hydrostatic Pressure on some Hudson 
@@ -635,14 +635,14 @@
               <container type="box">11</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref60" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Efficiency of the 1.0m^2 Epibenthic Sled... 1978</unittitle>
               <container type="box">11</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref61" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>Efficiency of a 100-ft Beach Seine for Estimating Shore Zone 
@@ -650,7 +650,7 @@
               <container type="box">11</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref62" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>Evaluation of a Submerged Weir to Reduce Fish Impingment... 
@@ -658,7 +658,7 @@
               <container type="box">11</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref63" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Feasibility Study and Design Development Striped Bass Fish 
@@ -666,7 +666,7 @@
               <container type="box">12</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref64" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Final Report of the Synoptic Subpopulation Analysis. Phase 1, 
@@ -674,7 +674,7 @@
               <container type="box">12</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref65" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>First Annual Progress Report on Fisheries Investigations - Cornwall, 
@@ -682,7 +682,7 @@
               <container type="box">12</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref66" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Hudson River Program Fisheries Data Summary, Vol. 1, Oct. 
@@ -690,7 +690,7 @@
               <container type="box">12</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref67" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Hudson River Program Fisheries Data Summary, Vol. 2 Dec. 
@@ -698,14 +698,14 @@
               <container type="box">12</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref68" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Fisheries Survey of the Hudson River Vol. 3, March 1974</unittitle>
               <container type="box">12</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref69" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Fisheries Survey of the Hudson River Vol. 4 Revised Edition. 
@@ -713,7 +713,7 @@
               <container type="box">13</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref70" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Influence of the Proposed Cornwall Pumped Storage 
@@ -723,7 +723,7 @@
               <container type="box">13</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref71" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Influence of the Proposed Cornwall Pumped Storage Project and
@@ -733,7 +733,7 @@
               <container type="box">14</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref72" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Initial and Extended Survival or Fish... at the Indian Point 
@@ -741,7 +741,7 @@
               <container type="box">14</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref73" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Life Stage Duration Studies on Hudson River Striped Bass
@@ -749,7 +749,7 @@
               <container type="box">14</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref74" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Mortality of Striped Bass Eggs and Larvac in Nets,
@@ -757,7 +757,7 @@
               <container type="box">14</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref75" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Predation by Bluefish in the Lower Hudson River Feb. 
@@ -765,7 +765,7 @@
               <container type="box">14</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref76" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>A Preliminary Evaluation of the Potential Impact on 
@@ -773,7 +773,7 @@
               <container type="box">15</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref77" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Production of Striped Bass for Experimental Purposes 
@@ -781,7 +781,7 @@
               <container type="box">15</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref78" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Production of striped Bass for Power Plant Entrainment 
@@ -789,7 +789,7 @@
               <container type="box">15</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref79" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Racial Investigation of the Striped Bass Using Critical 
@@ -797,7 +797,7 @@
               <container type="box">15</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref80" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>The Rearing of Hudson River Striped Bass at the Edenton 
@@ -805,7 +805,7 @@
               <container type="box">15</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref81" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Report on 1978-1979 Studies to Evaluate Catch Efficiency 
@@ -813,7 +813,7 @@
               <container type="box">15</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref82" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Report on Development of a Real-Time, Two Dimensional Model 
@@ -821,7 +821,7 @@
               <container type="box">15</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref83" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Report on Relative Contribution of Hudson River Striped Bass
@@ -829,14 +829,14 @@
               <container type="box">15</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref84" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Striped Bass Rearing Experiments 1975</unittitle>
               <container type="box">15</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref85" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Striped Bass Rearing Experiments 1976</unittitle>
@@ -844,7 +844,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref86" level="subseries">
           <did>
             <unitid>1.7</unitid>
             <unittitle>Subseries 1.7: Other Scientific Studies</unittitle>
@@ -853,14 +853,14 @@
               <extent type="boxes">Box: 15</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref87" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>1975 Cornwall Transect Data Display, Aug. 1976</unittitle>
               <container type="box">15</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref88" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>Acute and Chronic Effects of Evaporative Cooling Tower Blowdown
@@ -869,14 +869,14 @@
               <container type="box">15</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref89" level="file">
             <did>
               <container type="folder">13</container>
               <unittitle>Benthic Landfill Studies: Cornwall, Final Report, Feb. 1975</unittitle>
               <container type="box">15</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref90" level="file">
             <did>
               <container type="folder">14</container>
               <unittitle>Cornwall Pumped Storage Scheme: Hydraulic Model Study of Hudson
@@ -884,7 +884,7 @@
               <container type="box">15</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref91" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>The Effects of Intakes and Associated Cooling Water Systems on
@@ -892,7 +892,7 @@
               <container type="box">16</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref92" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Evaluation of the Effectiveness of a Continuously Operating Fine
@@ -901,14 +901,14 @@
               <container type="box">16</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref93" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Gear Evaluation Studies 1974 and 1975</unittitle>
               <container type="box">16</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref94" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Hudson River Environmental Study: in the area of Ossining, Final
@@ -916,7 +916,7 @@
               <container type="box">16</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref95" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Hudson River Model Study in the Area of the Cornwall Pumped
@@ -924,7 +924,7 @@
               <container type="box">16</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref96" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Hudson River Thermal Effects Studies for Representative Species:
@@ -932,7 +932,7 @@
               <container type="box">16</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref97" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Preliminary Investigations into the Use of a Continuously
@@ -941,7 +941,7 @@
               <container type="box">16</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref98" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Survival of Entrained Ichthyoplankton and Macroinvertebrates at
@@ -949,7 +949,7 @@
               <container type="box">16</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref99" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>A Synthesis of Available Data Pertaining to Major Physicochemical
@@ -957,7 +957,7 @@
               <container type="box">16</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref100" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Thermal Effects Literature Review for Hudson River Representative
@@ -967,7 +967,7 @@
           </c03>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref101" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2. Clippings</unittitle>
@@ -984,161 +984,161 @@
         <arrangement>
           <p>Chronological</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref102" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Clippings - 1953</unittitle>
             <container type="box">17</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref103" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Clippings - 1954</unittitle>
             <container type="box">17</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref104" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Clippings - 1955</unittitle>
             <container type="box">17</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref105" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Clippings - 1956</unittitle>
             <container type="box">17</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref106" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Clippings - 1957</unittitle>
             <container type="box">17</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref107" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Clippings - 1958</unittitle>
             <container type="box">17</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref108" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Clippings - 1959</unittitle>
             <container type="box">17</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref109" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Clippings - 1960</unittitle>
             <container type="box">17</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref110" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Clippings - 1962</unittitle>
             <container type="box">17</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref111" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Clippings - Jan.-March, 1963</unittitle>
             <container type="box">17</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref112" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Clippings - April-Aug., 1963</unittitle>
             <container type="box">17</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref113" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Clippings - Sept.-Dec., 1963</unittitle>
             <container type="box">17</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref114" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Clippings - Jan.-March, 1964</unittitle>
             <container type="box">18</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref115" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Clippings - April-June, 1964</unittitle>
             <container type="box">18</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref116" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Clippings - Aug.-Dec., 1964</unittitle>
             <container type="box">18</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref117" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Clippings - Jan.-Feb., 1965</unittitle>
             <container type="box">18</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref118" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Clippings - March-April, 1965</unittitle>
             <container type="box">18</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref119" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Clippings - May-July, 1965</unittitle>
             <container type="box">19</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref120" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Clippings - Aug.-Dec., 1965</unittitle>
             <container type="box">19</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref121" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Clippings - Jan.-Feb., 1966</unittitle>
             <container type="box">19</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref122" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Clippings - March-Sept., 1966</unittitle>
             <container type="box">19</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref123" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Clippings - Sept.-Dec., 1966</unittitle>
             <container type="box">19</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref124" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Clippings - No Date</unittitle>
@@ -1146,7 +1146,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref125" level="series">
         <did>
           <unitid>3</unitid>
           <unittitle>3. Legal Documents</unittitle>
@@ -1162,7 +1162,7 @@
         <arrangement>
           <p>By subject</p>
         </arrangement>
-        <c02 level="subseries">
+        <c02 id="ref126" level="subseries">
           <did>
             <unitid>3.1</unitid>
             <unittitle>Subseries 3.1: Briefs</unittitle>
@@ -1171,7 +1171,7 @@
               <extent type="boxes">Box: 19 - 20</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref127" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Brief of Applicant, Consolidated Edison Company of New York,
@@ -1180,14 +1180,14 @@
               <container type="box">19</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref128" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Reply Brief of the Town of Cornwall, Feb. 24, 1966</unittitle>
               <container type="box">19</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref129" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Village of Cornwall Brief After Hearing in the Support of the
@@ -1196,7 +1196,7 @@
               <container type="box">19</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref130" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Brief of Applicant Consolidated Edison Company of New York, Inc.,
@@ -1204,7 +1204,7 @@
               <container type="box">19</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref131" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>Brief on Behalf of Scenic Hudson Preservation Conference,
@@ -1212,7 +1212,7 @@
               <container type="box">19</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref132" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Brief on Behalf of Scenic Hudson Preservation Conference,
@@ -1220,7 +1220,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref133" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Commission Staff Brief - Consolidated Edison Company of New York,
@@ -1228,7 +1228,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref134" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Reply Brief of Applicant Consolidated Edison Company of New York,
@@ -1236,7 +1236,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref135" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Brief on Exceptions for Applicant Consolidated Edison Company of
@@ -1244,7 +1244,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref136" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Brief Opposing Exceptions for Applicant, Consolidated Edison
@@ -1253,7 +1253,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref137" level="subseries">
           <did>
             <unitid>3.2</unitid>
             <unittitle>Subseries 3.2: Exhibits</unittitle>
@@ -1261,7 +1261,7 @@
               <extent type="boxes">Box: 20</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref138" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Callison Exhibit 1A-1I: Photographs of Storm King and Hudson
@@ -1269,7 +1269,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref139" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Eliot Exhibits #1-5: Photographs of Storm King and Hudson River -
@@ -1277,7 +1277,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref140" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Exhibits Accompanying Testimony of Staff Witness Joseph J. A.
@@ -1285,7 +1285,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref141" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Duncan Exhibits 1-2: Proposed Transmission Line Route Project
@@ -1293,7 +1293,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref142" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Mullarkey Exhibit #1-4: General Map (site), Site Plans, Cross
@@ -1302,7 +1302,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref143" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>Rutledge Exhibit #1-3: Cornwall Pumped Storage Project: Drawings
@@ -1310,7 +1310,7 @@
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref144" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>Shew Exhibit 1: Various Alternative Underground Routes Considered</unittitle>
@@ -1318,7 +1318,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref145" level="subseries">
           <did>
             <unitid>3.3</unitid>
             <unittitle>Subseries 3.3: Other Legal Documents</unittitle>
@@ -1326,42 +1326,42 @@
               <extent type="boxes">Box: 20</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref146" level="file">
             <did>
               <container type="folder">13</container>
               <unittitle>Agreement: Land Upper Res., Oct. 13, 1964</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref147" level="file">
             <did>
               <container type="folder">14</container>
               <unittitle>Agreement: Increased Cost of Operation, Oct. 13, 1964</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref148" level="file">
             <did>
               <container type="folder">15</container>
               <unittitle>Agreement: Sale of Land, Oct. 13, 1964</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref149" level="file">
             <did>
               <container type="folder">16</container>
               <unittitle>Certificate of Service - Brief Opposing Exceptions, Oct. 7, 1964</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref150" level="file">
             <did>
               <container type="folder">17</container>
               <unittitle>Direct Testimony: Fred C. Stein</unittitle>
               <container type="box">20</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref151" level="file">
             <did>
               <container type="folder">18</container>
               <unittitle>Prepared Rebuttal Testimony of Mr. M. L. Wong (opposition),
@@ -1371,7 +1371,7 @@
           </c03>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref152" level="series">
         <did>
           <unitid>4</unitid>
           <unittitle>4. Office Materials</unittitle>
@@ -1387,7 +1387,7 @@
         <arrangement>
           <p>By subject</p>
         </arrangement>
-        <c02 level="subseries">
+        <c02 id="ref153" level="subseries">
           <did>
             <unitid>4.1</unitid>
             <unittitle>Subseries 4.1: Correspondence</unittitle>
@@ -1395,35 +1395,35 @@
               <extent type="boxes">Box: 21</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref154" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Correspondence 1963</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref155" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Correspondence 1965</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref156" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Correspondence 1966</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref157" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Correspondence Not Dated</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref158" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Memorandum</unittitle>
@@ -1431,7 +1431,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref159" level="subseries">
           <did>
             <unitid>4.2</unitid>
             <unittitle>Subseries 4.2: Pamphlets and Publications</unittitle>
@@ -1440,28 +1440,28 @@
               <extent type="boxes">Box: 21 - 22</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref160" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Activities of the Botanical Institutes at Harvard, 1965-1966</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref161" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Air Pollution: The Facts</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref162" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Be a Pollution Detective</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref163" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Black Rock Forest Papers: The Issues in the Storm King
@@ -1469,7 +1469,7 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref164" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Black Rock Forest Papers: The Price of Open Space - The Need for
@@ -1477,7 +1477,7 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref165" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>Black Rock Forest Papers: Recreation Use within the Harvard Black
@@ -1485,28 +1485,28 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref166" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>Can You Talk to Language of the Astrospace Age?</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref167" level="file">
             <did>
               <container type="folder">13</container>
               <unittitle>Con Edison: Cornwall</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref168" level="file">
             <did>
               <container type="folder">14</container>
               <unittitle>The Cornwall Hydroelectric Project: Power and Beauty for Tomorrow</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref169" level="file">
             <did>
               <container type="folder">15</container>
               <unittitle>The Cornwall Local - Dec. 16, 1981<![CDATA[&amp;]]>Dec. 24, 1980
@@ -1514,7 +1514,7 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref170" level="file">
             <did>
               <container type="folder">16</container>
               <unittitle>Cornwall News<![CDATA[&amp;]]>Views: A Con Edison Public
@@ -1522,7 +1522,7 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref171" level="file">
             <did>
               <container type="folder">17</container>
               <unittitle>Cornwall Pumped-Storage Project: Answers to Question Frequently
@@ -1530,7 +1530,7 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref172" level="file">
             <did>
               <container type="folder">18</container>
               <unittitle>Danger for Sportsmen, Hunters<![CDATA[&amp;]]>Gunners, Fishermen,
@@ -1538,140 +1538,140 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref173" level="file">
             <did>
               <container type="folder">19</container>
               <unittitle>Decision on the Hudson</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref174" level="file">
             <did>
               <container type="folder">20</container>
               <unittitle>Electric Energy and the Environment</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref175" level="file">
             <did>
               <container type="folder">21</container>
               <unittitle>The Empire State Mason, Jan.-Feb., 1965</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref176" level="file">
             <did>
               <container type="folder">22</container>
               <unittitle>Fish and Power Plants</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref177" level="file">
             <did>
               <container type="folder">23</container>
               <unittitle>Focus on the Hudson: Evaluation and Proposals of Alternatives</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref178" level="file">
             <did>
               <container type="folder">24</container>
               <unittitle>The Great Battle for Storm King</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref179" level="file">
             <did>
               <container type="folder">25</container>
               <unittitle>Harper’s: “Environmentalism and the Leisure Class” Dec. 1977</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref180" level="file">
             <did>
               <container type="folder">26</container>
               <unittitle>The Hudson: Summary Report of the Hudson River Valley Commission</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref181" level="file">
             <did>
               <container type="folder">27</container>
               <unittitle>Invest in Conservation - Sportsmen’s Council</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref182" level="file">
             <did>
               <container type="folder">28</container>
               <unittitle>Jersey Angler’s News</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref183" level="file">
             <did>
               <container type="folder">29</container>
               <unittitle>Library Service to the People of New York State</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref184" level="file">
             <did>
               <container type="folder">30</container>
               <unittitle>New York’s Pure Water Progress ‘69</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref185" level="file">
             <did>
               <container type="folder">31</container>
               <unittitle>News and Views for Stockholders</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref186" level="file">
             <did>
               <container type="folder">32</container>
               <unittitle>Office for Local Government Newsletter, Jan. 17, 1966</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref187" level="file">
             <did>
               <container type="folder">33</container>
               <unittitle>Power for Tomorrow</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref188" level="file">
             <did>
               <container type="folder">34</container>
               <unittitle>The Preservation of Storm King Mountain - Information Kit</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref189" level="file">
             <did>
               <container type="folder">35</container>
               <unittitle>Preserving Our Heritage</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref190" level="file">
             <did>
               <container type="folder">36</container>
               <unittitle>Quarterly Bulletin for Common Stockholders</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref191" level="file">
             <did>
               <container type="folder">37</container>
               <unittitle>Recreation Proposal: Cornwall Pumped-Storage Project</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref192" level="file">
             <did>
               <container type="folder">38</container>
               <unittitle>Restoration and Power: Creative Conservation at
@@ -1679,28 +1679,28 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref193" level="file">
             <did>
               <container type="folder">39</container>
               <unittitle>Scenic Hudson Preservation Conference Bulletin #17, July 17, 1966</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref194" level="file">
             <did>
               <container type="folder">40</container>
               <unittitle>Scenic Hudson Preservation Conference Bulletin #18, Aug. 15, 1966</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref195" level="file">
             <did>
               <container type="folder">41</container>
               <unittitle>Scenic Hudson Preservation Conference Bulletin #19, Sept. 20, 196</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref196" level="file">
             <did>
               <container type="folder">42</container>
               <unittitle>Scenic Hudson Preservation Conference Capsule Report, Oct. 11,
@@ -1708,7 +1708,7 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref197" level="file">
             <did>
               <container type="folder">43</container>
               <unittitle>Scenic Hudson Preservation Conference: “Con Edison Must Not Build
@@ -1716,42 +1716,42 @@
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref198" level="file">
             <did>
               <container type="folder">44</container>
               <unittitle>Scenic Hudson Preservation Conference: “Position Report”</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref199" level="file">
             <did>
               <container type="folder">45</container>
               <unittitle>Scenic Hudson Preservation Conference Newsletter, Dec. 29, 1965</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref200" level="file">
             <did>
               <container type="folder">46</container>
               <unittitle>“A Stink of Dead Stripers”</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref201" level="file">
             <did>
               <container type="folder">47</container>
               <unittitle>To the Voters, Village of Cornwall Notice of Annual Election 1966</unittitle>
               <container type="box">21</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref202" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>The Truth vs. Twenty Unfounded Charges</unittitle>
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref203" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Welcome to Deerfield Valley Station</unittitle>
@@ -1759,7 +1759,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref204" level="subseries">
           <did>
             <unitid>4.3</unitid>
             <unittitle>Subseries 4.3: Research Materials</unittitle>
@@ -1770,7 +1770,7 @@
           <arrangement>
             <p>By subject</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref205" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Application of Con Edison’s Certificate of Reasonable Assurance,
@@ -1778,28 +1778,28 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref206" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Bibliography - Hudson River (Re: Con Edison Pump Storage Project)</unittitle>
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref207" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Comment Regarding Hazer<![CDATA[&amp;]]>Sawer Report</unittitle>
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref208" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Con Edison’s Proposed Hydroelectric Project, Cornwall, New York</unittitle>
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref209" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Groups and Organizations in Support of the Cornwall Project,
@@ -1807,14 +1807,14 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref210" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Hudson River Ecology: Second Symposium, Oct. 1969</unittitle>
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref211" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Hudson River Estuary Share Zone: Annotated Natural History
@@ -1822,7 +1822,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref212" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Land Use Study by the Hudson Highlands Committee of the New York
@@ -1830,28 +1830,28 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref213" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>Miscellaneous Maps (oversized)</unittitle>
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref214" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>Proposed<![CDATA[&amp;]]>Existing Facilities Map</unittitle>
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref215" level="file">
             <did>
               <container type="folder">13</container>
               <unittitle>Site Plan: Cornwall Pumped Storage Project; Hudson River</unittitle>
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref216" level="file">
             <did>
               <container type="folder">14</container>
               <unittitle>Statement of Objectives of the Constitutional Council for the
@@ -1860,7 +1860,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref217" level="subseries">
           <did>
             <unitid>4.4</unitid>
             <unittitle>Subseries 4.4: Miscellaneous Office Materials</unittitle>
@@ -1868,21 +1868,21 @@
               <extent type="boxes">Box: 22</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref218" level="file">
             <did>
               <container type="folder">15</container>
               <unittitle>Blenheim-Gilboa Pumped Storage Power Project Postcard</unittitle>
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref219" level="file">
             <did>
               <container type="folder">16</container>
               <unittitle>Button: “Dig they Won’t . . . Save the Hudson”</unittitle>
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref220" level="file">
             <did>
               <container type="folder">17</container>
               <unittitle>Comments Upon the Occasion of the 159th Annual Meeting of the
@@ -1891,7 +1891,7 @@
               <container type="box">22</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref221" level="file">
             <did>
               <container type="folder">18</container>
               <unittitle>“Consolidated Edison and the Conservationist” Class Project</unittitle>

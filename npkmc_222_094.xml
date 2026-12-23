@@ -173,7 +173,7 @@
 			</p>
     </arrangement>
     <dsc type="combined">
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. Legal Materials</unittitle>
@@ -188,42 +188,42 @@
         <arrangement>
           <p>By subject areas and roughly chronological</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref2" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Consolidated Edison Testimony, Transcripts, Appeals</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref3" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Intervenors Opposed to Con Ed</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref4" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Intervenors Pro Con Ed</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref5" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Con Ed - Testimony</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref6" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Testimony</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref7" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Project 2338 - Opinion<![CDATA[&amp;]]>Order Issuing License and
@@ -231,7 +231,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref8" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Project 2338 Opinion<![CDATA[&amp;]]>Order Denying Application for
@@ -239,7 +239,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref9" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Hearings before the Subcommittee on National Parks<![CDATA[&amp;]]>
@@ -247,63 +247,63 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref10" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Testimony</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref11" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Testimony</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref12" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Testimony - Leon H. Keyserling</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref13" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>FPC Hearings and Testimony</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref14" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Northeast Blackout<![CDATA[&amp;]]>Testimony</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref15" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Congressional Hearings - Jean Saunders Testimony</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref16" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Jean Saunders - Testimony and Statements</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref17" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>FPC Hearings</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref18" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Exhibits Accompanying Testimony of Staff Witness Joseph J.A.
@@ -312,7 +312,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref19" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2. Notes <![CDATA[&amp;]]> Publicity Materials, Printed Matter, and Clippings</unittitle>
@@ -327,56 +327,56 @@
         <arrangement>
           <p>Chronological</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref20" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Notes and Publicity Materials</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref21" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Printed Material</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref22" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Clippings</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref23" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Clippings</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref24" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Clippings</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref25" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Clippings</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref26" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Clippings</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref27" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Con Ed - Annual Reports, 1962-1965</unittitle>

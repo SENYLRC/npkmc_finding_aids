@@ -141,7 +141,7 @@
       <p>This collection is divided into six series: 1) Fred Starner's Personal Materials, 2) Hudson River Sloop Restoration Administrative Files, 3) Music, 4) Publicity Materials, 5) Scrapbooks, and 6) Miscellany</p>
     </arrangement>
     <dsc type="combined">
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. Fred Starner’s Personal Materials </unittitle>
@@ -149,7 +149,7 @@
             <extent type="boxes">Box: 1</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref2" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Month-at-a-Glance planner [also contains contacts, lullaby
@@ -158,7 +158,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref3" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Notes on collected materials</unittitle>
@@ -166,7 +166,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref4" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Notes on Hudson River Sloop Restorations's
@@ -175,7 +175,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref5" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>The Singers and the Boat: Project [notes for book
@@ -185,7 +185,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref6" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2. Hudson River Sloop Restoration Administrative Files</unittitle>
@@ -194,7 +194,7 @@
             <extent type="boxes">Boxes: 1 - 3</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref7" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Proposal for the Construction, Use and Maintenance of a Replica
@@ -203,7 +203,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref8" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Board Meetings</unittitle>
@@ -211,7 +211,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref9" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Correspondence from R. B. Weber to Pete Seegar [sic]</unittitle>
@@ -219,7 +219,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref10" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Special Newsletter</unittitle>
@@ -227,7 +227,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref11" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Correspondence from Helene Duffy to John Jones</unittitle>
@@ -235,7 +235,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref12" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Correspondence between Professor Richard Wilkie and Helene
@@ -244,7 +244,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref13" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Board Meeting Materials- Minutes and Summaries</unittitle>
@@ -252,7 +252,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref14" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Correspondence between Helene "Cookie" Duffy and Professor
@@ -261,7 +261,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref15" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Hudson River Sloop Restoration to Exhibit at N.Y. Boat
@@ -270,7 +270,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref16" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>Correspondence from Helene "Cookie" Duffy to Bill
@@ -279,7 +279,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref17" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Correspondence from Pete [Seeger] to Dick [Richard
@@ -288,7 +288,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref18" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Board Meeting Minutes</unittitle>
@@ -296,7 +296,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref19" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>North River Navigator- Progress Report</unittitle>
@@ -304,7 +304,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref20" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>Letter to volunteer crew members, signed by Pete Seeger,
@@ -314,7 +314,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref21" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>Board Meeting Materials- Minutes, Notes, Agenda, Memos,
@@ -323,7 +323,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref22" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>Lower Hudson River Basin Abatement Progress pollution
@@ -332,7 +332,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref23" level="file">
           <did>
             <container type="folder">21</container>
             <unittitle>Correspondence from Joan Tauss to Fred [Starner]</unittitle>
@@ -340,7 +340,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref24" level="file">
           <did>
             <container type="folder">22</container>
             <unittitle>Letter of resignation from Hal Cohen to Directors of HRSR [Hudson
@@ -349,7 +349,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref25" level="file">
           <did>
             <container type="folder">23</container>
             <unittitle>Letter of resignation from Vice-President Donald R. Presutti to
@@ -358,7 +358,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref26" level="file">
           <did>
             <container type="folder">24</container>
             <unittitle>Correspondence from William Taggart to Richard Wilkie</unittitle>
@@ -366,7 +366,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref27" level="file">
           <did>
             <container type="folder">25</container>
             <unittitle>Letter of resignation from Richard A. Dwelley</unittitle>
@@ -374,7 +374,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref28" level="file">
           <did>
             <container type="folder">26</container>
             <unittitle>Correspondence from Kathy L. Paulus to Jimmy Collin regarding
@@ -383,7 +383,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref29" level="file">
           <did>
             <container type="folder">27</container>
             <unittitle>Letter from President Harry Dobson to incoming board
@@ -392,7 +392,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref30" level="file">
           <did>
             <container type="folder">28</container>
             <unittitle>Fred Starner- "Suggestion; The need for two individuals in the
@@ -401,7 +401,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref31" level="file">
           <did>
             <container type="folder">29</container>
             <unittitle>Notes on Organization and Budget</unittitle>
@@ -409,7 +409,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref32" level="file">
           <did>
             <container type="folder">30</container>
             <unittitle>Board Meeting Materials- Minutes, President's Report, Treasurer's
@@ -419,7 +419,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref33" level="file">
           <did>
             <container type="folder">31</container>
             <unittitle>Extracts- Directions</unittitle>
@@ -427,7 +427,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref34" level="file">
           <did>
             <container type="folder">32</container>
             <unittitle>Call to Action by Fred Starner</unittitle>
@@ -435,7 +435,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref35" level="file">
           <did>
             <container type="folder">33</container>
             <unittitle>Correspondence from Robert G. Kimble, President of Kimbo
@@ -446,7 +446,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref36" level="file">
           <did>
             <container type="folder">34</container>
             <unittitle>Correspondence from John Corfias to Mill Malloy of Dyke College
@@ -455,7 +455,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref37" level="file">
           <did>
             <container type="folder">35</container>
             <unittitle>Memo from Harry Dobson to Board Members regarding resignation of
@@ -464,7 +464,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref38" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Correspondence from Dominick Pirone to Fred Starner</unittitle>
@@ -472,7 +472,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref39" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Letter to Dom[inick Pirone, Executive Director]</unittitle>
@@ -480,7 +480,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref40" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Press release regarding board elected 7 November 1971</unittitle>
@@ -488,7 +488,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref41" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Report of the Executive Director [Dominick Pirone]</unittitle>
@@ -496,7 +496,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref42" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Correspondence between John M. Burns, III and Dr. Fred
@@ -505,7 +505,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref43" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Notice of Special Meeting</unittitle>
@@ -513,7 +513,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref44" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>"Three New Jersey Based Hudson Polluters Named"</unittitle>
@@ -521,7 +521,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref45" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Newsletter</unittitle>
@@ -529,7 +529,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref46" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Sailing Schedule for Clearwater 1971 Season</unittitle>
@@ -537,7 +537,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref47" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Board Meeting Materials- Minutes, Agenda, Memos, Operation
@@ -547,7 +547,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref48" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Crew Member Assignment Letter</unittitle>
@@ -555,7 +555,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref49" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>News Brief</unittitle>
@@ -563,7 +563,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref50" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Letter from Reed Haslam to Board Members regarding his
@@ -572,7 +572,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref51" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>Clearwater Schedule</unittitle>
@@ -580,7 +580,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref52" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Board Elections of 1970 and 1972</unittitle>
@@ -588,7 +588,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref53" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Board Meetings</unittitle>
@@ -596,7 +596,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref54" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>Grant Application to New York State Council on the Arts draft
@@ -606,7 +606,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref55" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>Clearwater Schedule</unittitle>
@@ -614,7 +614,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref56" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>Board Meeting Minutes and Summary</unittitle>
@@ -622,7 +622,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref57" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>Correspondence from John Harris-Cronin, Ainslie Gilligan, Joseph
@@ -632,7 +632,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref58" level="file">
           <did>
             <container type="folder">21</container>
             <unittitle>Report to the Board of Director from the Office Staff</unittitle>
@@ -640,7 +640,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref59" level="file">
           <did>
             <container type="folder">22</container>
             <unittitle>Board Elections of 1974</unittitle>
@@ -648,7 +648,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref60" level="file">
           <did>
             <container type="folder">23</container>
             <unittitle>Board Meeting Materials</unittitle>
@@ -656,7 +656,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref61" level="file">
           <did>
             <container type="folder">24</container>
             <unittitle>Proposed HRSR 1975 Budget</unittitle>
@@ -664,7 +664,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref62" level="file">
           <did>
             <container type="folder">25</container>
             <unittitle>Status of current HRSR activities related to fundraising therough
@@ -673,7 +673,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref63" level="file">
           <did>
             <container type="folder">26</container>
             <unittitle>Fundraising Letters</unittitle>
@@ -681,7 +681,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref64" level="file">
           <did>
             <container type="folder">27</container>
             <unittitle>Notes from Fund-Raising Committee</unittitle>
@@ -689,7 +689,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref65" level="file">
           <did>
             <container type="folder">28</container>
             <unittitle>H. R. S. R. Financial Position, December 1974- June
@@ -698,7 +698,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref66" level="file">
           <did>
             <container type="folder">29</container>
             <unittitle>Correspondence from Walter H. Schwane [President] to Russell
@@ -707,7 +707,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref67" level="file">
           <did>
             <container type="folder">30</container>
             <unittitle>Correspondence between Michael Ross, Superintendent of Public
@@ -717,7 +717,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref68" level="file">
           <did>
             <container type="folder">31</container>
             <unittitle>Letter of resignation from J. R. Phillips</unittitle>
@@ -725,7 +725,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref69" level="file">
           <did>
             <container type="folder">32</container>
             <unittitle>PCB Controversy- "Of PCB ppms FROM GE and a SNAFU from EPA and
@@ -734,7 +734,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref70" level="file">
           <did>
             <container type="folder">33</container>
             <unittitle>Clearwater Annual Report</unittitle>
@@ -742,7 +742,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref71" level="file">
           <did>
             <container type="folder">34</container>
             <unittitle>Fundraising letter with Toshi and Peter Seeger's return
@@ -751,7 +751,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref72" level="file">
           <did>
             <container type="folder">35</container>
             <unittitle>Board Meetings</unittitle>
@@ -759,7 +759,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref73" level="file">
           <did>
             <container type="folder">36</container>
             <unittitle>Clearwater Maintenance [includes letter from Pete Seeger
@@ -768,7 +768,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref74" level="file">
           <did>
             <container type="folder">37</container>
             <unittitle>Correspondence from [Director] Walter P. Bowers, II to Angela
@@ -777,7 +777,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref75" level="file">
           <did>
             <container type="folder">38</container>
             <unittitle>PCB Controversy New York Times articles- "2 State Officials Split
@@ -787,7 +787,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref76" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Statement of Introduction to Hudson River Sloop Restoration's
@@ -796,7 +796,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref77" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Minutes of the Environmental Action Committee</unittitle>
@@ -804,7 +804,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref78" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>"The Talk of the Town" in The New Yorker</unittitle>
@@ -812,7 +812,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref79" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Dave Seymour's Hike for the Hudson River</unittitle>
@@ -820,7 +820,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref80" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>"Clearwater Calls on EPA to Rais PCB Money to $10 M[illion]" and
@@ -830,7 +830,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref81" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Report of the [By-Laws Review] Committee to the Board of
@@ -839,7 +839,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref82" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Correspondence from [Board Member] Walt to Angela Magill
@@ -848,7 +848,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref83" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>1976 Annual Hudson River Sloop Restoration, Inc.
@@ -857,7 +857,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref84" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Membership and Endowment Fund Proposals</unittitle>
@@ -865,7 +865,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref85" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Weekly Highlights</unittitle>
@@ -873,7 +873,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref86" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Board Meeting Materials- Minutes, Memo from President Angela
@@ -882,7 +882,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref87" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Clearwater Financial Program</unittitle>
@@ -890,7 +890,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref88" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Monthly Membership Reports and Weekly Highlights</unittitle>
@@ -898,7 +898,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref89" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>Lobbying and Maintenance of Tax Exempt Status</unittitle>
@@ -906,7 +906,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref90" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Clearwater Fall Seminar [including committee
@@ -915,7 +915,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref91" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Memo to the Board of Directors from Angela Magill- fundraising
@@ -924,7 +924,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref92" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>Annual Meeting of the Clearwater</unittitle>
@@ -932,7 +932,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref93" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>1977 Clearwater Treasurer's Report</unittitle>
@@ -940,7 +940,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref94" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>List of Board of Directors Members</unittitle>
@@ -948,7 +948,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref95" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>Board Meeting Materials- Minutes and Treasurer's
@@ -957,7 +957,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref96" level="file">
           <did>
             <container type="folder">21</container>
             <unittitle>Anti-Nuclear Power Policy</unittitle>
@@ -965,7 +965,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref97" level="file">
           <did>
             <container type="folder">22</container>
             <unittitle>Fundraising Plan- Memo, Mailings, and Corporation
@@ -974,7 +974,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref98" level="file">
           <did>
             <container type="folder">23</container>
             <unittitle>1978 Clearwater Treasurer's Report- For Nine Months
@@ -983,7 +983,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref99" level="file">
           <did>
             <container type="folder">24</container>
             <unittitle>1978 Clearwater Annual Meeting</unittitle>
@@ -991,7 +991,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref100" level="file">
           <did>
             <container type="folder">25</container>
             <unittitle>Executive Director's Report</unittitle>
@@ -999,7 +999,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref101" level="file">
           <did>
             <container type="folder">26</container>
             <unittitle>Board Meeting Minutes</unittitle>
@@ -1007,7 +1007,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref102" level="file">
           <did>
             <container type="folder">27</container>
             <unittitle>Board Meeting Minutes</unittitle>
@@ -1015,7 +1015,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref103" level="file">
           <did>
             <container type="folder">28</container>
             <unittitle>Sloop Club Charter Guidelines</unittitle>
@@ -1023,7 +1023,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref104" level="file">
           <did>
             <container type="folder">29</container>
             <unittitle>Board Meeting Materials- Minutes, Agenda, resolution honoring
@@ -1033,7 +1033,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref105" level="series">
         <did>
           <unitid>3</unitid>
           <unittitle>3. Music</unittitle>
@@ -1041,7 +1041,7 @@
             <extent type="boxes">Box: 3</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref106" level="file">
           <did>
             <container type="folder">30</container>
             <unittitle>Original Songs and Poems</unittitle>
@@ -1049,7 +1049,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref107" level="file">
           <did>
             <container type="folder">31</container>
             <unittitle>People and Work- Worker's Lib Song Booklet</unittitle>
@@ -1057,7 +1057,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref108" level="file">
           <did>
             <container type="folder">32</container>
             <unittitle>Traditional Songs and Poems</unittitle>
@@ -1066,7 +1066,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref109" level="series">
         <did>
           <unitid>4</unitid>
           <unittitle>4. Publicity Materials</unittitle>
@@ -1075,7 +1075,7 @@
             <extent type="boxes">Box: 3</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref110" level="file">
           <did>
             <container type="folder">33</container>
             <unittitle>Clearwater Posters [originals in oversize Bank A, Drawer
@@ -1084,7 +1084,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref111" level="file">
           <did>
             <container type="folder">34</container>
             <unittitle>Clearwater's Great Hudson River Revival Program</unittitle>
@@ -1092,7 +1092,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref112" level="file">
           <did>
             <container type="folder">35</container>
             <unittitle>Flyers [originals in Music series]</unittitle>
@@ -1100,7 +1100,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref113" level="file">
           <did>
             <container type="folder">36</container>
             <unittitle>"Swing Into Summer at Clearwater's Revival '86"
@@ -1110,7 +1110,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref114" level="series">
         <did>
           <unitid>5</unitid>
           <unittitle>5. Scrapbooks</unittitle>
@@ -1119,7 +1119,7 @@
             <extent type="boxes">Boxes: 4 - 5</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref115" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>"The Hudson Sloop Will Sail Again" in The Sunday Record
@@ -1128,7 +1128,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref116" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Clearwater Launching</unittitle>
@@ -1136,7 +1136,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref117" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Hudson Sloop [christened]</unittitle>
@@ -1144,7 +1144,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref118" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Sloop launched from South Bristol, Maine</unittitle>
@@ -1152,7 +1152,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref119" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Clearwater articles</unittitle>
@@ -1160,7 +1160,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref120" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>"Pete Seeger's Magnificent Dream: Schooner "Clearwater" Is Under
@@ -1169,7 +1169,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref121" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>"Pete Seeger: He'll Sing In Nyack After All" in The Rockland
@@ -1178,7 +1178,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref122" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>"Symbolic Ship, Clearwater, Due In Nyack" in The
@@ -1187,7 +1187,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref123" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>"Hudson Sloop Coming To Nyack" in The Rockland County
@@ -1196,7 +1196,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref124" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>"The Clearwater" in Kennebec Journal, Augusta</unittitle>
@@ -1204,7 +1204,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref125" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>"Lindsay Visits a Sloop: 'Clearwater' sails on a river that
@@ -1213,7 +1213,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref126" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Clearwater in The Journal-News, Nyack, New York</unittitle>
@@ -1221,7 +1221,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref127" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>"'Folky' People Gather" in The Rockland County
@@ -1230,7 +1230,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref128" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>"The Park Is Empty -The Sloop Is Gone" in The Journal-News,
@@ -1239,7 +1239,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref129" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>"Sloop on Voyage to Purify Hudson Spreads Zeal and Song" in The
@@ -1248,7 +1248,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref130" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>"Hope of the Hudson" in The Conservationist, State of New York,
@@ -1258,7 +1258,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref131" level="series">
         <did>
           <unitid>6</unitid>
           <unittitle>6. Miscellany</unittitle>
@@ -1267,7 +1267,7 @@
             <extent type="boxes">Box: 3</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref132" level="file">
           <did>
             <unitid>5</unitid>
             <unittitle>Proposal for the Construction, Use and Maintenance of a Replica
@@ -1277,7 +1277,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref133" level="file">
           <did>
             <unitid>6</unitid>
             <unittitle>Board Meetings</unittitle>
@@ -1286,7 +1286,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref134" level="file">
           <did>
             <unitid>7</unitid>
             <unittitle>Correspondence from R. B. Weber to Pete Seegar [sic]</unittitle>
@@ -1295,7 +1295,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref135" level="file">
           <did>
             <unitid>8</unitid>
             <unittitle>Special Newsletter</unittitle>
@@ -1304,7 +1304,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref136" level="file">
           <did>
             <unitid>9</unitid>
             <unittitle>Correspondence from Helene Duffy to John Jones</unittitle>
@@ -1313,7 +1313,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref137" level="file">
           <did>
             <unitid>10</unitid>
             <unittitle>Correspondence between Professor Richard Wilkie and Helene
@@ -1323,7 +1323,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref138" level="file">
           <did>
             <unitid>11</unitid>
             <unittitle>Board Meeting Materials- Minutes and Summaries</unittitle>
@@ -1332,7 +1332,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref139" level="file">
           <did>
             <unitid>12</unitid>
             <unittitle>Correspondence between Helene "Cookie" Duffy and Professor
@@ -1342,7 +1342,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref140" level="file">
           <did>
             <unitid>13</unitid>
             <unittitle>Hudson River Sloop Restoration to Exhibit at N.Y. Boat
@@ -1352,7 +1352,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref141" level="file">
           <did>
             <unitid>14</unitid>
             <unittitle>Correspondence from Helene "Cookie" Duffy to Bill
@@ -1362,7 +1362,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref142" level="file">
           <did>
             <unitid>15</unitid>
             <unittitle>Correspondence from Pete [Seeger] to Dick [Richard
@@ -1372,7 +1372,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref143" level="file">
           <did>
             <unitid>16</unitid>
             <unittitle>Board Meeting Minutes</unittitle>
@@ -1381,7 +1381,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref144" level="file">
           <did>
             <unitid>17</unitid>
             <unittitle>North River Navigator- Progress Report</unittitle>
@@ -1390,7 +1390,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref145" level="file">
           <did>
             <unitid>18</unitid>
             <unittitle>Letter to volunteer crew members, signed by Pete Seeger,
@@ -1401,7 +1401,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref146" level="file">
           <did>
             <unitid>19</unitid>
             <unittitle>Board Meeting Materials- Minutes, Notes, Agenda, Memos,
@@ -1411,7 +1411,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref147" level="file">
           <did>
             <unitid>20</unitid>
             <unittitle>Lower Hudson River Basin Abatement Progress pollution
@@ -1421,7 +1421,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref148" level="file">
           <did>
             <unitid>21</unitid>
             <unittitle>Correspondence from Joan Tauss to Fred [Starner]</unittitle>
@@ -1430,7 +1430,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref149" level="file">
           <did>
             <unitid>22</unitid>
             <unittitle>Letter of resignation from Hal Cohen to Directors of HRSR [Hudson
@@ -1440,7 +1440,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref150" level="file">
           <did>
             <unitid>23</unitid>
             <unittitle>Letter of resignation from Vice-President Donald R. Presutti to
@@ -1450,7 +1450,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref151" level="file">
           <did>
             <unitid>24</unitid>
             <unittitle>Correspondence from William Taggart to Richard Wilkie</unittitle>
@@ -1459,7 +1459,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref152" level="file">
           <did>
             <unitid>25</unitid>
             <unittitle>Letter of resignation from Richard A. Dwelley</unittitle>
@@ -1468,7 +1468,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref153" level="file">
           <did>
             <unitid>26</unitid>
             <unittitle>Correspondence from Kathy L. Paulus to Jimmy Collin regarding
@@ -1478,7 +1478,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref154" level="file">
           <did>
             <unitid>27</unitid>
             <unittitle>Letter from President Harry Dobson to incoming board
@@ -1488,7 +1488,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref155" level="file">
           <did>
             <unitid>28</unitid>
             <unittitle>Fred Starner- "Suggestion; The need for two individuals in the
@@ -1498,7 +1498,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref156" level="file">
           <did>
             <unitid>29</unitid>
             <unittitle>Notes on Organization and Budget</unittitle>
@@ -1507,7 +1507,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref157" level="file">
           <did>
             <unitid>30</unitid>
             <unittitle>Board Meeting Materials- Minutes, President's Report, Treasurer's
@@ -1518,7 +1518,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref158" level="file">
           <did>
             <unitid>31</unitid>
             <unittitle>Extracts- Directions</unittitle>
@@ -1527,7 +1527,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref159" level="file">
           <did>
             <unitid>32</unitid>
             <unittitle>Call to Action by Fred Starner</unittitle>
@@ -1536,7 +1536,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref160" level="file">
           <did>
             <unitid>33</unitid>
             <unittitle>Correspondence from Robert G. Kimble, President of Kimbo
@@ -1548,7 +1548,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref161" level="file">
           <did>
             <unitid>34</unitid>
             <unittitle>Correspondence from John Corfias to Mill Malloy of Dyke College
@@ -1558,7 +1558,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref162" level="file">
           <did>
             <unitid>35</unitid>
             <unittitle>Memo from Harry Dobson to Board Members regarding resignation of
@@ -1568,7 +1568,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref163" level="file">
           <did>
             <unitid>1</unitid>
             <unittitle>Correspondence from Dominick Pirone to Fred Starner</unittitle>
@@ -1577,7 +1577,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref164" level="file">
           <did>
             <unitid>2</unitid>
             <unittitle>Letter to Dom[inick Pirone, Executive Director]</unittitle>
@@ -1586,7 +1586,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref165" level="file">
           <did>
             <unitid>3</unitid>
             <unittitle>Press release regarding board elected 7 November 1971</unittitle>
@@ -1595,7 +1595,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref166" level="file">
           <did>
             <unitid>4</unitid>
             <unittitle>Report of the Executive Director [Dominick Pirone]</unittitle>
@@ -1604,7 +1604,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref167" level="file">
           <did>
             <unitid>5</unitid>
             <unittitle>Correspondence between John M. Burns, III and Dr. Fred
@@ -1614,7 +1614,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref168" level="file">
           <did>
             <unitid>6</unitid>
             <unittitle>Notice of Special Meeting</unittitle>
@@ -1623,7 +1623,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref169" level="file">
           <did>
             <unitid>7</unitid>
             <unittitle>"Three New Jersey Based Hudson Polluters Named"</unittitle>
@@ -1632,7 +1632,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref170" level="file">
           <did>
             <unitid>8</unitid>
             <unittitle>Newsletter</unittitle>
@@ -1641,7 +1641,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref171" level="file">
           <did>
             <unitid>9</unitid>
             <unittitle>Sailing Schedule for Clearwater 1971 Season</unittitle>
@@ -1650,7 +1650,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref172" level="file">
           <did>
             <unitid>10</unitid>
             <unittitle>Board Meeting Materials- Minutes, Agenda, Memos, Operation
@@ -1661,7 +1661,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref173" level="file">
           <did>
             <unitid>11</unitid>
             <unittitle>Crew Member Assignment Letter</unittitle>
@@ -1670,7 +1670,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref174" level="file">
           <did>
             <unitid>12</unitid>
             <unittitle>News Brief</unittitle>
@@ -1679,7 +1679,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref175" level="file">
           <did>
             <unitid>13</unitid>
             <unittitle>Letter from Reed Haslam to Board Members regarding his
@@ -1689,7 +1689,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref176" level="file">
           <did>
             <unitid>14</unitid>
             <unittitle>Clearwater Schedule</unittitle>
@@ -1698,7 +1698,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref177" level="file">
           <did>
             <unitid>15</unitid>
             <unittitle>Board Elections of 1970 and 1972</unittitle>
@@ -1707,7 +1707,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref178" level="file">
           <did>
             <unitid>16</unitid>
             <unittitle>Board Meetings</unittitle>
@@ -1716,7 +1716,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref179" level="file">
           <did>
             <unitid>17</unitid>
             <unittitle>Grant Application to New York State Council on the Arts draft
@@ -1727,7 +1727,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref180" level="file">
           <did>
             <unitid>18</unitid>
             <unittitle>Clearwater Schedule</unittitle>
@@ -1736,7 +1736,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref181" level="file">
           <did>
             <unitid>19</unitid>
             <unittitle>Board Meeting Minutes and Summary</unittitle>
@@ -1745,7 +1745,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref182" level="file">
           <did>
             <unitid>20</unitid>
             <unittitle>Correspondence from John Harris-Cronin, Ainslie Gilligan, Joseph
@@ -1756,7 +1756,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref183" level="file">
           <did>
             <unitid>21</unitid>
             <unittitle>Report to the Board of Director from the Office Staff</unittitle>
@@ -1765,7 +1765,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref184" level="file">
           <did>
             <unitid>22</unitid>
             <unittitle>Board Elections of 1974</unittitle>
@@ -1774,7 +1774,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref185" level="file">
           <did>
             <unitid>23</unitid>
             <unittitle>Board Meeting Materials</unittitle>
@@ -1783,7 +1783,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref186" level="file">
           <did>
             <unitid>24</unitid>
             <unittitle>Proposed HRSR 1975 Budget</unittitle>
@@ -1792,7 +1792,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref187" level="file">
           <did>
             <unitid>25</unitid>
             <unittitle>Status of current HRSR activities related to fundraising therough
@@ -1802,7 +1802,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref188" level="file">
           <did>
             <unitid>26</unitid>
             <unittitle>Fundraising Letters</unittitle>
@@ -1811,7 +1811,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref189" level="file">
           <did>
             <unitid>27</unitid>
             <unittitle>Notes from Fund-Raising Committee</unittitle>
@@ -1820,7 +1820,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref190" level="file">
           <did>
             <unitid>28</unitid>
             <unittitle>H. R. S. R. Financial Position, December 1974- June
@@ -1830,7 +1830,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref191" level="file">
           <did>
             <unitid>29</unitid>
             <unittitle>Correspondence from Walter H. Schwane [President] to Russell
@@ -1840,7 +1840,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref192" level="file">
           <did>
             <unitid>30</unitid>
             <unittitle>Correspondence between Michael Ross, Superintendent of Public
@@ -1851,7 +1851,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref193" level="file">
           <did>
             <unitid>31</unitid>
             <unittitle>Letter of resignation from J. R. Phillips</unittitle>
@@ -1860,7 +1860,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref194" level="file">
           <did>
             <unitid>32</unitid>
             <unittitle>PCB Controversy- "Of PCB ppms FROM GE and a SNAFU from EPA and
@@ -1870,7 +1870,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref195" level="file">
           <did>
             <unitid>33</unitid>
             <unittitle>Clearwater Annual Report</unittitle>
@@ -1879,7 +1879,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref196" level="file">
           <did>
             <unitid>34</unitid>
             <unittitle>Fundraising letter with Toshi and Peter Seeger's return
@@ -1889,7 +1889,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref197" level="file">
           <did>
             <unitid>35</unitid>
             <unittitle>Board Meetings</unittitle>
@@ -1898,7 +1898,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref198" level="file">
           <did>
             <unitid>36</unitid>
             <unittitle>Clearwater Maintenance [includes letter from Pete Seeger
@@ -1908,7 +1908,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref199" level="file">
           <did>
             <unitid>37</unitid>
             <unittitle>Correspondence from [Director] Walter P. Bowers, II to Angela
@@ -1918,7 +1918,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref200" level="file">
           <did>
             <unitid>38</unitid>
             <unittitle>PCB Controversy New York Times articles- "2 State Officials Split
@@ -1929,7 +1929,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref201" level="file">
           <did>
             <unitid>1</unitid>
             <unittitle>Statement of Introduction to Hudson River Sloop Restoration's
@@ -1939,7 +1939,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref202" level="file">
           <did>
             <unitid>2</unitid>
             <unittitle>Minutes of the Environmental Action Committee</unittitle>
@@ -1948,7 +1948,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref203" level="file">
           <did>
             <unitid>3</unitid>
             <unittitle>"The Talk of the Town" in The New Yorker</unittitle>
@@ -1957,7 +1957,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref204" level="file">
           <did>
             <unitid>4</unitid>
             <unittitle>Dave Seymour's Hike for the Hudson River</unittitle>
@@ -1966,7 +1966,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref205" level="file">
           <did>
             <unitid>5</unitid>
             <unittitle>"Clearwater Calls on EPA to Rais PCB Money to $10 M[illion]" and
@@ -1977,7 +1977,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref206" level="file">
           <did>
             <unitid>6</unitid>
             <unittitle>Report of the [By-Laws Review] Committee to the Board of
@@ -1987,7 +1987,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref207" level="file">
           <did>
             <unitid>7</unitid>
             <unittitle>Correspondence from [Board Member] Walt to Angela Magill
@@ -1997,7 +1997,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref208" level="file">
           <did>
             <unitid>8</unitid>
             <unittitle>1976 Annual Hudson River Sloop Restoration, Inc.
@@ -2007,7 +2007,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref209" level="file">
           <did>
             <unitid>9</unitid>
             <unittitle>Membership and Endowment Fund Proposals</unittitle>
@@ -2016,7 +2016,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref210" level="file">
           <did>
             <unitid>10</unitid>
             <unittitle>Weekly Highlights</unittitle>
@@ -2025,7 +2025,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref211" level="file">
           <did>
             <unitid>11</unitid>
             <unittitle>Board Meeting Materials- Minutes, Memo from President Angela
@@ -2035,7 +2035,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref212" level="file">
           <did>
             <unitid>12</unitid>
             <unittitle>Clearwater Financial Program</unittitle>
@@ -2044,7 +2044,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref213" level="file">
           <did>
             <unitid>13</unitid>
             <unittitle>Monthly Membership Reports and Weekly Highlights</unittitle>
@@ -2053,7 +2053,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref214" level="file">
           <did>
             <unitid>14</unitid>
             <unittitle>Lobbying and Maintenance of Tax Exempt Status</unittitle>
@@ -2062,7 +2062,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref215" level="file">
           <did>
             <unitid>15</unitid>
             <unittitle>Clearwater Fall Seminar [including committee
@@ -2072,7 +2072,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref216" level="file">
           <did>
             <unitid>16</unitid>
             <unittitle>Memo to the Board of Directors from Angela Magill- fundraising
@@ -2082,7 +2082,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref217" level="file">
           <did>
             <unitid>17</unitid>
             <unittitle>Annual Meeting of the Clearwater</unittitle>
@@ -2091,7 +2091,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref218" level="file">
           <did>
             <unitid>18</unitid>
             <unittitle>1977 Clearwater Treasurer's Report</unittitle>
@@ -2100,7 +2100,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref219" level="file">
           <did>
             <unitid>19</unitid>
             <unittitle>List of Board of Directors Members</unittitle>
@@ -2109,7 +2109,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref220" level="file">
           <did>
             <unitid>20</unitid>
             <unittitle>Board Meeting Materials- Minutes and Treasurer's
@@ -2119,7 +2119,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref221" level="file">
           <did>
             <unitid>21</unitid>
             <unittitle>Anti-Nuclear Power Policy</unittitle>
@@ -2128,7 +2128,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref222" level="file">
           <did>
             <unitid>22</unitid>
             <unittitle>Fundraising Plan- Memo, Mailings, and Corporation
@@ -2138,7 +2138,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref223" level="file">
           <did>
             <unitid>23</unitid>
             <unittitle>1978 Clearwater Treasurer's Report- For Nine Months
@@ -2148,7 +2148,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref224" level="file">
           <did>
             <unitid>24</unitid>
             <unittitle>1978 Clearwater Annual Meeting</unittitle>
@@ -2157,7 +2157,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref225" level="file">
           <did>
             <unitid>25</unitid>
             <unittitle>Executive Director's Report</unittitle>
@@ -2166,7 +2166,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref226" level="file">
           <did>
             <unitid>26</unitid>
             <unittitle>Board Meeting Minutes</unittitle>
@@ -2175,7 +2175,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref227" level="file">
           <did>
             <unitid>27</unitid>
             <unittitle>Board Meeting Minutes</unittitle>
@@ -2184,7 +2184,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref228" level="file">
           <did>
             <unitid>28</unitid>
             <unittitle>Sloop Club Charter Guidelines</unittitle>
@@ -2193,7 +2193,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref229" level="file">
           <did>
             <unitid>29</unitid>
             <unittitle>Board Meeting Materials- Minutes, Agenda, resolution honoring

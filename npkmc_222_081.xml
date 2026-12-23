@@ -162,7 +162,7 @@
       <p>Materials in these series are either arranged chronologically or by subject.</p>
     </arrangement>
     <dsc type="combined">
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. General Correspondence</unittitle>
@@ -181,371 +181,371 @@
         <arrangement>
           <p>Chronological</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref2" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Correspondence - 12/11/63</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref3" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Correspondence - 2/4/65</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref4" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Correspondence - March 1966</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref5" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Correspondence - April 1966</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref6" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Correspondence - May 1966</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref7" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Correspondence - June 1966</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref8" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Correspondence - July 1966</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref9" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Correspondence - August 1966</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref10" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Correspondence - Sept. 1966</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref11" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Correspondence - Oct. 1966</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref12" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Correspondence - Nov. 1966</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref13" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Correspondence - Dec. 1966</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref14" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Correspondence - Jan. 1967</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref15" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>Correspondence - Feb. 1967</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref16" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Correspondence - March 1967</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref17" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Correspondence - April 1967</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref18" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>Correspondence - May 1967</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref19" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>Correspondence - June 1967</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref20" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>Correspondence - August 1967</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref21" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>Correspondence - Sept. 1967</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref22" level="file">
           <did>
             <container type="folder">21</container>
             <unittitle>Correspondence - October 1967</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref23" level="file">
           <did>
             <container type="folder">22</container>
             <unittitle>Correspondence - Nov. 1967</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref24" level="file">
           <did>
             <container type="folder">23</container>
             <unittitle>Correspondence - Jan. 1968</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref25" level="file">
           <did>
             <container type="folder">24</container>
             <unittitle>Correspondence - Feb. 1968</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref26" level="file">
           <did>
             <container type="folder">25</container>
             <unittitle>Correspondence - March 1968</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref27" level="file">
           <did>
             <container type="folder">26</container>
             <unittitle>Correspondence - April 1968</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref28" level="file">
           <did>
             <container type="folder">27</container>
             <unittitle>Correspondence - May 1968</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref29" level="file">
           <did>
             <container type="folder">28</container>
             <unittitle>Correspondence - June 1968</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref30" level="file">
           <did>
             <container type="folder">29</container>
             <unittitle>Correspondence - July 1968</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref31" level="file">
           <did>
             <container type="folder">30</container>
             <unittitle>Correspondence - Aug. 1968</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref32" level="file">
           <did>
             <container type="folder">31</container>
             <unittitle>Correspondence - Sept. 1968</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref33" level="file">
           <did>
             <container type="folder">32</container>
             <unittitle>Correspondence - Oct. 1968</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref34" level="file">
           <did>
             <container type="folder">33</container>
             <unittitle>Correspondence - Nov. 1968</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref35" level="file">
           <did>
             <container type="folder">34</container>
             <unittitle>Correspondence - Dec. 1968</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref36" level="file">
           <did>
             <container type="folder">35</container>
             <unittitle>Correspondence - Jan. 1969</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref37" level="file">
           <did>
             <container type="folder">36</container>
             <unittitle>Correspondence - March 1969</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref38" level="file">
           <did>
             <container type="folder">37</container>
             <unittitle>Correspondence - April 1969</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref39" level="file">
           <did>
             <container type="folder">38</container>
             <unittitle>Correspondence - May 1969</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref40" level="file">
           <did>
             <container type="folder">39</container>
             <unittitle>Correspondence - June 1969</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref41" level="file">
           <did>
             <container type="folder">40</container>
             <unittitle>Correspondence - July 1969</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref42" level="file">
           <did>
             <container type="folder">41</container>
             <unittitle>Correspondence - August 1969</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref43" level="file">
           <did>
             <container type="folder">42</container>
             <unittitle>Correspondence - Sept. 1969</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref44" level="file">
           <did>
             <container type="folder">43</container>
             <unittitle>Correspondence - Oct. 1969</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref45" level="file">
           <did>
             <container type="folder">44</container>
             <unittitle>Correspondence - Nov. 1969</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref46" level="file">
           <did>
             <container type="folder">45</container>
             <unittitle>Correspondence - Dec. 1969</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref47" level="file">
           <did>
             <container type="folder">46</container>
             <unittitle>Correspondence - Feb. 1970</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref48" level="file">
           <did>
             <container type="folder">47</container>
             <unittitle>Correspondence - April 1970</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref49" level="file">
           <did>
             <container type="folder">48</container>
             <unittitle>Correspondence - August 1970</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref50" level="file">
           <did>
             <container type="folder">49</container>
             <unittitle>Correspondence - Sept. 1970</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref51" level="file">
           <did>
             <container type="folder">50</container>
             <unittitle>Correspondence - April 1973</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref52" level="file">
           <did>
             <container type="folder">51</container>
             <unittitle>Correspondence - April/May 1974</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref53" level="file">
           <did>
             <container type="folder">52</container>
             <unittitle>Correspondence - May/June 1978</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref54" level="file">
           <did>
             <container type="folder">53</container>
             <unittitle>Correspondence - Undated, Misc.<![CDATA[&amp;]]>Rough Drafts</unittitle>
@@ -553,7 +553,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref55" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2. Clippings</unittitle>
@@ -570,56 +570,56 @@
         <arrangement>
           <p>Chronological</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref56" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Clippings - 1962</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref57" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Clippings - 1965</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref58" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Clippings - 1966</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref59" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Clippings - 1967</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref60" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Clippings - 1968</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref61" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Clippings - 1969</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref62" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Clippings - 1970</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref63" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Clippings - Undated</unittitle>
@@ -627,7 +627,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref64" level="series">
         <did>
           <unitid>3</unitid>
           <unittitle>3. Scenic Hudson Preservation Conference</unittitle>
@@ -645,266 +645,266 @@
         <arrangement>
           <p>By subject and chronological</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref65" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>SHPC Bulletin #13, 3/3/66</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref66" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Bulletin #14, 3/31/66</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref67" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Bulletin #15, 5/17/66</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref68" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Bulletin #16, 6/1/66</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref69" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Bulletin #17, 7/7/66</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref70" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Bulletin #18, 8/15/66</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref71" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Bulletin #19, 9/20/66</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref72" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Special Bulletin, 11/7/66</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref73" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Bulletin #20, 1/4/67</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref74" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Bulletin #21, 1/13/67</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref75" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Bulletin #22, 3/28/67</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref76" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Bulletin #23, 4/25/67</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref77" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Bulletin #24, 6/13/67</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref78" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>Bulletin #26, August 1968</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref79" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Bulletin #27, Oct. 1968</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref80" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Bulletin #28, Jan. 1969</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref81" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>Bulletin #29, 2/11/69</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref82" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>Bulletin #30</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref83" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>Special Bulletin, 10/2/68</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref84" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>Scenic Hudson News - Clippings, 1971</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref85" level="file">
           <did>
             <container type="folder">21</container>
             <unittitle>Scenic Hudson News, 11/1/71</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref86" level="file">
           <did>
             <container type="folder">22</container>
             <unittitle>SHPC News, Fall 1972</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref87" level="file">
           <did>
             <container type="folder">23</container>
             <unittitle>Scenic Hudson News, Fall 1973</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref88" level="file">
           <did>
             <container type="folder">24</container>
             <unittitle>Scenic Hudson News, Spring 1974</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref89" level="file">
           <did>
             <container type="folder">25</container>
             <unittitle>Scenic Hudson News, Fall 1974</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref90" level="file">
           <did>
             <container type="folder">26</container>
             <unittitle>Scenic Hudson News, Spring 1975</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref91" level="file">
           <did>
             <container type="folder">27</container>
             <unittitle>Scenic Hudson News, Autumn 1975</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref92" level="file">
           <did>
             <container type="folder">28</container>
             <unittitle>Scenic Hudson News, Autumn 1976</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref93" level="file">
           <did>
             <container type="folder">29</container>
             <unittitle>Scenic Hudson News, Autumn 1977</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref94" level="file">
           <did>
             <container type="folder">30</container>
             <unittitle>Scenic Hudson News - Energy Update, Autumn 1977</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref95" level="file">
           <did>
             <container type="folder">31</container>
             <unittitle>Scenic Hudson News, Spring 1977</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref96" level="file">
           <did>
             <container type="folder">32</container>
             <unittitle>Scenic Hudson News, Fall 1978</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref97" level="file">
           <did>
             <container type="folder">33</container>
             <unittitle>Scenic Hudson News, Spring 1978</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref98" level="file">
           <did>
             <container type="folder">34</container>
             <unittitle>SHPC Info Kit, The Preservation of Storm King Mt.</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref99" level="file">
           <did>
             <container type="folder">35</container>
             <unittitle>Storm King Fact Sheet</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref100" level="file">
           <did>
             <container type="folder">36</container>
             <unittitle>SHPC - Storm King Fact Sheet</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref101" level="file">
           <did>
             <container type="folder">37</container>
             <unittitle>The Issue at Storm King Mountain</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref102" level="file">
           <did>
             <container type="folder">38</container>
             <unittitle>Background Memo on the Issue Creating the Storm over Storm King,
@@ -912,140 +912,140 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref103" level="file">
           <did>
             <container type="folder">39</container>
             <unittitle>Progress Memo to SHPC Activists</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref104" level="file">
           <did>
             <container type="folder">40</container>
             <unittitle>Memo, 7/13/66</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref105" level="file">
           <did>
             <container type="folder">41</container>
             <unittitle>Memo for the Information of Editors, 10/17/66</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref106" level="file">
           <did>
             <container type="folder">42</container>
             <unittitle>Memo to Scenic Hudson Committee Members, 2/10/67</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref107" level="file">
           <did>
             <container type="folder">43</container>
             <unittitle>Memo re: Expenditures, 1966 - 1967</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref108" level="file">
           <did>
             <container type="folder">44</container>
             <unittitle>Memo to Officers of SHPC, 4/13/67</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref109" level="file">
           <did>
             <container type="folder">45</container>
             <unittitle>Memo from Jim Cope, 6/21/67</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref110" level="file">
           <did>
             <container type="folder">46</container>
             <unittitle>Memo to SHPC Board Members…7/18/67</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref111" level="file">
           <did>
             <container type="folder">47</container>
             <unittitle>Memo to members of SHPC, 8/1/67</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref112" level="file">
           <did>
             <container type="folder">48</container>
             <unittitle>Memo to Officers<![CDATA[&amp;]]>Committee Members, 8/14/67</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref113" level="file">
           <did>
             <container type="folder">49</container>
             <unittitle>Memo to Editors from SHPC, 8/23/67</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref114" level="file">
           <did>
             <container type="folder">50</container>
             <unittitle>Memo to Editors from SHPC, 8/30/67</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref115" level="file">
           <did>
             <container type="folder">51</container>
             <unittitle>Memo to Executive Committee Members, 9/7/67</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref116" level="file">
           <did>
             <container type="folder">52</container>
             <unittitle>Memo, 9/21/67</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref117" level="file">
           <did>
             <container type="folder">53</container>
             <unittitle>Memo re: Schedule for Nov. 18th Voyage, 11/2/67</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref118" level="file">
           <did>
             <container type="folder">54</container>
             <unittitle>Memo: Report on the Hudson River Fishermen’s Association</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref119" level="file">
           <did>
             <container type="folder">55</container>
             <unittitle>Memo re: Dinner to Honor L.O. Rothschild, 5/15/68</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref120" level="file">
           <did>
             <container type="folder">56</container>
             <unittitle>Memo: Planning for the Event; List of Invitees, 6/7/68</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref121" level="file">
           <did>
             <container type="folder">57</container>
             <unittitle>Memo re: Decisions at Century Club Meeting, 6/13/68</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref122" level="file">
           <did>
             <container type="folder">58</container>
             <unittitle>Memo re: Mid-Year Report on Scenic Hudson Fund-Raising Campaign,
@@ -1053,14 +1053,14 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref123" level="file">
           <did>
             <container type="folder">59</container>
             <unittitle>Memo re: Oram Memorandum, 7/17/68</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref124" level="file">
           <did>
             <container type="folder">60</container>
             <unittitle>Special Memo to Groups Associated w/ Scenic Hudson in the fight
@@ -1068,308 +1068,308 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref125" level="file">
           <did>
             <container type="folder">61</container>
             <unittitle>Memo re: New Round on Storm King, 8/12/68</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref126" level="file">
           <did>
             <container type="folder">62</container>
             <unittitle>Memo to Editors from SHPC, 9/18/68</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref127" level="file">
           <did>
             <container type="folder">63</container>
             <unittitle>Memo from the Staff, 9/19/68</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref128" level="file">
           <did>
             <container type="folder">64</container>
             <unittitle>Memo re: Conversation w/ Stephen Duggan</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref129" level="file">
           <did>
             <container type="folder">65</container>
             <unittitle>Memo re: Fund Raising Activities, 11/21/68</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref130" level="file">
           <did>
             <container type="folder">66</container>
             <unittitle>Memo 12/6/68</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref131" level="file">
           <did>
             <container type="folder">67</container>
             <unittitle>Memo to Scenic Hudson Committee Members, 12/19/68</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref132" level="file">
           <did>
             <container type="folder">68</container>
             <unittitle>Memo re: Fund-Raising Program for SHPC, 1968-69</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref133" level="file">
           <did>
             <container type="folder">69</container>
             <unittitle>Memo to SHPC Board Members, 1/16/69</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref134" level="file">
           <did>
             <container type="folder">70</container>
             <unittitle>Memo to Scenic Hudson Directors<![CDATA[&amp;]]>Officers, 2/7/69</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref135" level="file">
           <did>
             <container type="folder">71</container>
             <unittitle>Special Memo to all Scenic Hudson Committee Members, 4/25/69</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref136" level="file">
           <did>
             <container type="folder">72</container>
             <unittitle>Memo to Board Members from Rod Vandivert, 10/9/69</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref137" level="file">
           <did>
             <container type="folder">73</container>
             <unittitle>Memo re: Finances and Program, 10/21/69</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref138" level="file">
           <did>
             <container type="folder">74</container>
             <unittitle>Memo re: Fortune Magazine on the Environment, 1/30/70</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref139" level="file">
           <did>
             <container type="folder">75</container>
             <unittitle>Memo re: Henry Diamond’s Storm King Decision, 8/27/71</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref140" level="file">
           <did>
             <container type="folder">76</container>
             <unittitle>Memo to Conservation Leaders</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref141" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>SHPC Meeting - Agenda, 2/16/67</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref142" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>SHPC Meeting, 5/10/67</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref143" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Notice of Meeting, 5/11/67</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref144" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>SHPC Meeting, 5/15/67</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref145" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>SHPC Meeting - Agenda, 5/15/67</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref146" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>SHPC Meeting, 5/22/67</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref147" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Notes from Octagon House Meeting, 7/11/67</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref148" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>SHPC Meeting, 1/31/68</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref149" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>SHPC Meeting, 5/16/68</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref150" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Notice of Meeting, 9/11/68</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref151" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>SHPC Meeting, 10/18/68</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref152" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>SHPC Meeting - Agenda, 11/21/68</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref153" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>SHPC Meeting - Agenda, 12/19/68</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref154" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>SHPC Meeting - Agenda, 1/16/69</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref155" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>SHPC Meeting, 3/20/69</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref156" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Rod Vandivert - Recommendations for Board Meeting, 4/17/69</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref157" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>SHPC Meeting - Agenda<![CDATA[&amp;]]>Financial Report, 4/17/69</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref158" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>SHPC Meeting - Agenda, 7/17/69</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref159" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>SHPC Meeting, 8/21/69</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref160" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>SHPC Meeting, 10/16/69</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref161" level="file">
           <did>
             <container type="folder">21</container>
             <unittitle>SHPC Meeting, 12/18/69</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref162" level="file">
           <did>
             <container type="folder">22</container>
             <unittitle>SHPC Meeting, 1/15/70</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref163" level="file">
           <did>
             <container type="folder">23</container>
             <unittitle>Notice of Meeting, 12/19/? And 3/19/?</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref164" level="file">
           <did>
             <container type="folder">24</container>
             <unittitle>SHPC Anticipated Costs in August<![CDATA[&amp;]]>Sept. 1967</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref165" level="file">
           <did>
             <container type="folder">25</container>
             <unittitle>SHPC Expenditures by Month, 1967</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref166" level="file">
           <did>
             <container type="folder">26</container>
             <unittitle>SHPC Budget Considerations, 1968</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref167" level="file">
           <did>
             <container type="folder">27</container>
             <unittitle>Financial Report, 5/16/68</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref168" level="file">
           <did>
             <container type="folder">28</container>
             <unittitle>Financial Statement, 8/16 - 9/1<![CDATA[&amp;]]>9/1 to Present
@@ -1377,224 +1377,224 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref169" level="file">
           <did>
             <container type="folder">29</container>
             <unittitle>Financial Statement, 10/18 - 10/31/68</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref170" level="file">
           <did>
             <container type="folder">30</container>
             <unittitle>Financial Statement, 11/1/68 - 11/21/68</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref171" level="file">
           <did>
             <container type="folder">31</container>
             <unittitle>Financial Statement, 11/22/68 - 12/19/68</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref172" level="file">
           <did>
             <container type="folder">32</container>
             <unittitle>SHPC Financial Statement, 6/19/69 - 7/17/69</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref173" level="file">
           <did>
             <container type="folder">33</container>
             <unittitle>SHPC Budget Analysis, 9/24/69</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref174" level="file">
           <did>
             <container type="folder">34</container>
             <unittitle>SHPC Financial Statement, 9/19/69 - 10/16/69</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref175" level="file">
           <did>
             <container type="folder">35</container>
             <unittitle>SHPC Financial Statement, 11/21/69 - 12/18/69</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref176" level="file">
           <did>
             <container type="folder">36</container>
             <unittitle>Financial Statement, 12/19/69 - 1/15/70</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref177" level="file">
           <did>
             <container type="folder">37</container>
             <unittitle>SHPC Financial Statement, 1/16/70 - 2/19/70</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref178" level="file">
           <did>
             <container type="folder">38</container>
             <unittitle>SHPC Release, 2/14/66</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref179" level="file">
           <did>
             <container type="folder">39</container>
             <unittitle>SHPC Release, 3/8/66</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref180" level="file">
           <did>
             <container type="folder">40</container>
             <unittitle>SHPC Release, 4/8/66</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref181" level="file">
           <did>
             <container type="folder">41</container>
             <unittitle>SHPC Release, 4/22/66</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref182" level="file">
           <did>
             <container type="folder">42</container>
             <unittitle>SHPC Release, 5/18/66</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref183" level="file">
           <did>
             <container type="folder">43</container>
             <unittitle>SHPC Release, 10/22/66</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref184" level="file">
           <did>
             <container type="folder">44</container>
             <unittitle>SHPC Release, 1/13/67</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref185" level="file">
           <did>
             <container type="folder">45</container>
             <unittitle>SHPC Release, 2/7/67</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref186" level="file">
           <did>
             <container type="folder">46</container>
             <unittitle>SHPC Release, 2/10/67</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref187" level="file">
           <did>
             <container type="folder">47</container>
             <unittitle>SHPC Release, 3/21/67</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref188" level="file">
           <did>
             <container type="folder">48</container>
             <unittitle>SHPC Release, 3/28/67</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref189" level="file">
           <did>
             <container type="folder">49</container>
             <unittitle>SHPC Release, 1/30/68</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref190" level="file">
           <did>
             <container type="folder">50</container>
             <unittitle>SHPC Release, 2/15/68</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref191" level="file">
           <did>
             <container type="folder">51</container>
             <unittitle>SHPC Release, 1/7/69</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref192" level="file">
           <did>
             <container type="folder">52</container>
             <unittitle>SHPC Release, 8/15/69</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref193" level="file">
           <did>
             <container type="folder">53</container>
             <unittitle>SHPC Release, 8/29/69</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref194" level="file">
           <did>
             <container type="folder">54</container>
             <unittitle>SHPC Release, 5/5/70</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref195" level="file">
           <did>
             <container type="folder">55</container>
             <unittitle>SHPC Release, 7/19/?</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref196" level="file">
           <did>
             <container type="folder">56</container>
             <unittitle>SHPC Release, 7/18/?</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref197" level="file">
           <did>
             <container type="folder">57</container>
             <unittitle>SHPC Release, 8/14/?</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref198" level="file">
           <did>
             <container type="folder">58</container>
             <unittitle>SHPC Release, 10/18/?</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref199" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Tarrytown House Meeting, Nov. 18th and 19th 1967</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref200" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Reservation Card for Tarrytown House Meeting, 11/18<![CDATA[&amp;]]>
@@ -1602,91 +1602,91 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref201" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Cruise up the Hudson on Miss Circle Line, 11/18/68</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref202" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>R.F.K. Statement on Board Miss Circle Line, 11/18/68</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref203" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Invitation, “Come w/ Us Up the Hudson River” 11/18/68</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref204" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Partial List of Invitees to 1967 Conference of SHPC</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref205" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Guest List for 1967 Conference</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref206" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Acceptances to Date for 1967 Conference</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref207" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>1967 Conference Program</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref208" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Guest List for 1969 Conservation Dinner</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref209" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Invitations to SHPC Conservation Dinner - May 26, 1969</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref210" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Seating List for 1969 SHPC Conservation Dinner</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref211" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>SHPC Position Statement for 1969 Citizens Conservation</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref212" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>1969 Citizens Conservation Dinner Program</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref213" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>1969 Citizens Conservation Dinner Program w/ a Photo of Russell
@@ -1694,14 +1694,14 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref214" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>SHPC Sponsoring Committee, As of 10/4/67</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref215" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>SHPC Officers, Executive Committee, Advisory Committee,
@@ -1709,28 +1709,28 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref216" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>SHPC Advisory Committee<![CDATA[&amp;]]>Executive Committee</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref217" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>Development Committee Workers</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref218" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>SHPC Committee Outline</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref219" level="file">
           <did>
             <container type="folder">21</container>
             <unittitle>Citizens Organizing Committee (List) for Letter of Thanks for
@@ -1738,35 +1738,35 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref220" level="file">
           <did>
             <container type="folder">22</container>
             <unittitle>Mailing List</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref221" level="file">
           <did>
             <container type="folder">23</container>
             <unittitle>Large Contributions to Scenic Hudson ($50 and Up) 12/2/66</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref222" level="file">
           <did>
             <container type="folder">24</container>
             <unittitle>List of Large Contributors to SHPC, 10/5/66</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref223" level="file">
           <did>
             <container type="folder">25</container>
             <unittitle>Large Contributors to SHPC ($50 and Up) 1966<![CDATA[&amp;]]>1967</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref224" level="file">
           <did>
             <container type="folder">26</container>
             <unittitle>Top/Tip Top Special Gift Prospects for SHPC, 1966<![CDATA[&amp;]]>
@@ -1774,7 +1774,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref225" level="file">
           <did>
             <container type="folder">27</container>
             <unittitle>Scenic Hudson Contributors to be Followed up for Larger
@@ -1782,63 +1782,63 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref226" level="file">
           <did>
             <container type="folder">28</container>
             <unittitle>Special Gift Prospects for SHPC, 9/27/67</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref227" level="file">
           <did>
             <container type="folder">29</container>
             <unittitle>Special Gift Prospects for SHPC, 3/14/68</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref228" level="file">
           <did>
             <container type="folder">30</container>
             <unittitle>SHPC Confidential Contributors List</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref229" level="file">
           <did>
             <container type="folder">31</container>
             <unittitle>Tip/Tip Top Special Gift Prospects for SHPC</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref230" level="file">
           <did>
             <container type="folder">32</container>
             <unittitle>Contributors and Friends of SHPC</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref231" level="file">
           <did>
             <container type="folder">33</container>
             <unittitle>Con Ed Stock Holders Who Have Contributed to SHPC</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref232" level="file">
           <did>
             <container type="folder">34</container>
             <unittitle>Please Note the Following Contributions</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref233" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>SHPC Position Report, March 1966</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref234" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Action Letter…A New Storm King Crisis - The Palisades Park,
@@ -1846,56 +1846,56 @@
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref235" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>SHPC Fund-Raising Activities, 5/15/67</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref236" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>SHPC Progress Report, 1968</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref237" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>SHPC Copy of General Fund-Raising Letter</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref238" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>1968 National Conservation Achievement Program</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref239" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>SHPC Budget Info, 6/12/67</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref240" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>SHPC Pamphlet “Con Ed Must Not Build at Storm King”</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref241" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>“Remember the Hudson River”</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref242" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Letter on Behalf of SHPC by Cornelia Otis Skinner - Soliciting
@@ -1903,63 +1903,63 @@
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref243" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>SHPC Appeal Letter, Fall 1966</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref244" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>SHPC Letter Soliciting Donations</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref245" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Invitations to Scenic Hudson Events</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref246" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>SHPC Capsule Report, 10/11/66</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref247" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Progress Report, Scenic Hudson Events for 1970</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref248" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Issue - Preservation of the Scenic Hudson Gorge</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref249" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>Excerpt from “Fortune”<![CDATA[&amp;]]>SHPC Response, 3/66</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref250" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>Events for Scenic Hudson in the New York Area</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref251" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>SHPC Program Outline As of 8/13/69 - History of River Through
@@ -1967,63 +1967,63 @@
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref252" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>SHPC Job Assignments for Rod Vandivert, 6/19/67</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref253" level="file">
           <did>
             <container type="folder">21</container>
             <unittitle>SHPC We Need Immediate Help, 11/21/68</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref254" level="file">
           <did>
             <container type="folder">22</container>
             <unittitle>SHPC Answer to Electrical World Ad in the N.Y. Times, 10/6/69</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref255" level="file">
           <did>
             <container type="folder">23</container>
             <unittitle>Scenic Hudson Preservation Conference - Deserves Your Support</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref256" level="file">
           <did>
             <container type="folder">24</container>
             <unittitle>A Friend of the River - SHPC</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref257" level="file">
           <did>
             <container type="folder">25</container>
             <unittitle>SHPC Presents Humanity’s River</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref258" level="file">
           <did>
             <container type="folder">26</container>
             <unittitle>List of Interventions on the Side of SHPC</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref259" level="file">
           <did>
             <container type="folder">27</container>
             <unittitle>Discussion: Creation of a National Trust (Pamphlet)</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref260" level="file">
           <did>
             <container type="folder">28</container>
             <unittitle>SHPC Reply Card to Mr. Nueberger, Mrs. Davidson,<![CDATA[&amp;]]>
@@ -2031,21 +2031,21 @@
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref261" level="file">
           <did>
             <container type="folder">29</container>
             <unittitle>SHPC - An Urgent Report<![CDATA[&amp;]]>Request, 1/10/67</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref262" level="file">
           <did>
             <container type="folder">30</container>
             <unittitle>SHPC Special<![CDATA[&amp;]]>Urgent, 9/30/66</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref263" level="file">
           <did>
             <container type="folder">31</container>
             <unittitle>Costs of Alternative Facilities, Fund-Raising Report, Personnel
@@ -2053,35 +2053,35 @@
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref264" level="file">
           <did>
             <container type="folder">32</container>
             <unittitle>Some Proposals for SHPC, 9/19/68</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref265" level="file">
           <did>
             <container type="folder">33</container>
             <unittitle>Luce Letters</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref266" level="file">
           <did>
             <container type="folder">34</container>
             <unittitle>Important Notice…Contributions, 7/1/66</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref267" level="file">
           <did>
             <container type="folder">35</container>
             <unittitle>Letter to Citizens - Winter 1973</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref268" level="file">
           <did>
             <container type="folder">36</container>
             <unittitle>Letter on Behalf of SHPC by Beatrice Abbot Duggan - Soliciting
@@ -2089,112 +2089,112 @@
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref269" level="file">
           <did>
             <container type="folder">37</container>
             <unittitle>Estimate of Costs for SHPC Mailing Materials</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref270" level="file">
           <did>
             <container type="folder">38</container>
             <unittitle>A Petition to the FPC by Members<![CDATA[&amp;]]>Supporters of SHPC</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref271" level="file">
           <did>
             <container type="folder">39</container>
             <unittitle>SHPC - The Year of Decision</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref272" level="file">
           <did>
             <container type="folder">40</container>
             <unittitle>SHPC History<![CDATA[&amp;]]>Statement of Position</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref273" level="file">
           <did>
             <container type="folder">41</container>
             <unittitle>SHPC List of Affiliated Organizations</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref274" level="file">
           <did>
             <container type="folder">42</container>
             <unittitle>SHPC - Events to Focus Attention on Hudson Highlands</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref275" level="file">
           <did>
             <container type="folder">43</container>
             <unittitle>SHPC - Pamphlet (Undated)</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref276" level="file">
           <did>
             <container type="folder">44</container>
             <unittitle>Prototype for SHPC Letterhead, Envelopes, Postcards, etc…</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref277" level="file">
           <did>
             <container type="folder">45</container>
             <unittitle>SHPC Guide Sheet - May Mailings</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref278" level="file">
           <did>
             <container type="folder">46</container>
             <unittitle>SHPC New York Times Clipping w/ Bulletin 15, 1966</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref279" level="file">
           <did>
             <container type="folder">47</container>
             <unittitle>Report from SHPC 1970-71</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref280" level="file">
           <did>
             <container type="folder">48</container>
             <unittitle>SHPC Latest Flash Bulletin</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref281" level="file">
           <did>
             <container type="folder">49</container>
             <unittitle>SHPC Late News Flash</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref282" level="file">
           <did>
             <container type="folder">50</container>
             <unittitle>Misc. SHPC - Envelopes, Reply Cards</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref283" level="file">
           <did>
             <container type="folder">51</container>
             <unittitle>SHPC Misc. Notes</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref284" level="file">
           <did>
             <container type="folder">52</container>
             <unittitle>SHPC Notes, Drafts of Letters, Mailing Lists, Misc. SHPC</unittitle>
@@ -2202,7 +2202,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref285" level="series">
         <did>
           <unitid>4</unitid>
           <unittitle>4. Printed Matter</unittitle>
@@ -2219,14 +2219,14 @@
         <arrangement>
           <p>Roughly by subject</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref286" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>National Geographic, March 1962</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref287" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Report on Pollution of the Hudson River<![CDATA[&amp;]]>Its
@@ -2234,35 +2234,35 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref288" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Today and Tomorrow in Air Pollution</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref289" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>The Waterfront</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref290" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Progress Report - Water Pollution Control, N.Y.S. 9/65 - 9/67</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref291" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>The Manhattan Waterfront Prospects<![CDATA[&amp;]]>Problems, 4/65</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref292" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Cornwall News and Views (A Con Ed Public Information Service)
@@ -2270,7 +2270,7 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref293" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>The Cornwall Project, The Truth vs. 20 Unfounded Charges - Con
@@ -2278,63 +2278,63 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref294" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Con Ed Regional Planning, Save Our Deteriorating Environment</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref295" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Lectures on Water Conservation, Report #7, Oct. 1968</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref296" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Save Cayuga Lake, Newsletters #2, Nov. 1968</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref297" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>The Hudson River Lighthouses</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref298" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Focus on the Hudson</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref299" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>Developing<![CDATA[&amp;]]>Managing the Water Resources of N.Y.S.</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref300" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Tourist Guide to the Hudson Valley</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref301" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Sierra Club Bulletin</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref302" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>The Cornwall Hydroelectric Project - Power<![CDATA[&amp;]]>Beauty
@@ -2342,28 +2342,28 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref303" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>Cornwall Pumped Storage Project</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref304" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>Government Land Acquisition, New York Edition</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref305" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>Reader’s Digest “America the Formerly Beautiful”</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref306" level="file">
           <did>
             <container type="folder">21</container>
             <unittitle>S.H.P.C. Pamphlet “Are You a Misinformed Birdwatcher, Nature
@@ -2371,35 +2371,35 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref307" level="file">
           <did>
             <container type="folder">22</container>
             <unittitle>How Can I Help the Hudson?</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref308" level="file">
           <did>
             <container type="folder">23</container>
             <unittitle>S.H.P.C. Strom King Pamphlet</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref309" level="file">
           <did>
             <container type="folder">24</container>
             <unittitle>The Argonaut - Vol. XVI no. 4, Vol. XVII no. 1<![CDATA[&amp;]]>5</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref310" level="file">
           <did>
             <container type="folder">25</container>
             <unittitle>Con Ed Pamphlets - “Power for Tomorrow” “The Cornwall Project”</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref311" level="file">
           <did>
             <container type="folder">26</container>
             <unittitle>“If You’re Unhappy About New York Air, We’re Twice as Unhappy”
@@ -2407,49 +2407,49 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref312" level="file">
           <did>
             <container type="folder">27</container>
             <unittitle>National Parks Association</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref313" level="file">
           <did>
             <container type="folder">28</container>
             <unittitle>Scenic Hudson Preservation Conference Deserves Your Support</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref314" level="file">
           <did>
             <container type="folder">29</container>
             <unittitle>“The Time is Now” The Hudson River Conservation Society, Inc.</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref315" level="file">
           <did>
             <container type="folder">30</container>
             <unittitle>Cluster Development by William H. Whyte</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref316" level="file">
           <did>
             <container type="folder">31</container>
             <unittitle>Grand Canyon of the Living Colorado</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref317" level="file">
           <did>
             <container type="folder">32</container>
             <unittitle>Action for Clean Waters</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref318" level="file">
           <did>
             <container type="folder">33</container>
             <unittitle>Joint Legislative Committee on National Resources, 1965 Annual
@@ -2457,35 +2457,35 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref319" level="file">
           <did>
             <container type="folder">34</container>
             <unittitle>What is…The Hudson River Valley Commission?</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref320" level="file">
           <did>
             <container type="folder">35</container>
             <unittitle>(HRVC) Rules and Regulations for Project Review, July 1967</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref321" level="file">
           <did>
             <container type="folder">36</container>
             <unittitle>Program for Lawyers Committee for Civil Rights Under Law</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref322" level="file">
           <did>
             <container type="folder">37</container>
             <unittitle>The Community Committee - The Brooklyn Museum - Dates to Remember</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref323" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>The Hudson - Historic Sites - State of New York Hudson River
@@ -2493,49 +2493,49 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref324" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>The Hudson - Summary Report of the Hudson River Valley Commission</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref325" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>The Hudson - Biological Resources - State of New York HRVC</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref326" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>The Hudson - Water Resources State of N.Y., HRVC</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref327" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Panorama of the Hudson</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref328" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>HRVC Newsletter - Vol. No. 6-9</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref329" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>The Water Resources of New York State</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref330" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Hudson River Valley Commission Act (Chapter 345, Laws of 1966 as
@@ -2543,63 +2543,63 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref331" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>The Hudson River Valley Commission Annual Report, 1967</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref332" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>The Hudson - Archeological Sites, State of New York HRVC</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref333" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>The Hudson Population - State of New York HRVC</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref334" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Break Through to the Hudson River</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref335" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Session Laws - 189th Session, 1966</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref336" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>Recreation Proposal - Cornwall Pumped Storage Project</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref337" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Atomic Power For the Empire State</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref338" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>“Freedom to Breathe” Report of the Mayor’s Task Force</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref339" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>Holiday - The Hudson River</unittitle>
@@ -2607,7 +2607,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref340" level="series">
         <did>
           <unitid>5</unitid>
           <unittitle>5. Legal Material </unittitle>
@@ -2624,7 +2624,7 @@
         <arrangement>
           <p>Roughly chronological</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref341" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>A Bill to Provide for the Establishment of the Hudson
@@ -2632,7 +2632,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref342" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>F.P.C. Opinion<![CDATA[&amp;]]>Order Issuing License and Reopening
@@ -2640,7 +2640,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref343" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Application for Rehearing of Opinion<![CDATA[&amp;]]>Order Issuing
@@ -2648,7 +2648,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref344" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Anadromous Fish 1965, Hearings on Hudson River Spawning Grounds,
@@ -2656,28 +2656,28 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref345" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>SHPC Vs. FPC<![CDATA[&amp;]]>Con Ed, No. 106 Sept. Term, 1965</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref346" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Case Sent Back for Rehearing, 3/11/66</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref347" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Information Sheet, Senate Power line Hearings, May 4-6, 1966</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref348" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Con Ed Amendment to Application for License, Project #2338,
@@ -2685,7 +2685,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref349" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Before the Public Service Commission of the State of Missouri,
@@ -2693,7 +2693,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref350" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Project #2338 - Response of Con Ed to SHPC Motion of 12/14/66 to
@@ -2701,28 +2701,28 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref351" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>SHPC Withdrawal of Motion to Postpone Hearings of 11/21/66</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref352" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>SHPC Brief, 12/15/66</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref353" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Statement by Sen. Seymour before the HRVC, 4/3/67</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref354" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>An Act Concerning Petitions by the State Board of Fisheries…to
@@ -2731,14 +2731,14 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref355" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Brief of Sierra Club<![CDATA[&amp;]]>Its Atlantic Chapter, 8/14/67</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref356" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Reply Brief of Sierra Club<![CDATA[&amp;]]>Its Atlantic Chapter,
@@ -2746,7 +2746,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref357" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>Presiding Examiner’s Initial Decision in Remanded Proceedings on
@@ -2755,14 +2755,14 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref358" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>Brief on Behalf of SHPC, 10/7/68</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref359" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>Brief on Behalf of SHPC, Intervenor on Exceptions to the Initial
@@ -2770,42 +2770,42 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref360" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>SHPC - Point One of the Brief on Behalf of SHPC to FPC</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref361" level="file">
           <did>
             <container type="folder">21</container>
             <unittitle>Project 2338, Motion for Oral Argument, 10/28/68</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref362" level="file">
           <did>
             <container type="folder">22</container>
             <unittitle>Report on Pre Conference Hearing, Washington D.C., 1/16/69</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref363" level="file">
           <did>
             <container type="folder">23</container>
             <unittitle>SHPC Vs. Army Corps of Engineers, 12/28/73</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref364" level="file">
           <did>
             <container type="folder">24</container>
             <unittitle>Quotes From Washington Hearings</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref365" level="file">
           <did>
             <container type="folder">25</container>
             <unittitle>Washington Memorandum - Senate Hearings on Burial of Transmission
@@ -2813,21 +2813,21 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref366" level="file">
           <did>
             <container type="folder">26</container>
             <unittitle>Resolution - Senate, Seymour Paterson</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref367" level="file">
           <did>
             <container type="folder">27</container>
             <unittitle>FPC Project #2338 - Prepared Testimony of Jerome Wyckoff</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref368" level="file">
           <did>
             <container type="folder">28</container>
             <unittitle>A Bill - To Provide for the Establishment of the Hudson National
@@ -2835,7 +2835,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref369" level="file">
           <did>
             <container type="folder">29</container>
             <unittitle>Lower Hudson River Valley Heritage Commission - Legislative
@@ -2843,7 +2843,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref370" level="file">
           <did>
             <container type="folder">30</container>
             <unittitle>Resolution Memorializing Congress to Establish the Hudson
@@ -2851,14 +2851,14 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref371" level="file">
           <did>
             <container type="folder">31</container>
             <unittitle>…And From Some Briefs Filed by Important Groups</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref372" level="file">
           <did>
             <container type="folder">32</container>
             <unittitle>Schedule of Public Hearings</unittitle>
@@ -2866,7 +2866,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref373" level="series">
         <did>
           <unitid>6</unitid>
           <unittitle>6. Statements, Radio <![CDATA[&amp;]]> TV Reports, Releases, Magazine
@@ -2883,7 +2883,7 @@
         <arrangement>
           <p>Roughly chronological</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref374" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Statement Relating to Con Ed Increase in Air Pollution…by
@@ -2891,21 +2891,21 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref375" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Summary Report of HRVC, 2/1/66</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref376" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>HRVC Rules and Regulations for Project Review, 2/24/67</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref377" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Subchapter B, HRVC Rules<![CDATA[&amp;]]>Regulations for Project
@@ -2913,7 +2913,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref378" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Special Report - Utilities<![CDATA[&amp;]]>The Hudson River,
@@ -2921,7 +2921,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref379" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>A Report to the People of NYC<![CDATA[&amp;]]>Westchester County,
@@ -2929,21 +2929,21 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref380" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>The Issue at Storm King Mountain</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref381" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>The Hudson River, For Whose Utility?</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref382" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Alternative to Con Ed’s Ten-Year Program to Meet Growing Energy
@@ -2951,7 +2951,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref383" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Potential Recreation Resources of the Hudson Highlands
@@ -2959,7 +2959,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref384" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Errata Sheet for - “Report on the Hudson River and its
@@ -2967,7 +2967,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref385" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Con Ed’s Ten Year Program to Meet Growing Energy Needs
@@ -2975,203 +2975,203 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref386" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Cornwall Economic Studies Comparison of Fossil Fuel Usage</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref387" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>Recommendation in the Bureau of Outdoor Recreation Report</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref388" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Magazine Article “The Storm King Opinion” 3/66</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref389" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Vassar Alumnae Magazine, April 1966</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref390" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>The New Yorker “The Talk of the Town” 1/7/67</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref391" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>Ramparts “Everybody Should Break an Ankle” 4/67</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref392" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>Clean Up the Hudson “Keep America Beautiful” June 1967</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref393" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>Electrical World, 10/23/67</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref394" level="file">
           <did>
             <container type="folder">21</container>
             <unittitle>“The Hudson River<![CDATA[&amp;]]>Its Fisheries” 12/68</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref395" level="file">
           <did>
             <container type="folder">22</container>
             <unittitle>Trail Walker, Jan. - Feb. 1969</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref396" level="file">
           <did>
             <container type="folder">23</container>
             <unittitle>Outdoor Life, Jan. 1969</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref397" level="file">
           <did>
             <container type="folder">24</container>
             <unittitle>America the Formerly Beautiful, 2/69</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref398" level="file">
           <did>
             <container type="folder">25</container>
             <unittitle>New York “Does Con Ed Deserve a Rate Hike?” 9/8/69</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref399" level="file">
           <did>
             <container type="folder">26</container>
             <unittitle>Forbes Magazine</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref400" level="file">
           <did>
             <container type="folder">27</container>
             <unittitle>Ramparts “America the Raped”</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref401" level="file">
           <did>
             <container type="folder">28</container>
             <unittitle>“This Hollowed Out Ground” Carl Carmer</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref402" level="file">
           <did>
             <container type="folder">29</container>
             <unittitle>CCA News - The Nuclear Bomb in Your Own Backyard</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref403" level="file">
           <did>
             <container type="folder">30</container>
             <unittitle>“Precedent on the Hudson” Maxwell C. Wheat Jr.</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref404" level="file">
           <did>
             <container type="folder">31</container>
             <unittitle>Press Release, 1/18/65</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref405" level="file">
           <did>
             <container type="folder">32</container>
             <unittitle>WMCA Editorial, Storm King Mountain, 2/13/65</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref406" level="file">
           <did>
             <container type="folder">33</container>
             <unittitle>WMCA Editorial, Storm King Mountain, 2/4/65</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref407" level="file">
           <did>
             <container type="folder">34</container>
             <unittitle>Issue - Scrambled Eggs - Fish Meal at Storm King, 3/15/66</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref408" level="file">
           <did>
             <container type="folder">35</container>
             <unittitle>For Immediate Release, SHPC, 4/28/66</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref409" level="file">
           <did>
             <container type="folder">36</container>
             <unittitle>Release - Mayor Lindsay, 5/18/66</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref410" level="file">
           <did>
             <container type="folder">37</container>
             <unittitle>Senator Mansfield’s Statement Concerning HR 13508, 9/13/66</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref411" level="file">
           <did>
             <container type="folder">38</container>
             <unittitle>Release - Senator Seymour, 3/6/67</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref412" level="file">
           <did>
             <container type="folder">39</container>
             <unittitle>Radio<![CDATA[&amp;]]>T.V. Reports - Martha Deane Show, 5/16/67</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref413" level="file">
           <did>
             <container type="folder">40</container>
             <unittitle>WMCA Opinion - Storm King Mountain #5, Aug. 20-21, 1967</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref414" level="file">
           <did>
             <container type="folder">41</container>
             <unittitle>WMCA Opinion - Reply by William Farley for Con Ed, Aug. 27- 28,
@@ -3179,14 +3179,14 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref415" level="file">
           <did>
             <container type="folder">42</container>
             <unittitle>WMCA Opinion - Storm King Mountain #6, Aug. 29-30, 1967</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref416" level="file">
           <did>
             <container type="folder">43</container>
             <unittitle>WMCA Opinion - Reply by William Farley re: Storm King #6, Sept.
@@ -3194,28 +3194,28 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref417" level="file">
           <did>
             <container type="folder">44</container>
             <unittitle>Con Ed Release, 9/27/67</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref418" level="file">
           <did>
             <container type="folder">45</container>
             <unittitle>Con Ed Release, 8/6/68</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref419" level="file">
           <did>
             <container type="folder">46</container>
             <unittitle>F.P.C. Release, 11/19/68</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref420" level="file">
           <did>
             <container type="folder">47</container>
             <unittitle>Radio<![CDATA[&amp;]]>T.V. Reports Inc. Hearings on Alternative
@@ -3223,14 +3223,14 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref421" level="file">
           <did>
             <container type="folder">48</container>
             <unittitle>Release - FPC/Con Ed, 11/19/68</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref422" level="file">
           <did>
             <container type="folder">49</container>
             <unittitle>Radio<![CDATA[&amp;]]>T.V. Reports - SHPC Opposes Second Site
@@ -3238,7 +3238,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref423" level="file">
           <did>
             <container type="folder">50</container>
             <unittitle>Statement of Governor Nelson A. Rockefeller - Regarding Hudson
@@ -3246,28 +3246,28 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref424" level="file">
           <did>
             <container type="folder">51</container>
             <unittitle>Release - Senator Seymour, 4/3/?</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref425" level="file">
           <did>
             <container type="folder">52</container>
             <unittitle>Memo to Hon. John V. Lindsay - from Norman Cousins, May 1966</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref426" level="file">
           <did>
             <container type="folder">53</container>
             <unittitle>Memo - Jim Cope, 2/12/67</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref427" level="file">
           <did>
             <container type="folder">54</container>
             <unittitle>Memo to Jim Cope<![CDATA[&amp;]]>Rod Vandivert from H. Lyon,
@@ -3275,7 +3275,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref428" level="file">
           <did>
             <container type="folder">55</container>
             <unittitle>Memo to Jim Cope<![CDATA[&amp;]]>Rod Vandivert from Horace Lyon,
@@ -3283,7 +3283,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref429" level="file">
           <did>
             <container type="folder">56</container>
             <unittitle>Memo to N.Y.S. Members<![CDATA[&amp;]]>Cooperators - from the
@@ -3291,21 +3291,21 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref430" level="file">
           <did>
             <container type="folder">57</container>
             <unittitle>Interoffice Memo to Stephen Duggan from T.W. Cashel, 4/15/69</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref431" level="file">
           <did>
             <container type="folder">58</container>
             <unittitle>Memo Re: “The Truth”</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref432" level="file">
           <did>
             <container type="folder">59</container>
             <unittitle>The Appalachians Highlands Preserve Compact - Supporting
@@ -3313,7 +3313,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref433" level="file">
           <did>
             <container type="folder">60</container>
             <unittitle>Memorandum Concerning the Purported Financial Advantages of the
@@ -3321,7 +3321,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref434" level="file">
           <did>
             <container type="folder">61</container>
             <unittitle>Memo to Mike Seymour from Nancy Mathews re: Miss Circle Line</unittitle>
@@ -3329,7 +3329,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref435" level="series">
         <did>
           <unitid>7</unitid>
           <unittitle>7. Subject Files <![CDATA[&amp;]]> Misc.</unittitle>
@@ -3346,35 +3346,35 @@
         <arrangement>
           <p>By subject</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref436" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Glossary of Terms</unittitle>
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref437" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Air Pollution</unittitle>
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref438" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Progress Towards Pure Waters, 3/28/66</unittitle>
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref439" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Pure Waters Program “Well of the World” Water Pollution</unittitle>
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref440" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Conference on International<![CDATA[&amp;]]>Interstate Regulation
@@ -3382,7 +3382,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref441" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Private Marinas<![CDATA[&amp;]]>Yacht Clubs on the Hudson River
@@ -3390,21 +3390,21 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref442" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>General Electric Ad</unittitle>
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref443" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Con Ed Rates - Past Record</unittitle>
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref444" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>State/Local/Federal Participation in Total Projects Costs of Pure
@@ -3412,7 +3412,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref445" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Daily Variation Patterns on Weekdays, Saturdays<![CDATA[&amp;]]>
@@ -3420,98 +3420,98 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref446" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>The Power Plants Threat to Marine Life</unittitle>
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref447" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Big Bird Watcher’s Argument</unittitle>
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref448" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Citizens Committee for the Hudson Valley - Statement of Purpose</unittitle>
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref449" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>Breezy Point</unittitle>
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref450" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Save the Hudson</unittitle>
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref451" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Transmission Lines</unittitle>
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref452" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>Fisheries</unittitle>
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref453" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>Future Recreation Needs of the New York Metropolitan Region</unittitle>
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref454" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>Alternative Power - Jets/Nuclear</unittitle>
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref455" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>Dams - Geological</unittitle>
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref456" level="file">
           <did>
             <container type="folder">21</container>
             <unittitle>Olana</unittitle>
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref457" level="file">
           <did>
             <container type="folder">22</container>
             <unittitle>Future Recreation Needs of the New York Metropolitan Area</unittitle>
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref458" level="file">
           <did>
             <container type="folder">23</container>
             <unittitle>Maps</unittitle>
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref459" level="file">
           <did>
             <container type="folder">24</container>
             <unittitle>Photographs<![CDATA[&amp;]]>Images</unittitle>

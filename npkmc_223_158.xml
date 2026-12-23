@@ -141,7 +141,7 @@
       <p>Series are arranged by subject.</p>
     </arrangement>
     <dsc type="combined">
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. Textual Material</unittitle>
@@ -159,7 +159,7 @@
         <arrangement>
           <p>Subject</p>
         </arrangement>
-        <c02 level="subseries">
+        <c02 id="ref2" level="subseries">
           <did>
             <unitid>1.1</unitid>
             <unittitle>Subseries 1.1: WWII Textual material</unittitle>
@@ -169,7 +169,7 @@
               <extent type="folders">Folders: 1 - 27</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref3" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -179,7 +179,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref4" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -189,7 +189,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref5" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -199,7 +199,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref6" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -209,7 +209,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref7" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -219,7 +219,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref8" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -229,7 +229,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref9" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -239,7 +239,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref10" level="file">
             <did>
               <container type="folder">8</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -249,7 +249,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref11" level="file">
             <did>
               <container type="folder">9</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -259,7 +259,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref12" level="file">
             <did>
               <container type="folder">10</container>
               <unittitle>Letter to John Russell from his friend Bob giving John and
@@ -269,7 +269,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref13" level="file">
             <did>
               <container type="folder">11</container>
               <unittitle>Letter to John Russell from Father S. Pishul, inviting John
@@ -278,7 +278,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref14" level="file">
             <did>
               <container type="folder">12</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -288,7 +288,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref15" level="file">
             <did>
               <container type="folder">13</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -298,7 +298,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref16" level="file">
             <did>
               <container type="folder">14</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -308,7 +308,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref17" level="file">
             <did>
               <container type="folder">15</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -318,7 +318,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref18" level="file">
             <did>
               <container type="folder">16</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -328,7 +328,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref19" level="file">
             <did>
               <container type="folder">17</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -338,7 +338,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref20" level="file">
             <did>
               <container type="folder">18</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -348,7 +348,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref21" level="file">
             <did>
               <container type="folder">19</container>
               <unittitle>Letters to his immediate family detailing his schedule, how
@@ -359,7 +359,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref22" level="file">
             <did>
               <container type="folder">20</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -369,7 +369,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref23" level="file">
             <did>
               <container type="folder">21</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -379,7 +379,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref24" level="file">
             <did>
               <container type="folder">22</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -389,7 +389,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref25" level="file">
             <did>
               <container type="folder">23</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -399,7 +399,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref26" level="file">
             <did>
               <container type="folder">24</container>
               <unittitle>Letter to Jack (aka John) from Val, giving details of what
@@ -409,7 +409,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref27" level="file">
             <did>
               <container type="folder">25</container>
               <unittitle>Detailed typed documents detailing the promotion of John
@@ -419,7 +419,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref28" level="file">
             <did>
               <container type="folder">26</container>
               <unittitle>Letter to John Russell’s father from Captain Jurell T. Baily
@@ -429,7 +429,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref29" level="file">
             <did>
               <container type="folder">27</container>
               <unittitle>Letter to Mrs. Russell from Orpha D. Wissler, Protestant
@@ -442,7 +442,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref30" level="subseries">
           <did>
             <unitid>1.2</unitid>
             <unittitle>Subseries 1.2: World War II Correspondences</unittitle>
@@ -452,7 +452,7 @@
               <extent type="folders">Folders: 28 - 49</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref31" level="file">
             <did>
               <container type="folder">28</container>
               <unittitle>V-MAIL to immediate family detailing schedule, how he is
@@ -462,7 +462,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref32" level="file">
             <did>
               <container type="folder">29</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -472,7 +472,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref33" level="file">
             <did>
               <container type="folder">30</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -482,7 +482,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref34" level="file">
             <did>
               <container type="folder">31</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -492,7 +492,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref35" level="file">
             <did>
               <container type="folder">32</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -502,7 +502,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref36" level="file">
             <did>
               <container type="folder">33</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -512,7 +512,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref37" level="file">
             <did>
               <container type="folder">34</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -522,7 +522,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref38" level="file">
             <did>
               <container type="folder">35</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -532,7 +532,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref39" level="file">
             <did>
               <container type="folder">36</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -542,7 +542,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref40" level="file">
             <did>
               <container type="folder">37</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -552,7 +552,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref41" level="file">
             <did>
               <container type="folder">38</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -562,7 +562,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref42" level="file">
             <did>
               <container type="folder">39</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -572,7 +572,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref43" level="file">
             <did>
               <container type="folder">40</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -582,7 +582,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref44" level="file">
             <did>
               <container type="folder">41</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -592,7 +592,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref45" level="file">
             <did>
               <container type="folder">42</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -602,7 +602,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref46" level="file">
             <did>
               <container type="folder">43</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -612,7 +612,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref47" level="file">
             <did>
               <container type="folder">44</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -622,7 +622,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref48" level="file">
             <did>
               <container type="folder">45</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -632,7 +632,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref49" level="file">
             <did>
               <container type="folder">46</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -642,7 +642,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref50" level="file">
             <did>
               <container type="folder">47</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -652,7 +652,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref51" level="file">
             <did>
               <container type="folder">48</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -662,7 +662,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref52" level="file">
             <did>
               <container type="folder">49</container>
               <unittitle>Letters to immediate family detailing schedule, how he is
@@ -673,7 +673,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref53" level="subseries">
           <did>
             <unitid>1.3</unitid>
             <unittitle>Subseries 1.3: Oversized Material</unittitle>
@@ -690,7 +690,7 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03 level="subseries">
+          <c03 id="ref54" level="subseries">
             <did>
               <unitid>1.3.1</unitid>
               <unittitle>Subseries 1.3.1: Diplomas</unittitle>
@@ -700,7 +700,7 @@
                 <extent type="folders">Folder: 50</extent>
               </physdesc>
             </did>
-            <c04 level="file">
+            <c04 id="ref55" level="file">
               <did>
                 <container type="folder">50</container>
                 <unittitle>Diplomas from the United state Army Air Force Technical
@@ -712,7 +712,7 @@
               </did>
             </c04>
           </c03>
-          <c03 level="subseries">
+          <c03 id="ref56" level="subseries">
             <did>
               <unitid>1.3.2</unitid>
               <unittitle>Subseries 1.3.2: Preservation Photocopies of Damaged
@@ -723,7 +723,7 @@
                 <extent type="folders">Folder: 51</extent>
               </physdesc>
             </did>
-            <c04 level="file">
+            <c04 id="ref57" level="file">
               <did>
                 <container type="folder">51</container>
                 <unittitle>Letters to immediate family detailing schedule, how he is
@@ -737,7 +737,7 @@
             </c04>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref58" level="subseries">
           <did>
             <unitid>1.4</unitid>
             <unittitle>Subseries 1.4: Correspondences while in the Marist Brotherhood
@@ -748,7 +748,7 @@
               <extent type="folders">Folders: 52 - 46</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref59" level="file">
             <did>
               <container type="folder">52</container>
               <unittitle>Letter to father from John Russell for Father’s Day from
@@ -760,7 +760,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref60" level="file">
             <did>
               <container type="folder">53</container>
               <unittitle>Letter from the United States Treasury Department in New
@@ -771,7 +771,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref61" level="file">
             <did>
               <container type="folder">54</container>
               <unittitle>Letter to Brother Cornelius from fellow Marist Brother.
@@ -781,7 +781,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref62" level="file">
             <did>
               <container type="folder">55</container>
               <unittitle>Letter to John from Aunt Helen. Letter contains updates on
@@ -792,7 +792,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref63" level="file">
             <did>
               <container type="folder">56</container>
               <unittitle>Correspondences to his family while training for the Marist
@@ -804,7 +804,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref64" level="subseries">
           <did>
             <unitid>1.5</unitid>
             <unittitle>Subseries 1.5: Variety textual Material</unittitle>
@@ -821,7 +821,7 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03 level="subseries">
+          <c03 id="ref65" level="subseries">
             <did>
               <unitid>1.5.1</unitid>
               <unittitle>Subseries 1.5.1: Correspondences with Missing
@@ -832,7 +832,7 @@
                 <extent type="folders">Folder: 57</extent>
               </physdesc>
             </did>
-            <c04 level="file">
+            <c04 id="ref66" level="file">
               <did>
                 <container type="foldaer">57</container>
                 <unittitle>World War II correspondences that have missing pages that
@@ -844,7 +844,7 @@
               </did>
             </c04>
           </c03>
-          <c03 level="subseries">
+          <c03 id="ref67" level="subseries">
             <did>
               <unitid>1.5.2</unitid>
               <unittitle>Subseries 1.5.2: Miscellaneous Material</unittitle>
@@ -854,7 +854,7 @@
                 <extent type="folders">Folders: 58 - 70</extent>
               </physdesc>
             </did>
-            <c04 level="file">
+            <c04 id="ref68" level="file">
               <did>
                 <container type="folder">58</container>
                 <unittitle>contains a weather region map drawn my John
@@ -863,7 +863,7 @@
                 <container type="box">5</container>
               </did>
             </c04>
-            <c04 level="file">
+            <c04 id="ref69" level="file">
               <did>
                 <container type="folder">59</container>
                 <unittitle>An Early edition of the Marist University News paper “
@@ -873,7 +873,7 @@
                 <container type="box">5</container>
               </did>
             </c04>
-            <c04 level="file">
+            <c04 id="ref70" level="file">
               <did>
                 <container type="folder">60</container>
                 <unittitle>A list of Names (possibly army friends)</unittitle>
@@ -881,7 +881,7 @@
                 <container type="box">5</container>
               </did>
             </c04>
-            <c04 level="file">
+            <c04 id="ref71" level="file">
               <did>
                 <container type="folder">61</container>
                 <unittitle>A brief outline of the lives and death of Brother
@@ -890,7 +890,7 @@
                 <container type="box">5</container>
               </did>
             </c04>
-            <c04 level="file">
+            <c04 id="ref72" level="file">
               <did>
                 <container type="folder">62</container>
                 <unittitle>A letter Brother Cornelius wrote to a Michelle about
@@ -899,7 +899,7 @@
                 <container type="box">5</container>
               </did>
             </c04>
-            <c04 level="file">
+            <c04 id="ref73" level="file">
               <did>
                 <container type="folder">63</container>
                 <unittitle>A birthday card from the Marist Brothers</unittitle>
@@ -907,7 +907,7 @@
                 <container type="box">5</container>
               </did>
             </c04>
-            <c04 level="file">
+            <c04 id="ref74" level="file">
               <did>
                 <container type="folder">64</container>
                 <unittitle>the back of a notebook with football players clearly
@@ -916,7 +916,7 @@
                 <container type="box">5</container>
               </did>
             </c04>
-            <c04 level="file">
+            <c04 id="ref75" level="file">
               <did>
                 <container type="folder">65</container>
                 <unittitle>A typed letter to the office of President Elect Barack
@@ -926,7 +926,7 @@
                 <container type="box">5</container>
               </did>
             </c04>
-            <c04 level="file">
+            <c04 id="ref76" level="file">
               <did>
                 <container type="folder">66</container>
                 <unittitle>Unknown Hand written Correspondence</unittitle>
@@ -934,7 +934,7 @@
                 <container type="box">5</container>
               </did>
             </c04>
-            <c04 level="file">
+            <c04 id="ref77" level="file">
               <did>
                 <container type="folder">67</container>
                 <unittitle>Passport of Mary A. Russell (Contains
@@ -943,7 +943,7 @@
                 <container type="box">5</container>
               </did>
             </c04>
-            <c04 level="file">
+            <c04 id="ref78" level="file">
               <did>
                 <container type="folder">68</container>
                 <unittitle>Prayer Book</unittitle>
@@ -951,7 +951,7 @@
                 <container type="box">5</container>
               </did>
             </c04>
-            <c04 level="file">
+            <c04 id="ref79" level="file">
               <did>
                 <container type="folder">69</container>
                 <unittitle>Funeral Program for Brother Cornelius</unittitle>
@@ -959,7 +959,7 @@
                 <container type="box">5</container>
               </did>
             </c04>
-            <c04 level="file">
+            <c04 id="ref80" level="file">
               <did>
                 <container type="folder">70</container>
                 <unittitle>News letter from the Cabrini Nursing Home containing an
@@ -969,7 +969,7 @@
               </did>
             </c04>
           </c03>
-          <c03 level="subseries">
+          <c03 id="ref81" level="subseries">
             <did>
               <unitid>1.5.3</unitid>
               <unittitle>Subseries 1.5.3: Apologia</unittitle>
@@ -979,7 +979,7 @@
                 <extent type="folders">Folder: 71</extent>
               </physdesc>
             </did>
-            <c04 level="file">
+            <c04 id="ref82" level="file">
               <did>
                 <container type="folder">71</container>
                 <unittitle>Friend and Classmate of Brother Cornelius; Brother Joe’s
@@ -992,7 +992,7 @@
               </did>
             </c04>
           </c03>
-          <c03 level="subseries">
+          <c03 id="ref83" level="subseries">
             <did>
               <unitid>1.5.4</unitid>
               <unittitle>Subseries 1.5.4: Gregory Bridge Club Notes</unittitle>
@@ -1002,7 +1002,7 @@
                 <extent type="folders">Folder: 72</extent>
               </physdesc>
             </did>
-            <c04 level="file">
+            <c04 id="ref84" level="file">
               <did>
                 <container type="folder">72</container>
                 <unittitle>The Gregory Bridge Club Meeting Notes taken by the
@@ -1012,7 +1012,7 @@
               </did>
             </c04>
           </c03>
-          <c03 level="subseries">
+          <c03 id="ref85" level="subseries">
             <did>
               <unitid>1.5.5</unitid>
               <unittitle>Subseries 1.5.5: Papers</unittitle>
@@ -1021,7 +1021,7 @@
                 <extent type="folders">Folders: 73 - 74</extent>
               </physdesc>
             </did>
-            <c04 level="file">
+            <c04 id="ref86" level="file">
               <did>
                 <container type="folder">73</container>
                 <unittitle>Genealogical analysis of “The Russell’s” using censuses,
@@ -1031,7 +1031,7 @@
                 <container type="box">5</container>
               </did>
             </c04>
-            <c04 level="file">
+            <c04 id="ref87" level="file">
               <did>
                 <container type="folder">74</container>
                 <unittitle>Veterans History project for the Library of Congress.
@@ -1042,7 +1042,7 @@
               </did>
             </c04>
           </c03>
-          <c03 level="subseries">
+          <c03 id="ref88" level="subseries">
             <did>
               <unitid>1.5.6</unitid>
               <unittitle>Subseries 1.5.6: Envelopes</unittitle>
@@ -1052,7 +1052,7 @@
                 <extent type="folders">Folder: 75</extent>
               </physdesc>
             </did>
-            <c04 level="file">
+            <c04 id="ref89" level="file">
               <did>
                 <container type="folder">75</container>
                 <unittitle>Envelopes that do not correspond to
@@ -1062,7 +1062,7 @@
               </did>
             </c04>
           </c03>
-          <c03 level="subseries">
+          <c03 id="ref90" level="subseries">
             <did>
               <unitid>1.5.7</unitid>
               <unittitle>Subseries 1.5.7: Journal</unittitle>
@@ -1072,7 +1072,7 @@
                 <extent type="folders">Folder: 76</extent>
               </physdesc>
             </did>
-            <c04 level="file">
+            <c04 id="ref91" level="file">
               <did>
                 <container type="folder">76</container>
                 <unittitle>A small journal kept by brother Cornelius of two trips
@@ -1084,7 +1084,7 @@
             </c04>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref92" level="subseries">
           <did>
             <unitid>1.6</unitid>
             <unittitle>Subseries 1.6: Awards</unittitle>
@@ -1094,7 +1094,7 @@
               <extent type="folders">Folders: 77 - 79</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref93" level="file">
             <did>
               <container type="folder">77</container>
               <unittitle>Marist University Presidents Award</unittitle>
@@ -1102,7 +1102,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref94" level="file">
             <did>
               <container type="folder">78</container>
               <unittitle>Pope John Paul II Apostolic Blessing of Brother Cornelius
@@ -1111,7 +1111,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref95" level="file">
             <did>
               <container type="folder">79</container>
               <unittitle>Heritage Professor Title to Brother Cornelius
@@ -1122,7 +1122,7 @@
           </c03>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref96" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2. Photographic Material</unittitle>
@@ -1138,7 +1138,7 @@
         <arrangement>
           <p>Subject</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref97" level="file">
           <did>
             <container type="folder">80</container>
             <unittitle>Early years of Brother Cornelius and immediate family</unittitle>
@@ -1146,7 +1146,7 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref98" level="file">
           <did>
             <container type="folder">81</container>
             <unittitle>United States Army Photos: Brother Cornelius in full uniform; and
@@ -1155,7 +1155,7 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref99" level="file">
           <did>
             <container type="folder">82</container>
             <unittitle>Marist brother Photos: Novitiate years; Official Marist
@@ -1164,7 +1164,7 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref100" level="file">
           <did>
             <container type="folder">83</container>
             <unittitle>Later Family Photos: Brother Cornelius later in life with
@@ -1173,7 +1173,7 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref101" level="file">
           <did>
             <container type="folder">84</container>
             <unittitle>Papal Blessing Ceremony Photos: Cornelius receiving the Papal
@@ -1182,7 +1182,7 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref102" level="file">
           <did>
             <container type="folder">85</container>
             <unittitle>Commencement Ceremony Photos: Brother Cornelius being recognized
@@ -1192,7 +1192,7 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref103" level="file">
           <did>
             <container type="folder">86</container>
             <unittitle>Graduation Ceremony Photos: Brother Cornelius taking part in
@@ -1201,7 +1201,7 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref104" level="file">
           <did>
             <container type="folder">87</container>
             <unittitle>Marist University Campus photos: Brother Cornelius and his sisters
@@ -1210,7 +1210,7 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref105" level="file">
           <did>
             <container type="folder">88</container>
             <unittitle>Spring Lake Photos: Brother Cornelius and family vacationing at
@@ -1219,7 +1219,7 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref106" level="file">
           <did>
             <container type="folder">89</container>
             <unittitle>Jubilee Photos: Brother Cornelius, family and other guests at
@@ -1228,7 +1228,7 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref107" level="file">
           <did>
             <container type="folder">90</container>
             <unittitle>Brother Cornelius and other Marist Brothers at Nursing home and
@@ -1237,7 +1237,7 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref108" level="file">
           <did>
             <container type="folder">91</container>
             <unittitle>Heritage Professors Photos: Brother Cornelius and other
@@ -1246,7 +1246,7 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref109" level="file">
           <did>
             <container type="folder">92</container>
             <unittitle>Brother Cornelius, Family and close friend Prayer
@@ -1255,7 +1255,7 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref110" level="file">
           <did>
             <container type="folder">93</container>
             <unittitle>Marist Brother Prayer Cards</unittitle>
@@ -1263,7 +1263,7 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref111" level="file">
           <did>
             <container type="folder">94</container>
             <unittitle>Prayer Cards</unittitle>
@@ -1271,7 +1271,7 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref112" level="file">
           <did>
             <container type="folder">95</container>
             <unittitle>Miscellaneous Photos: Nursing home Photos, Family
@@ -1281,7 +1281,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref113" level="series">
         <did>
           <unitid>3</unitid>
           <unittitle>3. Textile Material</unittitle>
@@ -1291,7 +1291,7 @@
             <extent type="folders">Folder: 96</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref114" level="file">
           <did>
             <container type="folder">96</container>
             <unittitle>WWII uniform jacket and shirt</unittitle>
@@ -1300,7 +1300,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref115" level="series">
         <did>
           <unitid>4</unitid>
           <unittitle>4. Personal Materials</unittitle>
@@ -1316,7 +1316,7 @@
         <arrangement>
           <p>Subject</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref116" level="file">
           <did>
             <container type="folder">97</container>
             <unittitle>Heritage Professors VHS</unittitle>
@@ -1324,7 +1324,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref117" level="file">
           <did>
             <container type="folder">98</container>
             <unittitle>Brother Cornelius name plate</unittitle>
@@ -1332,7 +1332,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref118" level="file">
           <did>
             <container type="folder">99</container>
             <unittitle>Pins from Uniform: Rank Stripes (Tec. Sergeant)</unittitle>
@@ -1340,7 +1340,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref119" level="file">
           <did>
             <container type="folder">100</container>
             <unittitle>Small American Flag</unittitle>
@@ -1348,7 +1348,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref120" level="file">
           <did>
             <container type="folder">101</container>
             <unittitle>Antique Frame ( see box 6)</unittitle>

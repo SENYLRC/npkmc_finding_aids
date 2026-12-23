@@ -155,7 +155,7 @@
       </p>
     </relatedmaterial>
     <dsc type="combined">
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. Photographs</unittitle>
@@ -172,1001 +172,1001 @@
         <arrangement>
           <p>Original order</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref2" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Negatives - Marinas</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref3" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Manhattan NYC, 3/8/62</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref4" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Brooklyn NYC, 2/21/67</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref5" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>New Baltimore T.</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref6" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Athens V.</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref7" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Troy</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref8" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Schaghticoke</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref9" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>East Greenbush</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref10" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Castleton on the Hudson</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref11" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Watervliet</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref12" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Ravena</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref13" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Green Island V.</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref14" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Colonie Western Gateway</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref15" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>Cohoes</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref16" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Coeymans, 2/67</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref17" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Albany, 1/15/70-12/25/68</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref18" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>Saugerties, 4/67</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref19" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>Esopus Meadows Lighthouse, 11/26/65</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref20" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>Esopus</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref21" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>Hudson</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref22" level="file">
           <did>
             <container type="folder">21</container>
             <unittitle>Wappingers Falls, V.</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref23" level="file">
           <did>
             <container type="folder">22</container>
             <unittitle>Wappingers, T., 11/3/65</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref24" level="file">
           <did>
             <container type="folder">23</container>
             <unittitle>Poughkeepsie T., 2/70</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref25" level="file">
           <did>
             <container type="folder">24</container>
             <unittitle>Beacon, 11/9/65</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref26" level="file">
           <did>
             <container type="folder">25</container>
             <unittitle>Tarrytown Lighthouse</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref27" level="file">
           <did>
             <container type="folder">26</container>
             <unittitle>Hudson Falls</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref28" level="file">
           <did>
             <container type="folder">27</container>
             <unittitle>Tarrytown, 9/70</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref29" level="file">
           <did>
             <container type="folder">28</container>
             <unittitle>Kingston</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref30" level="file">
           <did>
             <container type="folder">29</container>
             <unittitle>Red Hook</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref31" level="file">
           <did>
             <container type="folder">30</container>
             <unittitle>Greenport</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref32" level="file">
           <did>
             <container type="folder">31</container>
             <unittitle>Estates, 8/1/68</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref33" level="file">
           <did>
             <container type="folder">32</container>
             <unittitle>Easton</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref34" level="file">
           <did>
             <container type="folder">33</container>
             <unittitle>Cold Spring</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref35" level="file">
           <did>
             <container type="folder">34</container>
             <unittitle>Briarcliff Manor</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref36" level="file">
           <did>
             <container type="folder">35</container>
             <unittitle>Bannerman’s Island, 2/8/68</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref37" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Albany</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref38" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Negatives 1-10</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref39" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Negatives 41-50, 3/7/67</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref40" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Fishkill</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref41" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Negatives 31-40, 5/69</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref42" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Negatives 21-30</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref43" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Negatives 11-20, 2/70-5/70</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref44" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Negatives 51-60, 5/68</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref45" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Negatives 121-130</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref46" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>(Negatives) 141-150</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref47" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>(Negatives) 131-140</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref48" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Negatives 111-120, 9/23/70</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref49" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Agricultural</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref50" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>Quarries, 2/8/66</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref51" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Transportation</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref52" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Urban Development</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref53" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>Haverstraw T., 2/15/66</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref54" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>Barges - Sunken</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref55" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>Boating</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref56" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>Yonkers, 9/14/67</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref57" level="file">
           <did>
             <container type="folder">21</container>
             <unittitle>Community Meetings</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref58" level="file">
           <did>
             <container type="folder">22</container>
             <unittitle>Fort Hunter</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref59" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Historic Pictures</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref60" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Highland, 11/9/65</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref61" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Highland Falls</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref62" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Cornwall on Hudson</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref63" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Bear Mt. Bridge</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref64" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Stony Point</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref65" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Orange Garden Club Boat Ride</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref66" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Helicopter Trip, 11/9/65</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref67" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Upper Hudson</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref68" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Nyack</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref69" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Human Interest, 5/68</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref70" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Junkyards</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref71" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Catalogue, 1/13/66-2/13/66</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref72" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>Public Hearings</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref73" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Sewer Treatment Plants Water</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref74" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Power Lines</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref75" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>Pollution - Hudson</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref76" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>Plant Life</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref77" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>Palisades, 10/22/55-9/21/59</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref78" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>New Jersey</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref79" level="file">
           <did>
             <container type="folder">21</container>
             <unittitle>Mohawk River</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref80" level="file">
           <did>
             <container type="folder">22</container>
             <unittitle>Miscellaneous</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref81" level="file">
           <did>
             <container type="folder">23</container>
             <unittitle>Little Falls</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref82" level="file">
           <did>
             <container type="folder">24</container>
             <unittitle>Dayline, 6/17/58</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref83" level="file">
           <did>
             <container type="folder">25</container>
             <unittitle>Coast Guard, 4/67</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref84" level="file">
           <did>
             <container type="folder">26</container>
             <unittitle>Chapell Hill Homes, 7/25/68</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref85" level="file">
           <did>
             <container type="folder">27</container>
             <unittitle>Corinth T.</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref86" level="file">
           <did>
             <container type="folder">28</container>
             <unittitle>Mechanicville</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref87" level="file">
           <did>
             <container type="folder">29</container>
             <unittitle>Saratoga</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref88" level="file">
           <did>
             <container type="folder">30</container>
             <unittitle>Stillwater</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref89" level="file">
           <did>
             <container type="folder">31</container>
             <unittitle>Waterword T.</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref90" level="file">
           <did>
             <container type="folder">32</container>
             <unittitle>Negatives 71-80</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref91" level="file">
           <did>
             <container type="folder">33</container>
             <unittitle>Negatives 61-70, 12/12/68</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref92" level="file">
           <did>
             <container type="folder">34</container>
             <unittitle>Hudson Highlands, 10/28/65-2/8/66</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref93" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Newburgh</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref94" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Philipstown, 11/9/65</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref95" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Negative 81-90, 8/70</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref96" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Ulster</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref97" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Sneden Landing, 2/2/67</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref98" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Chester</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref99" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Glen Falls</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref100" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Cortlandt, 11/9/65-12/4/66</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref101" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Croton on Hudson, 9/70</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref102" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Hastings on Hudson, 7/70</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref103" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Ossining V.</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref104" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Peekskill</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref105" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Newburgh T.</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref106" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>Piermont</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref107" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Negatives 91-100, 10/69-12/69</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref108" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Negatives 101-110, 10/8/65-2/8/66</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref109" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>Loose Items, 9/28/70</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref110" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Sloop Hill From Cornwall NY, 2/7/66-2/8/66</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref111" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Snake Hill, 2/7/66-2/8/66</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref112" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Moodna Creek, 2/7/66-2/8/66</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref113" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Greenbush Rd., 2/5/66</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref114" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Quarry from Long Clove Rd., 2/5/66</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref115" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Haverstraw NY, 2/54/66</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref116" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Route 9W, 1/3/66</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref117" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Palisades Parkway Intersection, 1/3/66</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref118" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Western Gate, 11/29/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref119" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>9W Bridge, 11/28/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref120" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Esopus Creek Gorge, 11/24/65-11/26/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref121" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Abandoned Quarry, 11/14/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref122" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Old Stone Barn, 11/14/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref123" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>Esopus Meadows Point, 11/9/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref124" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Quassaick Creek, 11/1/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref125" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Hemlock Point, 11/9/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref126" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>Mirror Lake, 11/9/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref127" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>Esopus Lake 11/9/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref128" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>Wappingers Creek, 11/3/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref129" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>Wappingers Falls, 11/3/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref130" level="file">
           <did>
             <container type="folder">21</container>
             <unittitle>Newburgh, 11/1/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref131" level="file">
           <did>
             <container type="folder">22</container>
             <unittitle>Breaknect Pt., 1/26/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref132" level="file">
           <did>
             <container type="folder">23</container>
             <unittitle>Indian Brook, 10/29/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref133" level="file">
           <did>
             <container type="folder">24</container>
             <unittitle>Foundry Brook, 10/29/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref134" level="file">
           <did>
             <container type="folder">25</container>
             <unittitle>Lake Surprise, 10/29/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref135" level="file">
           <did>
             <container type="folder">26</container>
             <unittitle>Lake Valhalla, 10/28/65-10/29/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref136" level="file">
           <did>
             <container type="folder">27</container>
             <unittitle>Fishkill Creek, 10/28/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref137" level="file">
           <did>
             <container type="folder">28</container>
             <unittitle>Aerials I, 6/10/65-12/7/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref138" level="file">
           <did>
             <container type="folder">29</container>
             <unittitle>Canojoharie Creek, 12/7/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref139" level="file">
           <did>
             <container type="folder">30</container>
             <unittitle>Big Nose / Little Nose, 12/7/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref140" level="file">
           <did>
             <container type="folder">31</container>
             <unittitle>Western Gateway, 12/7/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref141" level="file">
           <did>
             <container type="folder">32</container>
             <unittitle>Mohawk River, 11/30/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref142" level="file">
           <did>
             <container type="folder">33</container>
             <unittitle>Mohawk Bottomlands, 11/30/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref143" level="file">
           <did>
             <container type="folder">34</container>
             <unittitle>Fort Hunter, 11/29/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref144" level="file">
           <did>
             <container type="folder">35</container>
             <unittitle>Aerials II, 8/10/74-7/29/75</unittitle>
@@ -1174,7 +1174,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref145" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2. Recorded Media</unittitle>
@@ -1190,7 +1190,7 @@
         <arrangement>
           <p>Original order</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref146" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>¼” Open Reel Audio Tape: Larry Birns Interviews, October 15,
@@ -1198,14 +1198,14 @@
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref147" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>¼” Open Reel Audio Tape: Dr Eisenbud, HR Symposium, October 1969</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref148" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>¼” Open Reel Audio Tape: HRVC Steering Committee, February 17,
@@ -1213,112 +1213,112 @@
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref149" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>¼” Open Reel Audio Tape: “Tape 1”</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref150" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>¼” Open Reel Audio Tape: “Tape 2”</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref151" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>¼” Open Reel Audio Tape: “Tape 3”</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref152" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>¼” Open Reel Audio Tape: “Tape 4”</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref153" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>¼” Open Reel Audio Tape: “Tape 5”</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref154" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>¼” Open Reel Audio Tape: “Tape 6”</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref155" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>¼” Open Reel Audio Tape: July 6, 1973, Assessment Meeting</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref156" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Audio Cassette: Hudson River Tidal Marsh Workshop/ Bard</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref157" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Audio Cassette: Hudson River Tidal Marsh Workshop Tape 2,</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref158" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Audio Cassette: HRES 11/16/1972</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref159" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>35mm Slides: Tourway Slides</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref160" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>35mm Slides: Tourway Slides</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref161" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>35mm Slides: Tourway Slides</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref162" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>35mm Slides: Gil Tauber (slides)</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref163" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>½” Open Reel Video Tape: 4th Symposium Hudson River Ecology</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref164" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>½” Open Reel Video Tape: 4th Symposium Hudson River Ecology
@@ -1327,7 +1327,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref165" level="series">
         <did>
           <unitid>3</unitid>
           <unittitle>3. Publication</unittitle>
@@ -1343,28 +1343,28 @@
         <arrangement>
           <p>Original order</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref166" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Historical Quotes</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref167" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Newspaper Clippings</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref168" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Publications</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref169" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Photos Used In Publications</unittitle>
@@ -1372,7 +1372,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref170" level="series">
         <did>
           <unitid>4</unitid>
           <unittitle>4. Oversized Materials</unittitle>
@@ -1387,21 +1387,21 @@
         <arrangement>
           <p>Original order</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref171" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>4 x 3.25” Glass Slide: “Paper Bags”</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref172" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>9.5 x 6” mounted photograph of Hudson River</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref173" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>6.25 x 9.5” mounted photograph of Storm King Mountain on Hudson
@@ -1409,35 +1409,35 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref174" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>9.5 x 6.25” mounted photograph of forest on Hudson River</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref175" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>9.5 x 6.25 mounted photograph of Hudson River in winter</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref176" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>8 x 6.25” mounted photograph of mountain on Hudson River</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref177" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>8 x 7.5” mounted photograph of Upper Reservoir</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref178" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>7.5 x 7.5” mounted photograph of brook in forest near Hudson
@@ -1445,7 +1445,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref179" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>7.5 x 7.5” mounted photograph of waterfall in forest near Hudson
@@ -1453,7 +1453,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref180" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>9.5 x 6.25” mounted photograph of West Point Ceremony on Hudson
@@ -1461,7 +1461,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref181" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>9.5 x 5.5” mounted photograph of “Break Neck Ridge” on Hudson
@@ -1469,7 +1469,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref182" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>9.5 x 6.25” mounted photograph of railroad tracks along Hudson
@@ -1477,7 +1477,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref183" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>9.5 x 6.25” mounted photograph of mountain on Hudson River in
@@ -1485,84 +1485,84 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref184" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>6.25 x 7.75” mounted photograph of mountain along Hudson River</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref185" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>9.5 x 6” mounted photograph of factory on Hudson River</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref186" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>5.75 x 7” mounted photograph of factory on Hudson River</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref187" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>7.5 x 7.5” mounted photograph of forest near Hudson River</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref188" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>7.5 x 7.5” mounted photograph of forest near Hudson River</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref189" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>10 x 8” mounted photograph of Hudson River</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref190" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>13 x 9” mounted photograph of mountains near Hudson River</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref191" level="file">
           <did>
             <container type="folder">21</container>
             <unittitle>13 x 9.75” mounted photograph of Storm King Mountain</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref192" level="file">
           <did>
             <container type="folder">22</container>
             <unittitle>6.5 x 4.25” mounted photograph of Hudson River</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref193" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>18.75 x 14.75” mounted photograph of pollution on Hudson River</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref194" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>19 x 14.5” mounted photograph of factory on Hudson River</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref195" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>18.75 x 15.25” mounted photograph of explosion on abandoned
@@ -1570,7 +1570,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref196" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>19 x 14.5” mounted photograph of billboards on road close to
@@ -1578,35 +1578,35 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref197" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>18 x 15.5” mounted photograph of factory on Hudson River</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref198" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>19.5 x 15.5” mounted photograph of sewage pipe on Hudson River</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref199" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>10.75 x 15.25” mounted photograph of sewage pipe on Hudson River</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref200" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>19.5 x 15.5” mounted photograph of sewage pipe on Hudson River</unittitle>
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref201" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>15.75 x 18.15” mounted photograph of high voltage tower on
@@ -1614,7 +1614,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref202" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>19.5 x 15.5” mounted photograph of factory on Hudson River</unittitle>

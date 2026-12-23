@@ -151,7 +151,7 @@
 				Reports, 5. Fish Capture Reports, and 6. Reports and Temperature Studies.</p>
     </arrangement>
     <dsc type="combined">
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. Introductory Note, Instructions for crew chief, and related
@@ -161,14 +161,14 @@
             <extent type="boxes">Boxes: 1 - 2</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref2" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Introductory Note By John Grim: 2/2/97</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref3" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Instructions for Crew Chief, HRFI, 4/18/68 from F.T. Carlson,
@@ -176,14 +176,14 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref4" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Blank Forms (list in folder)</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref5" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Fish, Egg and Larvae Report, Hudson River (4/23/68 -
@@ -191,7 +191,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref6" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Fish, Egg and Larvae Report, Hudson River (5/20/68 -
@@ -199,7 +199,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref7" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Fish, Egg and Larvae Report, Hudson River (6/6/68 -
@@ -207,7 +207,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref8" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Fish, Egg and Larvae Report, Hudson River (6/21/68 -
@@ -215,7 +215,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref9" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Fish, Egg and Larvae Report, Hudson River (7/4/68 -
@@ -223,35 +223,35 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref10" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Fish Capture Report, Hudson River (6/11/68 - 7/22/68)</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref11" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Fish Capture Report, Hudson River (7/23/68 - 7/31/68)</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref12" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Fish Capture Report, Hudson River (8/1/68 - 8/9/68)</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref13" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Fish Capture Report, Hudson River (8/11/68 - 8/16/68)</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref14" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Fish Capture Report, Hudson River (8/16/68 -
@@ -260,7 +260,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref15" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2. Indian Point Temperature Study</unittitle>
@@ -269,14 +269,14 @@
             <extent type="boxes">Boxes: 3 - 4</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref16" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Hudson River, Indian Point Temperature Study (blank forms)</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref17" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Fish Collection Data Sheets: includes stations Croton, Peekskill,
@@ -284,7 +284,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref18" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Fish Collection Data Sheets: station Cornwall (3/66 - 11/66).
@@ -292,14 +292,14 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref19" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Fish Collection Data Sheets: Cornwall (6/66 - 11/66) Trawl.</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref20" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Fish Identification Sheets: various stations (8/5/66 - 10/31/66)
@@ -307,7 +307,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref21" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Fish Identification Sheets: various stations (6/14/67 - 12/14/67)
@@ -315,7 +315,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref22" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Fish Identification Sheets: station Cornwall (9/28/68 - 12/8/68)
@@ -323,7 +323,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref23" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Fish Identification Sheets: Indian Point, (6/7/68 - 10/10/68)
@@ -331,21 +331,21 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref24" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Fish, Egg, and Larvae Report, Hudson River, (6/25/68 - 7/3/68)</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref25" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Fish, Egg and Larvae Report, Hudson River, (7/4/68 - 7/16/68</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref26" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>HRFI Samples at USDI; New Windsor, NY: 1966 and 1967 Fish Egg and
@@ -354,7 +354,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref27" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>HRFI 1966, 1967 and 1968 Cornwall Plankton Samples at NYCD; New
@@ -362,7 +362,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref28" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Table I - IV, various locations; Physical<![CDATA[&amp;]]>Chemical
@@ -370,7 +370,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref29" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Table: Total Catch/Unit of effort of Different Fishes caught
@@ -378,7 +378,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref30" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Summary of Striped Bass Eggs and Larvae Collection 1966, various
@@ -388,7 +388,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref31" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Daily Sampling Report-Extended Egg<![CDATA[&amp;]]>Larvae Survey
@@ -396,7 +396,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref32" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Fish, Egg and Larvae Report, Hudson River, 5/25/68 - 6/3/68
@@ -404,7 +404,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref33" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Fish, Egg and Larvae Report, Hudson River, 6/4/68 - 6/11/68,
@@ -412,7 +412,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref34" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Fish, Egg and Larvae Report, Hudson River, 6/12/68 - 6/18/68,
@@ -420,7 +420,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref35" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Fish, Egg and Larvae Report, Hudson River, 6/19/68 - 6/24/68,
@@ -428,7 +428,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref36" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Hudson River - Misc. Trawls 1966; Croton Through Hyde Park;
@@ -437,7 +437,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref37" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Fish Species Abbreviations, Annual Fish Collection Summary 1966 -
@@ -445,7 +445,7 @@
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref38" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>List of Number of Vials per date/per site; Station 8 - 21 Larvae
@@ -454,7 +454,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref39" level="series">
         <did>
           <unitid>3</unitid>
           <unittitle>3. Daily Sampling Reports and Daily Catch Record Sheets</unittitle>
@@ -463,21 +463,21 @@
             <extent type="boxes">Boxes: 5 - 7</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref40" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Introductory Note by John Grim</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref41" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Hudson River Collection Sheet; Cornwall, 9/28/65 - 12/8/65</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref42" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>1967 Temperature Study Report submitted to Con Edison - Hudson
@@ -485,7 +485,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref43" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>1966 Fish Collection; Experimental Trawls, Hudson River Fisheries
@@ -493,7 +493,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref44" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Hudson River - Fisheries and Biological Survey; All Stations;
@@ -501,35 +501,35 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref45" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Daily Sampling Report - Croton, Peekskill</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref46" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Egg and Larvae Sampling - Cornwall</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref47" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Daily Sampling Report - Marlboro, Kingston, Saugerties, Coxsackie</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref48" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Daily Sampling Report - Miscellaneous</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref49" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Hudson River - Fisheries and Biological Survey all stations;
@@ -537,7 +537,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref50" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Daily Sampling Report - Croton, Peekskill, Cornwall, Marlboro,
@@ -545,7 +545,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref51" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Hudson River Fisheries and Biological Survey, All Stations; Daily
@@ -553,7 +553,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref52" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Daily Sampling Report - Croton, Peekskill (Bear Mountain),
@@ -561,7 +561,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref53" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>Hudson River Fisheries and Biological Survey, all stations; Daily
@@ -570,14 +570,14 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref54" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Egg and Larvae Sampling Cornwall</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref55" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Daily Sampling Report - Hyde Park, Croton, Peekskill, Marlboro,
@@ -585,7 +585,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref56" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>Hudson River Fisheries<![CDATA[&amp;]]>Biological Survey; Report to
@@ -594,7 +594,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref57" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>Hudson River Fisheries<![CDATA[&amp;]]>Biological Survey; Report to
@@ -603,7 +603,7 @@
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref58" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Hudson River Fisheries<![CDATA[&amp;]]>Biological Survey; Report to
@@ -612,7 +612,7 @@
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref59" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Hudson River Fisheries<![CDATA[&amp;]]>Biological Survey; Report to
@@ -621,28 +621,28 @@
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref60" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Daily Catch Record Sheets, All Stations; 9/16 - 9/30/66</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref61" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Daily Catch Record Sheets, All Stations; 10/1 - 10/15/66</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref62" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Daily Catch Record Sheets, All Stations; 10/16 - 10/31/66</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref63" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Daily Catch Record Sheets, All Stations; 11/1 - 11/15/66</unittitle>
@@ -650,7 +650,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref64" level="series">
         <did>
           <unitid>4</unitid>
           <unittitle>4. Fish Capture Reports and Egg and Larvae Reports</unittitle>
@@ -659,7 +659,7 @@
             <extent type="boxes">Boxes: 7 - 8</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref65" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Fish Capture Report, Hudson River; Hyde Park, 6/14/67 - 8/24/67,
@@ -667,7 +667,7 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref66" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Fish Capture Report, Hudson River; Indian Point, 7/5/67 - 8/9/67,
@@ -675,7 +675,7 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref67" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Fish Capture Report, Hudson River; Indian Point, 8/9/67 - 9/1/67,
@@ -683,7 +683,7 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref68" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Fish Capture Report, Hudson River; Indian Point, 9/1/67 -
@@ -691,7 +691,7 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref69" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Fish Capture Report, Hudson River; Kingston, 8/11/67 - 9/25/67,
@@ -699,77 +699,77 @@
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref70" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Summary of Revised Fish, Egg, and Larvae Report for 1966</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref71" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Eggs and Larvae Report, Hudson River, 1967; Coxsackie</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref72" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Eggs and Larvae Report, Hudson River, 1967; Saugerties</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref73" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Eggs and Larvae Report, Hudson River, 1967; Kingston</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref74" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Eggs and Larvae Report, Hudson River, 1967; Hyde Park</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref75" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Eggs and Larvae Report, Hudson River, 1967; Marlboro</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref76" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Eggs and Larvae Report, Hudson River, 1967; Peekskill</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref77" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Eggs and Larvae Report, Hudson River, 1967; Cornwall (regular)</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref78" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Eggs and Larvae Report, Hudson River, 1967; Croton</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref79" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Eggs and Larvae Report, Hudson River, 1967; Cornwall 24 hour</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref80" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>HRFI - Fish, Egg, and Larvae Report 1967 - Gear Test, Various
@@ -777,35 +777,35 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref81" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Egg and Larvae Plankton Sort - 1967, Cornwall</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref82" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>HRFI; 1968 Fish, Egg and Larvae Report; book 1 of 4, 4/21 - 5/18</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref83" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>HRFI; 1968 Fish, Egg and Larvae Report; book 2 of 4, 5/19 - 6/8</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref84" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>HRFI; 1968 Fish, Egg and Larvae Report; book 3 of 4, 6/9 - 6/22</unittitle>
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref85" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>HRFI; 1968 Fish, Egg and Larvae Report; book 4 of 4, 6/23 -
@@ -814,7 +814,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref86" level="series">
         <did>
           <unitid>5</unitid>
           <unittitle>5. Fish Capture Reports</unittitle>
@@ -823,7 +823,7 @@
             <extent type="boxes">Boxes: 9 - 10</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref87" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Hudson River Fisheries 1965-1968: Evaluations of a Proposed
@@ -832,14 +832,14 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref88" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Fish Species Abbreviations</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref89" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Fish Capture sheets, collections not available, Cornwall - 1967;
@@ -848,7 +848,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref90" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Fish Capture Report, Hudson River 1967; Cornwall 8/21/67
@@ -856,7 +856,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref91" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Fish Capture Report, Hudson River 1967; Cornwall (Co.) 24 hour
@@ -864,7 +864,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref92" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Collections not available; Coxsackie 1967; Fish Capture Report,
@@ -872,7 +872,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref93" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Collections w/out original data sheets, Croton, 1967; Fish
@@ -881,7 +881,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref94" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Collections not available, Marlboro, 1967; Fish Capture Report
@@ -889,7 +889,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref95" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Collections not found; Peekskill 1967; Fish Capture Report,
@@ -897,7 +897,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref96" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Collections not available, Saugerties 1967; Fish Capture Report,
@@ -906,7 +906,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref97" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Corrections for the Egg<![CDATA[&amp;]]>Larvae Data - Hudson River,
@@ -914,49 +914,49 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref98" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Time/Shape of Fish, 1966; Various Locations</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref99" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Additional Larvae Found…1966, Various Locations</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref100" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>Kingston, 1967; Collections 5/16/67 - 6/13/67</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref101" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Various Locations; Collections, April through August, 1966</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref102" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Cornwall, Trawl 1967; Collections w/out original sheet</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref103" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>Empty Vials - dried up or not used</unittitle>
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref104" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>Fish Capture, Hudson River; Cornwall (Trawl) July 1966; Numbered
@@ -964,7 +964,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref105" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>Fish Capture, Hudson River; Cornwall (Trawl) August 1966;
@@ -972,7 +972,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref106" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Fish Capture, Hudson River; Cornwall (Trawl) August 1966;
@@ -980,7 +980,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref107" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Fish Capture, Hudson River; Cornwall (Trawl) September 1966;
@@ -988,7 +988,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref108" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Fish Capture, Hudson River; Cornwall (Trawl) October 1966
@@ -996,7 +996,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref109" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Fish Capture, Hudson River; Cornwall (Trawl) November 1966
@@ -1004,7 +1004,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref110" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Fish Capture, Hudson River; Cornwall (Seine) March-July 1966
@@ -1012,7 +1012,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref111" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Fish Capture, Hudson River; Cornwall (Seine) August 1966 Numbered
@@ -1020,7 +1020,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref112" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Fish Capture, Hudson River; Cornwall (Seine) September 1966
@@ -1028,7 +1028,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref113" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Fish Capture, Hudson River; Cornwall (Seine) October 1966
@@ -1036,7 +1036,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref114" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Fish Capture, Hudson River; Cornwall (Seine) November 1966
@@ -1044,7 +1044,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref115" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Fish Capture, Hudson River, Seine; August - November 1966;
@@ -1052,7 +1052,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref116" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Various Location Data; Fish Capture, Hudson River, Seine; Aug-Nov
@@ -1060,7 +1060,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref117" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Fish Capture, Hudson River, Seine; August-November 1966; Hyde
@@ -1068,7 +1068,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref118" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Fish Capture, Hudson River, Seine; August-November 1966;
@@ -1076,7 +1076,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref119" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>Fish Capture, Hudson River, Seine; August-November 1966;
@@ -1084,7 +1084,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref120" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Fish Capture, Hudson River, Seine; August-November 1966;
@@ -1092,7 +1092,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref121" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Fish Capture, Hudson River, Seine; August-November 1966;
@@ -1100,7 +1100,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref122" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>Fish Collection Data (Notes); Fish Capture, Hudson River, Seine;
@@ -1109,7 +1109,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref123" level="series">
         <did>
           <unitid>6</unitid>
           <unittitle>6. Reports and Temperature Studies</unittitle>
@@ -1118,14 +1118,14 @@
             <extent type="boxes">Boxes: 11 - 12</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref124" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>1967 Indian Point Temperature Study; 4/4/67 - 4/27/67</unittitle>
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref125" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Hudson River Thermal Discharge Study, Indian Point Temperature
@@ -1133,7 +1133,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref126" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Hudson River Thermal Discharge Study; Indian Point, April 1966,
@@ -1141,7 +1141,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref127" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Hudson River Indian Point Temperature Study Progress Report,
@@ -1149,7 +1149,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref128" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Indian Point Temperature study; handwritten notes and Map
@@ -1157,7 +1157,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref129" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Photos 7/1/66; Con Ed Plant, Indian Point; 6 photos w/ 6 matching
@@ -1165,7 +1165,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref130" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Report - “Investigation of the Effects of Cooling Water Upon
@@ -1173,7 +1173,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref131" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Report “Hudson River Infra-Red Temperature Study” Ground Control
@@ -1182,7 +1182,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref132" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>Hudson River Infra-red Temperature Study; Ground Control data at
@@ -1191,7 +1191,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref133" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>Indian Point Field Studies, Velocity Study; August 1968; Con Ed
@@ -1200,42 +1200,42 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref134" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Plant Effect Studies; 6/25/68 - 7/25/68; Book 1 of 4 (only copy)</unittitle>
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref135" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Plant Effect Studies; 7/25/68 - 8/12/68; Book 2 of 4 (3 copies)</unittitle>
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref136" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Plant Effect Studies; 8/12/68 - 9/5/68; Book 3 of 4 (copy one)</unittitle>
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref137" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Plant Effect Studies; 8/12/68 - 9/5/68; Book 3 of 4 (copy two)</unittitle>
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref138" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Plant Effect Studies; 8/12/68 - 9/5/68; Book 3 of 4 (copy three)</unittitle>
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref139" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Plant Effect Studies; 8/12/68 - 9/5/68; Book 3 of 4 (copy four)</unittitle>

@@ -139,7 +139,7 @@
       </p>
     </note>
     <dsc type="combined">
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. Family</unittitle>
@@ -153,7 +153,7 @@
         <arrangement>
           <p>By person</p>
         </arrangement>
-        <c02 level="subseries">
+        <c02 id="ref2" level="subseries">
           <did>
             <unitid>1.1</unitid>
             <unittitle>Subseries 1.1: Lowell Thomas</unittitle>
@@ -161,7 +161,7 @@
               <extent type="boxes">Boxes: 1647 - 1664</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref3" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>Lowell Thomas’s “Open Road” style Stetson fedora hat in Silver
@@ -172,7 +172,7 @@
               <container type="box">1647</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref4" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>Lowell Thomas’s red wine colored wool felt Egyptian fez hat.
@@ -184,7 +184,7 @@
               <container type="box">1648</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref5" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>Lowell Thomas’s sun helmet (safari or desert sun hat). Very fine
@@ -196,7 +196,7 @@
               <container type="box">1649</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref6" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>LC Smith Corona typewriter</unittitle>
@@ -204,7 +204,7 @@
               <container type="box">1650</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref7" level="item">
             <did>
               <container type="folder">1-2</container>
               <unittitle>Two glass bottles from Cripple Creek <![CDATA[&amp;]]> Victor
@@ -215,7 +215,7 @@
               <container type="box">1651</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref8" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>One VIEW-MASTER viewing device</unittitle>
@@ -223,7 +223,7 @@
               <container type="box">1652</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref9" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>Gramophone speaker with black cast iron base, black neck and wood
@@ -233,7 +233,7 @@
               <container type="box">1653</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref10" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>Stewart Warner radio made in Chicago, Illinois by the Stewart
@@ -244,7 +244,7 @@
               <container type="box">1654</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref11" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>Portrait of Lowell Thomas by Joseph A. Maturo (signed Jos. A.
@@ -253,7 +253,7 @@
               <container type="box">1655</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref12" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>1968 desk calendar (used) torn off to Monday May, 13. Still in
@@ -262,7 +262,7 @@
               <container type="box">1656</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref13" level="item">
             <did>
               <container type="folder">2</container>
               <unittitle>Empty plastic faux wood finish desk calendar holder</unittitle>
@@ -270,7 +270,7 @@
               <container type="box">1656</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref14" level="item">
             <did>
               <container type="folder">3</container>
               <unittitle>Empty brown metal desk calendar holder</unittitle>
@@ -278,7 +278,7 @@
               <container type="box">1656</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref15" level="item">
             <did>
               <container type="folder">4</container>
               <unittitle>Empty black art deco desk calendar holder</unittitle>
@@ -286,7 +286,7 @@
               <container type="box">1656</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref16" level="item">
             <did>
               <container type="folder">5</container>
               <unittitle>Worn bound desk note pad and pencil (used), inscribed with the
@@ -295,7 +295,7 @@
               <container type="box">1656</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref17" level="item">
             <did>
               <container type="folder">6</container>
               <unittitle>Large block of Lucite containing a large steel nut and note card.
@@ -308,7 +308,7 @@
               <container type="box">1656</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref18" level="item">
             <did>
               <container type="folder">7</container>
               <unittitle>Dark brown/black bifold wallet bearing the name “Lowell Thomas”
@@ -319,7 +319,7 @@
               <container type="box">1656</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref19" level="item">
             <did>
               <container type="folder">8</container>
               <unittitle>1965 desk calendar (used) torn off to Tuesday, January 5.
@@ -331,7 +331,7 @@
               <container type="box">1656</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref20" level="item">
             <did>
               <container type="folder">9</container>
               <unittitle>Desktop pen holder and clock in distinctive green and gold
@@ -343,7 +343,7 @@
               <container type="box">1656</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref21" level="item">
             <did>
               <container type="folder">10</container>
               <unittitle>Small desktop lighter in distinctive green and gold leather
@@ -354,7 +354,7 @@
               <container type="box">1656</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref22" level="item">
             <did>
               <container type="folder">11</container>
               <unittitle>Desktop ashtray in distinctive green and gold leather motif.
@@ -364,7 +364,7 @@
               <container type="box">1656</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref23" level="item">
             <did>
               <container type="folder">12</container>
               <unittitle>A large metallic letter “T” measuring 9½ x 6½ inches</unittitle>
@@ -372,7 +372,7 @@
               <container type="box">1656</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref24" level="item">
             <did>
               <container type="folder">13</container>
               <unittitle>CBS NEWS lapel pin measuring 1½ x 2 inches</unittitle>
@@ -380,7 +380,7 @@
               <container type="box">1656</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref25" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>Lowell Thomas’s Distinguished Service Award, presented to him by
@@ -390,7 +390,7 @@
               <container type="box">1657</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref26" level="item">
             <did>
               <container type="folder">2</container>
               <unittitle>Lowell Thomas’s 1981 Audio - Visual Media Educator Recognition
@@ -400,7 +400,7 @@
               <container type="box">1657</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref27" level="item">
             <did>
               <container type="folder">3</container>
               <unittitle>Small red change purse containing eight assorted keys</unittitle>
@@ -408,7 +408,7 @@
               <container type="box">1657</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref28" level="item">
             <did>
               <container type="folder">4</container>
               <unittitle>Unidentified brass object measuring 4 x 1½ inches</unittitle>
@@ -416,7 +416,7 @@
               <container type="box">1657</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref29" level="item">
             <did>
               <container type="folder">5</container>
               <unittitle>Small circular tape measure, measuring 2 x ¼ inches</unittitle>
@@ -424,7 +424,7 @@
               <container type="box">1657</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref30" level="item">
             <did>
               <container type="folder">6</container>
               <unittitle>Small fold-out magnifying glass</unittitle>
@@ -432,7 +432,7 @@
               <container type="box">1657</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref31" level="item">
             <did>
               <container type="folder">7</container>
               <unittitle>Two small replacement vacuum tubes for a tape recorder, wrapped
@@ -441,7 +441,7 @@
               <container type="box">1657</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref32" level="item">
             <did>
               <container type="folder">8</container>
               <unittitle>Small empty plastic container once containing “Tape Recorder Head
@@ -450,7 +450,7 @@
               <container type="box">1657</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref33" level="item">
             <did>
               <container type="folder">9</container>
               <unittitle>Reel to reel rewind setup produced by the Craig Movie Supply
@@ -459,7 +459,7 @@
               <container type="box">1657</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref34" level="item">
             <did>
               <container type="folder">10</container>
               <unittitle>Four Philadelphia Evening Bulletin delegate signs</unittitle>
@@ -467,7 +467,7 @@
               <container type="box">1657</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref35" level="item">
             <did>
               <container type="folder">11</container>
               <unittitle>Circular photo frame. Measures 6½ x 6½ inches</unittitle>
@@ -475,7 +475,7 @@
               <container type="box">1657</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref36" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>Lowell Thomas Inn dinnerware cup, black and yellow motif</unittitle>
@@ -483,7 +483,7 @@
               <container type="box">1658</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref37" level="item">
             <did>
               <container type="folder">2</container>
               <unittitle>Lowell Thomas Inn dinnerware saucer, black and yellow motif</unittitle>
@@ -491,7 +491,7 @@
               <container type="box">1658</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref38" level="item">
             <did>
               <container type="folder">3</container>
               <unittitle>Lowell Thomas Inn dinnerware bowl, black and yellow motif</unittitle>
@@ -499,7 +499,7 @@
               <container type="box">1658</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref39" level="item">
             <did>
               <container type="folder">4</container>
               <unittitle>Lowell Thomas Inn dinnerware dish, black and yellow motif</unittitle>
@@ -507,7 +507,7 @@
               <container type="box">1658</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref40" level="item">
             <did>
               <container type="folder">5</container>
               <unittitle>Lowell Thomas Inn dinnerware dinner dish, black and yellow motif</unittitle>
@@ -515,7 +515,7 @@
               <container type="box">1658</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref41" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>Large, worn, brown steamer trunk with the word “Beirut” hand
@@ -525,7 +525,7 @@
               <container type="box">1659</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref42" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>Recognition plaque given to Lowell Thomas on 6 May 1981 by the
@@ -535,7 +535,7 @@
               <container type="box">1660</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref43" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>Lowell Thomas Board Game from Parker Brothers</unittitle>
@@ -543,7 +543,7 @@
               <container type="box">1661</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref44" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>Gold framed embroidery textiles [Indian?][Tibetan?]. Measure 30 ½
@@ -553,7 +553,7 @@
               <container type="box">1662</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref45" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>Reddish-orange silk scarf with an intricate design
@@ -562,7 +562,7 @@
               <container type="box">1663</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref46" level="item">
             <did>
               <container type="folder">2</container>
               <unittitle>Decorative sash, purple with a pattern of shapes that are blue,
@@ -572,7 +572,7 @@
               <container type="box">1663</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref47" level="item">
             <did>
               <container type="folder">3</container>
               <unittitle>Decorative bag with a complex design. The primary colors are red,
@@ -582,7 +582,7 @@
               <container type="box">1663</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref48" level="item">
             <did>
               <container type="folder">4</container>
               <unittitle>Decorative bag, mainly burgundy in color. There is a design of
@@ -591,7 +591,7 @@
               <container type="box">1663</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref49" level="item">
             <did>
               <container type="folder">5</container>
               <unittitle>Decorative bag with a pattern in colors of green, burgundy, pink,
@@ -600,7 +600,7 @@
               <container type="box">1663</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref50" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>Lowell Thomas’s Honorary Doctorate from Marist University with
@@ -611,7 +611,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref51" level="subseries">
           <did>
             <unitid>1.2</unitid>
             <unittitle>Subseries 1.2: Lowell Thomas, Jr.</unittitle>
@@ -619,7 +619,7 @@
               <extent type="boxes">Boxes: 1665 - 1666</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref52" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>Brown, long sleeve, button down military shirt with Air Force
@@ -629,7 +629,7 @@
               <container type="box">1665</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref53" level="item">
             <did>
               <container type="folder">2</container>
               <unittitle>Pair of khaki colored men’s shorts, Abercrombie <![CDATA[&amp;]]>
@@ -638,7 +638,7 @@
               <container type="box">1665</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref54" level="item">
             <did>
               <container type="folder">3</container>
               <unittitle>Large tan raincoat lining</unittitle>
@@ -646,7 +646,7 @@
               <container type="box">1665</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref55" level="item">
             <did>
               <container type="folder">4</container>
               <unittitle>Khaki colored long sleeve button down shirt size 15½ - 35. Collar
@@ -655,7 +655,7 @@
               <container type="box">1665</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref56" level="item">
             <did>
               <container type="folder">5</container>
               <unittitle>Pair of khaki colored men’s shorts</unittitle>
@@ -663,7 +663,7 @@
               <container type="box">1665</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref57" level="item">
             <did>
               <container type="folder">6</container>
               <unittitle>Brown heavyweight riding pants with tan leather patches at the
@@ -672,7 +672,7 @@
               <container type="box">1665</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref58" level="item">
             <did>
               <container type="folder">7</container>
               <unittitle>Tan heavyweight riding pants with light tan leather patches at
@@ -681,7 +681,7 @@
               <container type="box">1665</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref59" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>Large brown raincoat lining</unittitle>
@@ -689,7 +689,7 @@
               <container type="box">1666</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref60" level="item">
             <did>
               <container type="folder">2</container>
               <unittitle>Dark tan heavyweight riding pants with leather patches at the
@@ -698,7 +698,7 @@
               <container type="box">1666</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref61" level="item">
             <did>
               <container type="folder">3</container>
               <unittitle>Light tan heavyweight riding pants with leather patches at the
@@ -707,7 +707,7 @@
               <container type="box">1666</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref62" level="item">
             <did>
               <container type="folder">4</container>
               <unittitle>Light tan riding pants with lace up leg bottoms</unittitle>
@@ -715,7 +715,7 @@
               <container type="box">1666</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref63" level="item">
             <did>
               <container type="folder">5</container>
               <unittitle>Worn, dark brown leather briefcase, with a brass clasp and
@@ -724,7 +724,7 @@
               <container type="box">1666</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref64" level="item">
             <did>
               <container type="folder">6</container>
               <unittitle>Copper potato chip award given to Lowell Thomas Jr. in 1954.
@@ -736,7 +736,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref65" level="subseries">
           <did>
             <unitid>1.3</unitid>
             <unittitle>Subseries 1.3: Harry G. Thomas</unittitle>
@@ -744,7 +744,7 @@
               <extent type="boxes">Box: 1667</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref66" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>Wooden box containing stainless steel physician’s tools.
@@ -755,7 +755,7 @@
           </c03>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref67" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2. Clubs</unittitle>
@@ -769,7 +769,7 @@
         <arrangement>
           <p>By Club</p>
         </arrangement>
-        <c02 level="subseries">
+        <c02 id="ref68" level="subseries">
           <did>
             <unitid>2.1</unitid>
             <unittitle>Subseries 2.1: The Explorers Club</unittitle>
@@ -777,7 +777,7 @@
               <extent type="boxes">Boxes: 1668 - 1669</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref69" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>Bronze bust of Lowell Thomas, measuring 9 x 14¼ inches. American
@@ -787,7 +787,7 @@
               <container type="box">1668</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref70" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>The Explorers Club 75th Anniversary Award. Bronze medallion
@@ -799,7 +799,7 @@
           </c03>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref71" level="series">
         <did>
           <unitid>3</unitid>
           <unittitle>3. Equipment</unittitle>
@@ -807,7 +807,7 @@
             <extent type="boxes">Boxes: 1670 - 1697</extent>
           </physdesc>
         </did>
-        <c02 level="item">
+        <c02 id="ref72" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Cine Kodak 16mm [millimeter] movie camera, manufactured by
@@ -817,7 +817,7 @@
             <container type="box">1670</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref73" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>DeVry Motion Picture Camera 7 x 9 inches manufactured by DeVry
@@ -827,7 +827,7 @@
             <container type="box">1671</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref74" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Camerette 16, 35 [51 x 39 inches] standard reflex movie camera
@@ -836,7 +836,7 @@
             <container type="box">1672</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref75" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Kodascope radio rewind universal splicer, measuring approximately
@@ -845,7 +845,7 @@
             <container type="box">1673</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref76" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>BUHL 8 (inch), 3.9 lens for carousel/ektagraphic slide projector,
@@ -854,7 +854,7 @@
             <container type="box">1674</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref77" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Black hard shell lantern slide carrying case. With silver clasp
@@ -863,7 +863,7 @@
             <container type="box">1675</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref78" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Leather camera case. Enclosed in the case is Kodak film. Measures
@@ -872,7 +872,7 @@
             <container type="box">1676</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref79" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Cine Kodak Model B movie camera case. Manufactured by the Eastman
@@ -881,7 +881,7 @@
             <container type="box">1677</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref80" level="item">
           <did>
             <container type="folder">2</container>
             <unittitle>Camera box which contains a Kinoptik lens. Box measures
@@ -890,7 +890,7 @@
             <container type="box">1677</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref81" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>RCA Radiola with the head set. Measures 8½ x 6½ x 5
@@ -899,7 +899,7 @@
             <container type="box">1678</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref82" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Motion picture camera equipment (6 pieces). Includes 2 Kinoptik
@@ -909,7 +909,7 @@
             <container type="box">1679</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref83" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Trans Twinister/Gates M1568 model. Measures 7½ x 6¼ inches</unittitle>
@@ -917,7 +917,7 @@
             <container type="box">1680</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref84" level="item">
           <did>
             <container type="folder">2</container>
             <unittitle>G. Nicks audio head set</unittitle>
@@ -925,7 +925,7 @@
             <container type="box">1680</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref85" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Philco radio (wooden case). Model 37-60, Palt. 10226-A. Measures
@@ -934,7 +934,7 @@
             <container type="box">1681</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref86" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Bronze presentation plaque. Part of the radio “Star of Stars
@@ -944,7 +944,7 @@
             <container type="box">1682</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref87" level="item">
           <did>
             <container type="folder">2</container>
             <unittitle>Graflex Camera (folding box camera). Measures 6 x 6 x 7 inches</unittitle>
@@ -952,7 +952,7 @@
             <container type="box">1682</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref88" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>2 “Woodsman’s Pals” (machetes)</unittitle>
@@ -960,7 +960,7 @@
             <container type="box">1683</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref89" level="item">
           <did>
             <container type="folder">2</container>
             <unittitle>Estwing Chisel Point Rock Hammer. Measures about 12 inches</unittitle>
@@ -968,7 +968,7 @@
             <container type="box">1683</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref90" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Gray Audiograph equipment. Measures 8½ x 9½ x 5
@@ -977,7 +977,7 @@
             <container type="box">1684</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref91" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Realist 620 slide projector. Measures 12 x 7½ x 4½
@@ -986,7 +986,7 @@
             <container type="box">1685</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref92" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Bell <![CDATA[&amp;]]> Howell Film Sound Projector. Measures 9 x 20 x
@@ -995,7 +995,7 @@
             <container type="box">1686</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref93" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>2 wooden book blocks. Measure 7 x 6 x 2¼ inches</unittitle>
@@ -1003,7 +1003,7 @@
             <container type="box">1687</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref94" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Needles from Speak O-Phone personal phonograph records</unittitle>
@@ -1011,7 +1011,7 @@
             <container type="box">1688</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref95" level="item">
           <did>
             <container type="folder">2</container>
             <unittitle>Equipment possibly related to the development of film. A wooden
@@ -1020,7 +1020,7 @@
             <container type="box">1688</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref96" level="item">
           <did>
             <container type="folder">1-  2</container>
             <unittitle>Black library card catalog cabinet with two drawers. Measures 12
@@ -1029,7 +1029,7 @@
             <container type="box">1689</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref97" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Black library card catalog cabinet with two drawers. Measures 12
@@ -1038,7 +1038,7 @@
             <container type="box">1690</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref98" level="item">
           <did>
             <container type="folder">2 - 3</container>
             <unittitle>Wooden black lantern slide holder. The holder is open and
@@ -1047,7 +1047,7 @@
             <container type="box">1690</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref99" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>A green, metal film index card cabinet. Measures 16 x 6½ 5
@@ -1056,7 +1056,7 @@
             <container type="box">1691</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref100" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Kodachrome 35 millimeter slide box. Holds up to 100 slides.
@@ -1065,7 +1065,7 @@
             <container type="box">1692</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref101" level="item">
           <did>
             <container type="folder">2</container>
             <unittitle>Kodak 35 millimeter slide carousel. Holds up to 140 slides.
@@ -1074,7 +1074,7 @@
             <container type="box">1692</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref102" level="item">
           <did>
             <container type="folder">3</container>
             <unittitle>Kodak 35 millimeter slide carousel. It can hold up to 140 slides.
@@ -1083,7 +1083,7 @@
             <container type="box">1692</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref103" level="item">
           <did>
             <container type="folder">4</container>
             <unittitle>Kodak 35 millimeter slide carousel. It can hold up to 80 slides.
@@ -1092,7 +1092,7 @@
             <container type="box">1692</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref104" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>One of several handmade wooden crates that housed Frank R.
@@ -1102,7 +1102,7 @@
             <container type="box">1693</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref105" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Wooden crate used to house glass plate negatives. Measures 13¼ x
@@ -1111,7 +1111,7 @@
             <container type="box">1694</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref106" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Brown, portable file cabinet used by Lowell Thomas, Jr. Measures
@@ -1120,7 +1120,7 @@
             <container type="box">1695</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref107" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Brown phonograph record album box. Measures 12 x 4½ x 13 inches</unittitle>
@@ -1128,7 +1128,7 @@
             <container type="box">1696</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref108" level="item">
           <did>
             <container type="folder">2</container>
             <unittitle>Brown phonograph record album box. Measures 13 x 6½ x 13
@@ -1137,7 +1137,7 @@
             <container type="box">1697</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref109" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Memorex Mark III computer memory disk. United States patent
@@ -1147,7 +1147,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref110" level="series">
         <did>
           <unitid>4</unitid>
           <unittitle>4. Sports</unittitle>
@@ -1155,7 +1155,7 @@
             <extent type="boxes">Box: 1698</extent>
           </physdesc>
         </did>
-        <c02 level="item">
+        <c02 id="ref111" level="item">
           <did>
             <container type="folder">1 - 2</container>
             <unittitle>Vintage practice hockey puck, unused and still in original box.
@@ -1166,7 +1166,7 @@
             <container type="box">1698</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref112" level="item">
           <did>
             <container type="folder">3 - 4</container>
             <unittitle>Vintage Spalding Duro Seam Softball, unused and in original box
@@ -1176,7 +1176,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref113" level="series">
         <did>
           <unitid>5</unitid>
           <unittitle>5. Tibet</unittitle>
@@ -1184,7 +1184,7 @@
             <extent type="boxes">Boxes: 1699 - 1712</extent>
           </physdesc>
         </did>
-        <c02 level="item">
+        <c02 id="ref114" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Handmade wool Tibetan hat with distinctive
@@ -1195,7 +1195,7 @@
             <container type="box">1699</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref115" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Tibetan copper urn with holder and top.
@@ -1205,7 +1205,7 @@
             <container type="box">1700</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref116" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Tibetan Long Horn, three-piece, telescoping
@@ -1217,7 +1217,7 @@
             <container type="box">1701</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref117" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>A pair of well-worn wooden crutches used by
@@ -1227,7 +1227,7 @@
             <container type="box">1702</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref118" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Tibetan handcrafted beaded bangle bracelet in
@@ -1237,7 +1237,7 @@
             <container type="box">1703</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref119" level="item">
           <did>
             <container type="folder">2</container>
             <unittitle>Loomed Tibetan cotton satchel in blue, pink and
@@ -1247,7 +1247,7 @@
             <container type="box">1703</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref120" level="item">
           <did>
             <container type="folder">3</container>
             <unittitle>A set of raw leather reins</unittitle>
@@ -1255,7 +1255,7 @@
             <container type="box">1703</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref121" level="item">
           <did>
             <container type="folder">4</container>
             <unittitle>Tibetan painted ceremonial mask depicting a fanged
@@ -1264,7 +1264,7 @@
             <container type="box">1703</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref122" level="item">
           <did>
             <container type="folder">5</container>
             <unittitle>Tibetan painted ceremonial mask depicting a
@@ -1273,7 +1273,7 @@
             <container type="box">1703</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref123" level="item">
           <did>
             <container type="folder">6</container>
             <unittitle>Carved circular wooden Tibetan bowl containing
@@ -1282,7 +1282,7 @@
             <container type="box">1703</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref124" level="item">
           <did>
             <container type="folder">7</container>
             <unittitle>Carved circular wooden Tibetan bowl containing
@@ -1291,7 +1291,7 @@
             <container type="box">1703</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref125" level="item">
           <did>
             <container type="folder">8</container>
             <unittitle>Unidentified sewn circular leather disc measuring
@@ -1300,7 +1300,7 @@
             <container type="box">1703</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref126" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Brass Tibetan candle stand, silver plated with
@@ -1309,7 +1309,7 @@
             <container type="box">1704</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref127" level="item">
           <did>
             <container type="folder">2</container>
             <unittitle>Brass Tibetan candle stand, with etched silver
@@ -1318,7 +1318,7 @@
             <container type="box">1704</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref128" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Conical shaped Tibetan hat made of palm leaves
@@ -1327,7 +1327,7 @@
             <container type="box">1705</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref129" level="item">
           <did>
             <container type="folder">2</container>
             <unittitle>Traditional Tibetan apron of striped woven material
@@ -1337,7 +1337,7 @@
             <container type="box">1705</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref130" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Lowell Thomas’s personal circular/round
@@ -1348,7 +1348,7 @@
             <container type="box">1706</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref131" level="item">
           <did>
             <container type="folder">2</container>
             <unittitle>Lowell Thomas’s personal circular hat with flat
@@ -1359,7 +1359,7 @@
             <container type="box">1706</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref132" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Lowell Thomas’s personal Tibetan appliqué hat
@@ -1371,7 +1371,7 @@
             <container type="box">1707</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref133" level="item">
           <did>
             <container type="folder">2</container>
             <unittitle>Lowell Thomas’s personal hand sewn Tibetan style
@@ -1381,7 +1381,7 @@
             <container type="box">1707</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref134" level="item">
           <did>
             <container type="folder">3</container>
             <unittitle>Four ecru silk napkins/hand towels with colorful hand
@@ -1392,7 +1392,7 @@
             <container type="box">1707</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref135" level="item">
           <did>
             <container type="folder">4</container>
             <unittitle>Three identical, colorful, woven Tibetan textiles.
@@ -1401,7 +1401,7 @@
             <container type="box">1707</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref136" level="item">
           <did>
             <container type="folder">5</container>
             <unittitle>Tibetan flag in traditional colors with rising sun
@@ -1410,7 +1410,7 @@
             <container type="box">1707</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref137" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Collection of seven Tibetan ceremonial white silk
@@ -1419,7 +1419,7 @@
             <container type="box">1708</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref138" level="item">
           <did>
             <container type="folder">2</container>
             <unittitle>Collection of four Tibetan ceremonial white scarves
@@ -1428,7 +1428,7 @@
             <container type="box">1708</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref139" level="item">
           <did>
             <container type="folder">3</container>
             <unittitle>Lowell Thomas’s personal Tibetan ceremonial red silk
@@ -1438,7 +1438,7 @@
             <container type="box">1708</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref140" level="item">
           <did>
             <container type="folder">4</container>
             <unittitle>Tibetan ceremonial red silk scarf</unittitle>
@@ -1446,7 +1446,7 @@
             <container type="box">1708</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref141" level="item">
           <did>
             <container type="folder">5</container>
             <unittitle>Collection of seventeen handcrafted handheld fans,
@@ -1456,7 +1456,7 @@
             <container type="box">1708</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref142" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Stone carving of praying Buddha. Measures 8½ x 12
@@ -1465,7 +1465,7 @@
             <container type="box">1709</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref143" level="item">
           <did>
             <container type="folder">2</container>
             <unittitle>5 copper engraving plates. 2 measure 2½ x 1½
@@ -1475,7 +1475,7 @@
             <container type="box">1709</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref144" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Seven pieces of Tibetan silver</unittitle>
@@ -1483,7 +1483,7 @@
             <container type="box">1710</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref145" level="item">
           <did>
             <container type="folder">2</container>
             <unittitle>Tibetan beaded necklace with pendant. Round and
@@ -1492,7 +1492,7 @@
             <container type="box">1710</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref146" level="item">
           <did>
             <container type="folder">3</container>
             <unittitle>Tibetan bracelet. Floret shaped beads inlaid with
@@ -1501,7 +1501,7 @@
             <container type="box">1710</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref147" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Hand sewn Tibetan Thangka. Measures 27 x 25
@@ -1510,7 +1510,7 @@
             <container type="box">1711</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref148" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Tibetan flag given to Lowell Thomas by the fourteenth
@@ -1522,7 +1522,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref149" level="series">
         <did>
           <unitid>6</unitid>
           <unittitle>6. World War I/Travelogues</unittitle>
@@ -1531,7 +1531,7 @@
             <extent type="boxes">Boxes: 1713 - 1721</extent>
           </physdesc>
         </did>
-        <c02 level="item">
+        <c02 id="ref150" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>World War I flannel-lined leather aviator’s helmet.
@@ -1542,7 +1542,7 @@
             <container type="box">1713</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref151" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>World War I Pickelhaube, standard issue World War I
@@ -1553,7 +1553,7 @@
             <container type="box">1714</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref152" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>World War I Italian “Adrian” M1916 helmet in
@@ -1564,7 +1564,7 @@
             <container type="box">1715</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref153" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Ceremonial knife/dagger, hand carved wooden handle
@@ -1574,7 +1574,7 @@
             <container type="box">1716</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref154" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Camel saddle of the Tuareg people, featuring tooled
@@ -1584,7 +1584,7 @@
             <container type="box">1717</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref155" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Turkish flag (white crescent moon and star on a red
@@ -1595,7 +1595,7 @@
             <container type="box">1718</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref156" level="item">
           <did>
             <container type="folder">2</container>
             <unittitle>French flag (tri-colored: red, white and blue). Measures
@@ -1604,7 +1604,7 @@
             <container type="box">1718</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref157" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Plaster relief of T. E. Lawrence. Measures 7 x 11 x
@@ -1613,7 +1613,7 @@
             <container type="box">1719</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref158" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Red eye-glass container measuring approximately 4½ x
@@ -1623,7 +1623,7 @@
             <container type="box">1720</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref159" level="item">
           <did>
             <container type="folder">2</container>
             <unittitle>Mrs. Frances Ryan Thomas’s World War I Red Cross uniform
@@ -1633,7 +1633,7 @@
             <container type="box">1720</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref160" level="item">
           <did>
             <container type="folder">3</container>
             <unittitle>Mrs. Frances Ryan Thomas’s World War I metallic eagle
@@ -1643,7 +1643,7 @@
             <container type="box">1720</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref161" level="item">
           <did>
             <container type="folder">4</container>
             <unittitle>Mrs. Frances Ryan Thomas’s World War I metallic bar Red
@@ -1653,7 +1653,7 @@
             <container type="box">1720</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref162" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Lowell Thomas’s desert robe. Heavy deep brown wool
@@ -1664,7 +1664,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref163" level="series">
         <did>
           <unitid>7</unitid>
           <unittitle>7. World War II</unittitle>
@@ -1673,7 +1673,7 @@
             <extent type="boxes">Boxes: 1722 - 1723</extent>
           </physdesc>
         </did>
-        <c02 level="item">
+        <c02 id="ref164" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Lowell Thomas’s World War II uniform jacket in army green wool
@@ -1684,7 +1684,7 @@
             <container type="box">1722</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref165" level="item">
           <did>
             <container type="folder">2</container>
             <unittitle>Lowell Thomas’s World War II uniform slacks with custom label
@@ -1696,7 +1696,7 @@
             <container type="box">1722</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref166" level="item">
           <did>
             <container type="folder">1</container>
             <unittitle>Lowell Thomas’s World War II uniform hat, made by Luxemburg
@@ -1711,7 +1711,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref167" level="series">
         <did>
           <unitid>8</unitid>
           <unittitle>8. Miscellany</unittitle>
@@ -1725,7 +1725,7 @@
         <arrangement>
           <p>Type</p>
         </arrangement>
-        <c02 level="subseries">
+        <c02 id="ref168" level="subseries">
           <did>
             <unitid>8.1</unitid>
             <unittitle>Subseries 8.1: Minerals</unittitle>
@@ -1733,7 +1733,7 @@
               <extent type="boxes">Boxes: 1724 - 1727</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref169" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>A mud brick from the wall of an unearthed house at Mohenjo-Daro
@@ -1742,7 +1742,7 @@
               <container type="box">1724</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref170" level="item">
             <did>
               <container type="folder">2</container>
               <unittitle>A piece of York Minster pillar</unittitle>
@@ -1750,7 +1750,7 @@
               <container type="box">1724</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref171" level="item">
             <did>
               <container type="folder">3</container>
               <unittitle>Rock with tile (four pieces) as well as a piece of detached
@@ -1759,7 +1759,7 @@
               <container type="box">1724</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref172" level="item">
             <did>
               <container type="folder">4</container>
               <unittitle>Stone from Richmond Castle. Note: “No question as to how
@@ -1768,7 +1768,7 @@
               <container type="box">1724</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref173" level="item">
             <did>
               <container type="folder">5</container>
               <unittitle>Quartz</unittitle>
@@ -1776,7 +1776,7 @@
               <container type="box">1724</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref174" level="item">
             <did>
               <container type="folder">6</container>
               <unittitle>2 reddish-pink stones</unittitle>
@@ -1784,7 +1784,7 @@
               <container type="box">1724</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref175" level="item">
             <did>
               <container type="folder">7</container>
               <unittitle>Two pieces of brownish-orange rock. One appears brick-like</unittitle>
@@ -1792,7 +1792,7 @@
               <container type="box">1724</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref176" level="item">
             <did>
               <container type="folder">8</container>
               <unittitle>Black striped rock</unittitle>
@@ -1800,7 +1800,7 @@
               <container type="box">1724</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref177" level="item">
             <did>
               <container type="folder">9</container>
               <unittitle>Several fragments of brown sandstone</unittitle>
@@ -1808,7 +1808,7 @@
               <container type="box">1724</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref178" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>Brown sandstone from Reunion Hall at Princeton</unittitle>
@@ -1816,7 +1816,7 @@
               <container type="box">1725</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref179" level="item">
             <did>
               <container type="folder">2</container>
               <unittitle>Black gneiss from the Firestone Library at Princeton</unittitle>
@@ -1824,7 +1824,7 @@
               <container type="box">1725</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref180" level="item">
             <did>
               <container type="folder">3</container>
               <unittitle>White marble from Whig Hall at Princeton</unittitle>
@@ -1832,7 +1832,7 @@
               <container type="box">1725</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref181" level="item">
             <did>
               <container type="folder">4</container>
               <unittitle>Broken piece of Greece pottery; reddish brown in color</unittitle>
@@ -1840,7 +1840,7 @@
               <container type="box">1725</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref182" level="item">
             <did>
               <container type="folder">5</container>
               <unittitle>Broken Buddha, grayish in color</unittitle>
@@ -1848,7 +1848,7 @@
               <container type="box">1725</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref183" level="item">
             <did>
               <container type="folder">6</container>
               <unittitle>Cylindrical shaped stonework marked with the letter Q</unittitle>
@@ -1856,7 +1856,7 @@
               <container type="box">1725</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref184" level="item">
             <did>
               <container type="folder">7</container>
               <unittitle>Bone shaped rock</unittitle>
@@ -1864,7 +1864,7 @@
               <container type="box">1725</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref185" level="item">
             <did>
               <container type="folder">8</container>
               <unittitle>Reddish-orange piece of brick. Accompanying note states: “St
@@ -1873,7 +1873,7 @@
               <container type="box">1725</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref186" level="item">
             <did>
               <container type="folder">9</container>
               <unittitle>Shiny grayish-white piece of rock</unittitle>
@@ -1881,7 +1881,7 @@
               <container type="box">1725</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref187" level="item">
             <did>
               <container type="folder">10</container>
               <unittitle>Stone from the Rock of Cashel. Accompanying note states: “This is
@@ -1896,7 +1896,7 @@
               <container type="box">1725</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref188" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>A piece of the London Bridge. Accompanying note states: “This
@@ -1908,7 +1908,7 @@
               <container type="box">1726</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref189" level="item">
             <did>
               <container type="folder">2</container>
               <unittitle>Quartz</unittitle>
@@ -1916,7 +1916,7 @@
               <container type="box">1726</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref190" level="item">
             <did>
               <container type="folder">3</container>
               <unittitle>Several pieces of the window cusps of Happisburgh Church,
@@ -1925,7 +1925,7 @@
               <container type="box">1726</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref191" level="item">
             <did>
               <container type="folder">4</container>
               <unittitle>A center piece of decorative flooring from Curium, Cyprus</unittitle>
@@ -1933,7 +1933,7 @@
               <container type="box">1726</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref192" level="item">
             <did>
               <container type="folder">5</container>
               <unittitle>Mosaic from Salamis in Cyprus</unittitle>
@@ -1941,7 +1941,7 @@
               <container type="box">1726</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref193" level="item">
             <did>
               <container type="folder">6</container>
               <unittitle>Quartz</unittitle>
@@ -1949,7 +1949,7 @@
               <container type="box">1726</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref194" level="item">
             <did>
               <container type="folder">7</container>
               <unittitle>Brick</unittitle>
@@ -1957,7 +1957,7 @@
               <container type="box">1726</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref195" level="item">
             <did>
               <container type="folder">8</container>
               <unittitle>Stone</unittitle>
@@ -1965,7 +1965,7 @@
               <container type="box">1726</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref196" level="item">
             <did>
               <container type="folder">9</container>
               <unittitle>Stone</unittitle>
@@ -1973,7 +1973,7 @@
               <container type="box">1726</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref197" level="item">
             <did>
               <container type="folder">10</container>
               <unittitle>Stone</unittitle>
@@ -1981,7 +1981,7 @@
               <container type="box">1726</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref198" level="item">
             <did>
               <container type="folder">1</container>
               <unittitle>Petrified wood</unittitle>
@@ -1989,7 +1989,7 @@
               <container type="box">1727</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref199" level="item">
             <did>
               <container type="folder">2</container>
               <unittitle>Lapis Lazuli. Accompanying note states it is from the tomb of
@@ -1998,7 +1998,7 @@
               <container type="box">1727</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref200" level="item">
             <did>
               <container type="folder">3</container>
               <unittitle>Fossil</unittitle>
@@ -2006,7 +2006,7 @@
               <container type="box">1727</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref201" level="item">
             <did>
               <container type="folder">4</container>
               <unittitle>Quartz left over from the construction of the Quaker Hill Country
@@ -2015,7 +2015,7 @@
               <container type="box">1727</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref202" level="item">
             <did>
               <container type="folder">5</container>
               <unittitle>Red stone with bits of quartz left over from the construction of
@@ -2024,7 +2024,7 @@
               <container type="box">1727</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref203" level="item">
             <did>
               <container type="folder">6</container>
               <unittitle>Brownish-red and gray rock left over from the construction of the
@@ -2033,7 +2033,7 @@
               <container type="box">1727</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref204" level="item">
             <did>
               <container type="folder">7</container>
               <unittitle>Small piece of purple fluorite</unittitle>
@@ -2041,7 +2041,7 @@
               <container type="box">1727</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref205" level="item">
             <did>
               <container type="folder">8</container>
               <unittitle>Gray rock</unittitle>
@@ -2049,7 +2049,7 @@
               <container type="box">1727</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref206" level="item">
             <did>
               <container type="folder">9</container>
               <unittitle>Four small stones. [items housed in a box labeled Genuine Powders
@@ -2059,7 +2059,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref207" level="subseries">
           <did>
             <unitid>8.2</unitid>
             <unittitle>Subseries 8.2: Printing plates</unittitle>
@@ -2074,7 +2074,7 @@
           <arrangement>
             <p>Original Order/Alphabetical/Chronological/Subject</p>
           </arrangement>
-          <c03 level="subseries">
+          <c03 id="ref208" level="subseries">
             <did>
               <unitid>8.2.1</unitid>
               <unittitle>Subseries 8.2.1: Softball</unittitle>
@@ -2083,7 +2083,7 @@
                 <extent type="boxes">Boxes: 1728 - 1730</extent>
               </physdesc>
             </did>
-            <c04 level="item">
+            <c04 id="ref209" level="item">
               <did>
                 <container type="folder">1</container>
                 <unittitle>Baseball field lined with people. Measures 3½ x 4½ inches</unittitle>
@@ -2091,7 +2091,7 @@
                 <container type="box">1728</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref210" level="item">
               <did>
                 <container type="folder">2</container>
                 <unittitle>Man seated on ground, member of the softball team. Measures 3½ x
@@ -2100,7 +2100,7 @@
                 <container type="box">1728</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref211" level="item">
               <did>
                 <container type="folder">3</container>
                 <unittitle>Man in flannel shirt up at bat. Measures 4¾ x 2 inches</unittitle>
@@ -2108,7 +2108,7 @@
                 <container type="box">1728</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref212" level="item">
               <did>
                 <container type="folder">4</container>
                 <unittitle>Man catching the ball while another slides into base. Measures 3½
@@ -2117,7 +2117,7 @@
                 <container type="box">1728</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref213" level="item">
               <did>
                 <container type="folder">5</container>
                 <unittitle>A man running. Measures 3½ x 4½ inches</unittitle>
@@ -2125,7 +2125,7 @@
                 <container type="box">1728</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref214" level="item">
               <did>
                 <container type="folder">6</container>
                 <unittitle>A profile of a member of the softball team. The cap is in a
@@ -2134,7 +2134,7 @@
                 <container type="box">1728</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref215" level="item">
               <did>
                 <container type="folder">7</container>
                 <unittitle>Lowell Thomas and President Franklin Delano Roosevelt. Measures
@@ -2143,7 +2143,7 @@
                 <container type="box">1728</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref216" level="item">
               <did>
                 <container type="folder">8</container>
                 <unittitle>A sign states “Softball…So What?” Measures 1½ x 8 inches</unittitle>
@@ -2151,7 +2151,7 @@
                 <container type="box">1728</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref217" level="item">
               <did>
                 <container type="folder">9</container>
                 <unittitle>Three men. Measures 7½ x 9 inches</unittitle>
@@ -2159,7 +2159,7 @@
                 <container type="box">1728</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref218" level="item">
               <did>
                 <container type="folder">10</container>
                 <unittitle>Ballplayer with his hat sideways. Measures 12 x 9 inches</unittitle>
@@ -2167,7 +2167,7 @@
                 <container type="box">1728</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref219" level="item">
               <did>
                 <container type="folder">11</container>
                 <unittitle>A group of boys. Measures 12 x 9 inches</unittitle>
@@ -2175,7 +2175,7 @@
                 <container type="box">1728</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref220" level="item">
               <did>
                 <container type="folder">12</container>
                 <unittitle>Three children at a table in a library. Measures 12 x 9 inches</unittitle>
@@ -2183,7 +2183,7 @@
                 <container type="box">1728</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref221" level="item">
               <did>
                 <container type="folder">13</container>
                 <unittitle>Boys lying down in the sand. Measures 12 x 9 inches</unittitle>
@@ -2191,7 +2191,7 @@
                 <container type="box">1728</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref222" level="item">
               <did>
                 <container type="folder">14</container>
                 <unittitle>Boys lying down in the sand. Measures 12 x 9 inches</unittitle>
@@ -2199,7 +2199,7 @@
                 <container type="box">1728</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref223" level="item">
               <did>
                 <container type="folder">1</container>
                 <unittitle>Anna May Wong playing softball. Measures 3½ x 4¾ inches</unittitle>
@@ -2207,7 +2207,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref224" level="item">
               <did>
                 <container type="folder">2</container>
                 <unittitle>Anna May Wong talking to a man. Measures 3½ x 4¾ inches</unittitle>
@@ -2215,7 +2215,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref225" level="item">
               <did>
                 <container type="folder">3</container>
                 <unittitle>Anna May Wong shaking hands with a man [Lowell Thomas?]. Measures
@@ -2224,7 +2224,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref226" level="item">
               <did>
                 <container type="folder">4</container>
                 <unittitle>A man adjusting his suspenders. Measures 3½ x 4¾ inches</unittitle>
@@ -2232,7 +2232,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref227" level="item">
               <did>
                 <container type="folder">5</container>
                 <unittitle>A man catching a ball. Measures 5½ x 4-5 inches</unittitle>
@@ -2240,7 +2240,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref228" level="item">
               <did>
                 <container type="folder">6</container>
                 <unittitle>Three men riding on burros. Measures 3¼ x 4¾ inches</unittitle>
@@ -2248,7 +2248,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref229" level="item">
               <did>
                 <container type="folder">7</container>
                 <unittitle>Profile of a man wearing a cap. Measures 4¾ x 3½ inches</unittitle>
@@ -2256,7 +2256,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref230" level="item">
               <did>
                 <container type="folder">8</container>
                 <unittitle>Men on baseball field. Measures 4¾ x 3½ inches</unittitle>
@@ -2264,7 +2264,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref231" level="item">
               <did>
                 <container type="folder">9</container>
                 <unittitle>A man in uniform standing next to woman with members of the
@@ -2273,7 +2273,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref232" level="item">
               <did>
                 <container type="folder">10</container>
                 <unittitle>A man with back turned speaking with a woman. Measures 3½ x 4¾
@@ -2282,7 +2282,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref233" level="item">
               <did>
                 <container type="folder">11</container>
                 <unittitle>A man holding a bat. Measures 4 x 2/ ½ inches</unittitle>
@@ -2290,7 +2290,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref234" level="item">
               <did>
                 <container type="folder">12</container>
                 <unittitle>Three men. Measures 3½ x 4¾ inches</unittitle>
@@ -2298,7 +2298,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref235" level="item">
               <did>
                 <container type="folder">13</container>
                 <unittitle>A man receiving a hotdog at the softball barbeque. Measures 3½ x
@@ -2307,7 +2307,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref236" level="item">
               <did>
                 <container type="folder">14</container>
                 <unittitle>Two men lying on the ground. Measures 3½ x 4¾ inches</unittitle>
@@ -2315,7 +2315,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref237" level="item">
               <did>
                 <container type="folder">15</container>
                 <unittitle>Three men and a small girl. Measures 3½ x 4¾ inches</unittitle>
@@ -2323,7 +2323,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref238" level="item">
               <did>
                 <container type="folder">16</container>
                 <unittitle>A softball team. Measures 3½ x 4¾ inches</unittitle>
@@ -2331,7 +2331,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref239" level="item">
               <did>
                 <container type="folder">17</container>
                 <unittitle>Four men seated. Measures 3½ x 4¾ inches</unittitle>
@@ -2339,7 +2339,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref240" level="item">
               <did>
                 <container type="folder">18</container>
                 <unittitle>A softball team. Measures 3½ x 4¾ inches</unittitle>
@@ -2347,7 +2347,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref241" level="item">
               <did>
                 <container type="folder">19</container>
                 <unittitle>Two men talking. Measures 3½ x 4¾ inches</unittitle>
@@ -2355,7 +2355,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref242" level="item">
               <did>
                 <container type="folder">20</container>
                 <unittitle>Maine Lumberjacks musical troupe next to an automobile. Measures
@@ -2364,7 +2364,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref243" level="item">
               <did>
                 <container type="folder">21</container>
                 <unittitle>People on a lunch line at a softball barbeque. Measures 5 x 3¼
@@ -2373,7 +2373,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref244" level="item">
               <did>
                 <container type="folder">22</container>
                 <unittitle>Several seated men with one holding a radio. Measures 3½ x 4¾
@@ -2382,7 +2382,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref245" level="item">
               <did>
                 <container type="folder">23</container>
                 <unittitle>A man dressed in a costume with a dollar symbol wearing a star
@@ -2391,7 +2391,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref246" level="item">
               <did>
                 <container type="folder">24</container>
                 <unittitle>A three-quarter profile of a man. Measures 3¾ x 4¾ inches</unittitle>
@@ -2399,7 +2399,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref247" level="item">
               <did>
                 <container type="folder">25</container>
                 <unittitle>A large crowd of people. Measures 5¾ x 9 inches</unittitle>
@@ -2407,7 +2407,7 @@
                 <container type="box">1729</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref248" level="item">
               <did>
                 <container type="folder">1</container>
                 <unittitle>Heywood Broun swinging the bat with the catcher behind him.
@@ -2416,7 +2416,7 @@
                 <container type="box">1730</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref249" level="item">
               <did>
                 <container type="folder">2</container>
                 <unittitle>A man up at bat [Heywood Broun?]. A woman is standing next to
@@ -2425,7 +2425,7 @@
                 <container type="box">1730</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref250" level="item">
               <did>
                 <container type="folder">3</container>
                 <unittitle>Lowell Thomas dressed as a cowboy as part of his Nine Old Men
@@ -2434,7 +2434,7 @@
                 <container type="box">1730</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref251" level="item">
               <did>
                 <container type="folder">4</container>
                 <unittitle>Softball team; Lowell Thomas is sitting on the ground. Measures
@@ -2443,7 +2443,7 @@
                 <container type="box">1730</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref252" level="item">
               <did>
                 <container type="folder">5</container>
                 <unittitle>Babe Ruth swinging a bat. Wooden block measures 5½ x 5 inches
@@ -2452,7 +2452,7 @@
                 <container type="box">1730</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref253" level="item">
               <did>
                 <container type="folder">6</container>
                 <unittitle>Woman in catcher’s pose. Measures 4¼ x 2¼ inches</unittitle>
@@ -2460,7 +2460,7 @@
                 <container type="box">1730</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref254" level="item">
               <did>
                 <container type="folder">7</container>
                 <unittitle>Woman swinging a bat. Measures 5 x 2¼ inches</unittitle>
@@ -2468,7 +2468,7 @@
                 <container type="box">1730</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref255" level="item">
               <did>
                 <container type="folder">8</container>
                 <unittitle>Man with a mustache swinging a bat. There is a small crowd behind
@@ -2477,7 +2477,7 @@
                 <container type="box">1730</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref256" level="item">
               <did>
                 <container type="folder">9</container>
                 <unittitle>Two men talking. On the far end is a man with a cap and shirt
@@ -2487,7 +2487,7 @@
                 <container type="box">1730</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref257" level="item">
               <did>
                 <container type="folder">10</container>
                 <unittitle>A man up at bat. Measures 4½ x 2 inches</unittitle>
@@ -2495,7 +2495,7 @@
                 <container type="box">1730</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref258" level="item">
               <did>
                 <container type="folder">11</container>
                 <unittitle>Three men ridding burros. Measures 3¾ x 4¾ inches</unittitle>
@@ -2503,7 +2503,7 @@
                 <container type="box">1730</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref259" level="item">
               <did>
                 <container type="folder">12</container>
                 <unittitle>Eleanor Roosevelt with Westbrook Pegler. Measures 9½ x 7½ inches</unittitle>
@@ -2511,7 +2511,7 @@
                 <container type="box">1730</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref260" level="item">
               <did>
                 <container type="folder">13</container>
                 <unittitle>Robert L. Johnson correspondence. Measures 7½ x 5¼ inches</unittitle>
@@ -2520,7 +2520,7 @@
               </did>
             </c04>
           </c03>
-          <c03 level="subseries">
+          <c03 id="ref261" level="subseries">
             <did>
               <unitid>8.2.2</unitid>
               <unittitle>Subseries 8.2.2: Travelogues</unittitle>
@@ -2529,7 +2529,7 @@
                 <extent type="boxes">Box: 1731</extent>
               </physdesc>
             </did>
-            <c04 level="item">
+            <c04 id="ref262" level="item">
               <did>
                 <container type="folder">1</container>
                 <unittitle>General Allenby and his wife. Measures 3¾ by 4½ inches</unittitle>
@@ -2537,7 +2537,7 @@
                 <container type="box">1731</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref263" level="item">
               <did>
                 <container type="folder">2</container>
                 <unittitle>Man on a camel next to a palm tree. Used for With Allenby in
@@ -2547,7 +2547,7 @@
                 <container type="box">1731</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref264" level="item">
               <did>
                 <container type="folder">3</container>
                 <unittitle>“Come to the Land of Enchantment.” Used for With Allenby in
@@ -2557,7 +2557,7 @@
                 <container type="box">1731</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref265" level="item">
               <did>
                 <container type="folder">4</container>
                 <unittitle>“Come to the Land of Enchantment,” Used for With Allenby in
@@ -2567,7 +2567,7 @@
                 <container type="box">1731</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref266" level="item">
               <did>
                 <container type="folder">5</container>
                 <unittitle>“Come to the Land of Enchantment in the Carnagey-Timothy Tours of
@@ -2578,7 +2578,7 @@
                 <container type="box">1731</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref267" level="item">
               <did>
                 <container type="folder">6</container>
                 <unittitle>“With Allenby in Palestine - On no stage of whatever kind had
@@ -2590,7 +2590,7 @@
                 <container type="box">1731</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref268" level="item">
               <did>
                 <container type="folder">7</container>
                 <unittitle>Soldier and woman dressed in Arab garments, camel in background
@@ -2601,7 +2601,7 @@
                 <container type="box">1731</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref269" level="item">
               <did>
                 <container type="folder">8</container>
                 <unittitle>Lowell Thomas and T. E. Lawrence in Arab robes. Measures 5 x 4
@@ -2610,7 +2610,7 @@
                 <container type="box">1731</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref270" level="item">
               <did>
                 <container type="folder">9</container>
                 <unittitle>An individual being fanned by another, incense burning on right.
@@ -2621,7 +2621,7 @@
                 <container type="box">1731</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref271" level="item">
               <did>
                 <container type="folder">10</container>
                 <unittitle>“Come to the land of enchantment.” Used for With Allenby in
@@ -2631,7 +2631,7 @@
                 <container type="box">1731</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref272" level="item">
               <did>
                 <container type="folder">11</container>
                 <unittitle>Lowell Thomas on horseback. Used for With Allenby in Palestine
@@ -2641,7 +2641,7 @@
                 <container type="box">1731</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref273" level="item">
               <did>
                 <container type="folder">12</container>
                 <unittitle>Several camels in a row. Used for With Allenby in Palestine and
@@ -2651,7 +2651,7 @@
                 <container type="box">1731</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref274" level="item">
               <did>
                 <container type="folder">13</container>
                 <unittitle>Lowell Thomas on camelback. Used for With Allenby in Palestine
@@ -2661,7 +2661,7 @@
                 <container type="box">1731</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref275" level="item">
               <did>
                 <container type="folder">14</container>
                 <unittitle>“Lowell Jackson Thomas Greatest Alaskan Travelogue.” The print
@@ -2672,7 +2672,7 @@
                 <container type="box">1731</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref276" level="item">
               <did>
                 <container type="folder">15</container>
                 <unittitle>Three plates of Lowell Thomas probably from the early days of the
@@ -2681,7 +2681,7 @@
                 <container type="box">1731</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref277" level="item">
               <did>
                 <container type="folder">16</container>
                 <unittitle>Portrait of Lowell Thomas used for his travelogues. Measures 4½ x
@@ -2690,7 +2690,7 @@
                 <container type="box">1731</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref278" level="item">
               <did>
                 <container type="folder">17</container>
                 <unittitle>Print of a man in a suit wearing a hat. Used for Hindustan or
@@ -2699,7 +2699,7 @@
                 <container type="box">1731</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref279" level="item">
               <did>
                 <container type="folder">18</container>
                 <unittitle>A person wearing beads, holding a stick with a tea kettle on it.
@@ -2708,7 +2708,7 @@
                 <container type="box">1731</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref280" level="item">
               <did>
                 <container type="folder">19</container>
                 <unittitle>Man in Arab[?] garments tugging at a stubborn animal. Possibly
@@ -2720,7 +2720,7 @@
               </did>
             </c04>
           </c03>
-          <c03 level="subseries">
+          <c03 id="ref281" level="subseries">
             <did>
               <unitid>8.2.3</unitid>
               <unittitle>Subseries 8.2.3: Tibet</unittitle>
@@ -2729,7 +2729,7 @@
                 <extent type="boxes">Boxes: 1732 - 1738</extent>
               </physdesc>
             </did>
-            <c04 level="item">
+            <c04 id="ref282" level="item">
               <did>
                 <container type="folder">1</container>
                 <unittitle>Lhasa street scene. [4 copies] Measures 3 x 4½ inches</unittitle>
@@ -2737,7 +2737,7 @@
                 <container type="box">1732</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref283" level="item">
               <did>
                 <container type="folder">2</container>
                 <unittitle>Corresponding caption plate for item 3 below. Measures 1¼ x 1¼
@@ -2746,7 +2746,7 @@
                 <container type="box">1732</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref284" level="item">
               <did>
                 <container type="folder">3</container>
                 <unittitle>Lowell Thomas standing next to unidentified man; caption: “There
@@ -2757,7 +2757,7 @@
                 <container type="box">1732</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref285" level="item">
               <did>
                 <container type="folder">4</container>
                 <unittitle>Caption: “Paying with Tibetan copper coins the coolies who helped
@@ -2767,7 +2767,7 @@
                 <container type="box">1732</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref286" level="item">
               <did>
                 <container type="folder">5</container>
                 <unittitle>Chief abbot, the Jokang in the distance. Caption: “The chief
@@ -2778,7 +2778,7 @@
                 <container type="box">1732</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref287" level="item">
               <did>
                 <container type="folder">6</container>
                 <unittitle>Split plate - one of the “Rice Heap” and the other of “Jewel
@@ -2789,7 +2789,7 @@
                 <container type="box">1732</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref288" level="item">
               <did>
                 <container type="folder">7</container>
                 <unittitle>Split plate - one of a Tibetan abbey and the other of Lowell
@@ -2799,7 +2799,7 @@
                 <container type="box">1732</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref289" level="item">
               <did>
                 <container type="folder">8</container>
                 <unittitle>Interior of a Sera Temple. [4 copies] Measures approximately 3 x
@@ -2808,7 +2808,7 @@
                 <container type="box">1732</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref290" level="item">
               <did>
                 <container type="folder">9</container>
                 <unittitle>The home of Tsarong Shape. [4 copies] Measures approximately 3 x
@@ -2817,7 +2817,7 @@
                 <container type="box">1732</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref291" level="item">
               <did>
                 <container type="folder">10</container>
                 <unittitle>Split plate - one of a Tibetan woman wearing a silk dress and hat
@@ -2827,7 +2827,7 @@
                 <container type="box">1732</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref292" level="item">
               <did>
                 <container type="folder">1</container>
                 <unittitle>Lowell Thomas and the rescue team. Front row: Major A.K. Bose,
@@ -2837,7 +2837,7 @@
                 <container type="box">1733</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref293" level="item">
               <did>
                 <container type="folder">2</container>
                 <unittitle>Corresponding caption plate for item 1 above. Measures ¾ x 2
@@ -2846,7 +2846,7 @@
                 <container type="box">1733</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref294" level="item">
               <did>
                 <container type="folder">3</container>
                 <unittitle>A plate containing three images: One image is of shaggy,
@@ -2858,7 +2858,7 @@
                 <container type="box">1733</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref295" level="item">
               <did>
                 <container type="folder">4</container>
                 <unittitle>A bazaar at Lhasa. [4 copies] Measures approximately are 3 x 4½
@@ -2867,7 +2867,7 @@
                 <container type="box">1733</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref296" level="item">
               <did>
                 <container type="folder">5</container>
                 <unittitle>Lhasa monastery with a monk spinning a prayer wheel. [4 copies]
@@ -2876,7 +2876,7 @@
                 <container type="box">1733</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref297" level="item">
               <did>
                 <container type="folder">6</container>
                 <unittitle>Lowell Thomas on the outskirts of Lhasa. In the distance is the
@@ -2885,7 +2885,7 @@
                 <container type="box">1733</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref298" level="item">
               <did>
                 <container type="folder">7</container>
                 <unittitle>The Dalai Lama’s family. [4 copies] Measures approximately 3 x 4½
@@ -2894,7 +2894,7 @@
                 <container type="box">1733</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref299" level="item">
               <did>
                 <container type="folder">8</container>
                 <unittitle>Monks serving as the Dalai Lama’s personal bodyguard. [4 copies]
@@ -2903,7 +2903,7 @@
                 <container type="box">1733</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref300" level="item">
               <did>
                 <container type="folder">9</container>
                 <unittitle>The aged abbots of Drepung Gompa. [4 copies] Measures
@@ -2912,7 +2912,7 @@
                 <container type="box">1733</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref301" level="item">
               <did>
                 <container type="folder">10</container>
                 <unittitle>A Tibetan army general. [4 copies] Measures approximately 2 x 3
@@ -2921,7 +2921,7 @@
                 <container type="box">1733</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref302" level="item">
               <did>
                 <container type="folder">11</container>
                 <unittitle>Corresponding caption plate for item 10 above. Measures 1 x 1¼
@@ -2930,7 +2930,7 @@
                 <container type="box">1733</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref303" level="item">
               <did>
                 <container type="folder">12</container>
                 <unittitle>Woman and her daughter overlooking the Holy City. [4 copies]
@@ -2939,7 +2939,7 @@
                 <container type="box">1733</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref304" level="item">
               <did>
                 <container type="folder">13</container>
                 <unittitle>Corresponding caption plate for item 12 above. Measures 1¼ x 1¼
@@ -2948,7 +2948,7 @@
                 <container type="box">1733</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref305" level="item">
               <did>
                 <container type="folder">14</container>
                 <unittitle>Yak-buttered tea in a porcelain cup. [4 copies] Measures
@@ -2957,7 +2957,7 @@
                 <container type="box">1733</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref306" level="item">
               <did>
                 <container type="folder">15</container>
                 <unittitle>Corresponding caption plate for item 14 above. Measures 1½ x 1½
@@ -2966,7 +2966,7 @@
                 <container type="box">1733</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref307" level="item">
               <did>
                 <container type="folder">1</container>
                 <unittitle>The Dalai Lama flanked by chrysanthemums. On the right is the
@@ -2975,7 +2975,7 @@
                 <container type="box">1734</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref308" level="item">
               <did>
                 <container type="folder">2</container>
                 <unittitle>Panchen Lama. [43 copies] Measures approximately 4½ x 7½ inches</unittitle>
@@ -2983,7 +2983,7 @@
                 <container type="box">1734</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref309" level="item">
               <did>
                 <container type="folder">3</container>
                 <unittitle>Three men who are members of the Kashag. [4 copies] Measures
@@ -2992,7 +2992,7 @@
                 <container type="box">1734</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref310" level="item">
               <did>
                 <container type="folder">4</container>
                 <unittitle>Corresponding caption plate for item 3 above. Measures ½ x 7½
@@ -3001,7 +3001,7 @@
                 <container type="box">1734</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref311" level="item">
               <did>
                 <container type="folder">5</container>
                 <unittitle>Monk who acts as proctor at the Sera monastery in Lhasa. [4
@@ -3010,7 +3010,7 @@
                 <container type="box">1734</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref312" level="item">
               <did>
                 <container type="folder">6</container>
                 <unittitle>Lowell Thomas stopping a noble on horseback. [3 copies] Measures
@@ -3019,7 +3019,7 @@
                 <container type="box">1734</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref313" level="item">
               <did>
                 <container type="folder">7</container>
                 <unittitle>An actor playing a demon attacking a high ranking lama during the
@@ -3028,7 +3028,7 @@
                 <container type="box">1734</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref314" level="item">
               <did>
                 <container type="folder">1</container>
                 <unittitle>The stone staircase leading into the main temple of Potala. [4
@@ -3037,7 +3037,7 @@
                 <container type="box">1735</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref315" level="item">
               <did>
                 <container type="folder">2</container>
                 <unittitle>Corresponding caption plate for item 1 above. Measures 1 x 1¼
@@ -3046,7 +3046,7 @@
                 <container type="box">1735</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref316" level="item">
               <did>
                 <container type="folder">3</container>
                 <unittitle>Across the valley from the Potala. [8 copies] Two measure
@@ -3056,7 +3056,7 @@
                 <container type="box">1735</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref317" level="item">
               <did>
                 <container type="folder">1</container>
                 <unittitle>Handmade wooden crate that originally housed Tibet printing
@@ -3065,7 +3065,7 @@
                 <container type="box">1736</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref318" level="item">
               <did>
                 <container type="folder">1</container>
                 <unittitle>Handmade wooden crate that originally housed Tibet printing
@@ -3074,7 +3074,7 @@
                 <container type="box">1737</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref319" level="item">
               <did>
                 <container type="folder">1</container>
                 <unittitle>Handmade wooden crate that originally housed Tibet printing
@@ -3084,7 +3084,7 @@
               </did>
             </c04>
           </c03>
-          <c03 level="subseries">
+          <c03 id="ref320" level="subseries">
             <did>
               <unitid>8.2.4</unitid>
               <unittitle>Subseries 8.2.4: Kabluk of the
@@ -3094,7 +3094,7 @@
                 <extent type="box">Boxes: 1739</extent>
               </physdesc>
             </did>
-            <c04 level="item">
+            <c04 id="ref321" level="item">
               <did>
                 <container type="folder">1</container>
                 <unittitle>Kabluk of the Eskimo: Lowell Thomas. This print contains an
@@ -3104,7 +3104,7 @@
                 <container type="box">1739</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref322" level="item">
               <did>
                 <container type="folder">2</container>
                 <unittitle>Kabluk of the Eskimo: Lowell Thomas. This print contains an
@@ -3113,7 +3113,7 @@
                 <container type="box">1739</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref323" level="item">
               <did>
                 <container type="folder">3</container>
                 <unittitle>Kabluk of the Eskimo: Lowell Thomas. Measures 9 x 6 inches</unittitle>
@@ -3121,7 +3121,7 @@
                 <container type="box">1739</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref324" level="item">
               <did>
                 <container type="folder">4</container>
                 <unittitle>Eskimo hunting scene. Measures 6 x 7½ inches</unittitle>
@@ -3129,7 +3129,7 @@
                 <container type="box">1739</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref325" level="item">
               <did>
                 <container type="folder">5</container>
                 <unittitle>Eskimo village scene. Measures 4¼ x 6¼ inches</unittitle>
@@ -3137,7 +3137,7 @@
                 <container type="box">1739</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref326" level="item">
               <did>
                 <container type="folder">6</container>
                 <unittitle>A person dressed in Eskimo attire. [circular plate] Wooden block
@@ -3146,7 +3146,7 @@
                 <container type="box">1739</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref327" level="item">
               <did>
                 <container type="folder">7</container>
                 <unittitle>Boys’ edition Kabluk of the Eskimo: Lowell Thomas. Measures 6¾ x
@@ -3155,7 +3155,7 @@
                 <container type="box">1739</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref328" level="item">
               <did>
                 <container type="folder">8</container>
                 <unittitle>Kabluk of the Eskimo: Lowell Thomas. Measures 7 x 2½ inches</unittitle>
@@ -3163,7 +3163,7 @@
                 <container type="box">1739</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref329" level="item">
               <did>
                 <container type="folder">9</container>
                 <unittitle>Kabluk of the Eskimo: Lowell Thomas. Measures 5¾ x 2½ inches</unittitle>
@@ -3171,7 +3171,7 @@
                 <container type="box">1739</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref330" level="item">
               <did>
                 <container type="folder">10</container>
                 <unittitle>Plate reads: Kabluk of the Eskimo: Lowell Thomas. [2 copies] One
@@ -3181,7 +3181,7 @@
               </did>
             </c04>
           </c03>
-          <c03 level="subseries">
+          <c03 id="ref331" level="subseries">
             <did>
               <unitid>8.2.5</unitid>
               <unittitle>Subseries 8.2.5: Lowell Thomas,
@@ -3191,7 +3191,7 @@
                 <extent type="boxes">Box: 1740</extent>
               </physdesc>
             </did>
-            <c04 level="item">
+            <c04 id="ref332" level="item">
               <did>
                 <container type="folder">1</container>
                 <unittitle>Bikini and a Flight Around the World lecture circular. Measures
@@ -3201,7 +3201,7 @@
               </did>
             </c04>
           </c03>
-          <c03 level="subseries">
+          <c03 id="ref333" level="subseries">
             <did>
               <unitid>8.2.6</unitid>
               <unittitle>Subseries 8.2.6: Literary Digest</unittitle>
@@ -3210,7 +3210,7 @@
                 <extent type="boxes">Box: 1741</extent>
               </physdesc>
             </did>
-            <c04 level="item">
+            <c04 id="ref334" level="item">
               <did>
                 <container type="folder">1-6</container>
                 <unittitle>Printing plate for the cover of Literary Digest (Lowell Thomas is
@@ -3221,7 +3221,7 @@
               </did>
             </c04>
           </c03>
-          <c03 level="subseries">
+          <c03 id="ref335" level="subseries">
             <did>
               <unitid>8.2.7</unitid>
               <unittitle>Subseries 8.2.7: Miscellany</unittitle>
@@ -3229,7 +3229,7 @@
                 <extent type="boxes">Boxes: 1742 - 1743</extent>
               </physdesc>
             </did>
-            <c04 level="item">
+            <c04 id="ref336" level="item">
               <did>
                 <container type="folder">1</container>
                 <unittitle>Correspondence from Lowell Thomas to Mr. Leland. Measures 6 x 4½
@@ -3238,7 +3238,7 @@
                 <container type="box">1742</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref337" level="item">
               <did>
                 <container type="folder">2</container>
                 <unittitle>Correspondence from Lowell Thomas to Mr. Leland. Measures 3 x 2¼
@@ -3247,7 +3247,7 @@
                 <container type="box">1742</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref338" level="item">
               <did>
                 <container type="folder">3</container>
                 <unittitle>Lowell Thomas broadcasting for CBS. Measures 3 x 4½ inches</unittitle>
@@ -3255,7 +3255,7 @@
                 <container type="box">1742</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref339" level="item">
               <did>
                 <container type="folder">4</container>
                 <unittitle>Lowell Thomas standing by the fireplace at Quaker Hill. Measures
@@ -3264,7 +3264,7 @@
                 <container type="box">1742</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref340" level="item">
               <did>
                 <container type="folder">5</container>
                 <unittitle>Lowell Thomas standing next to a table. Measures 2¼ x 2¼ inches</unittitle>
@@ -3272,7 +3272,7 @@
                 <container type="box">1742</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref341" level="item">
               <did>
                 <container type="folder">6</container>
                 <unittitle>Lowell Thomas surrounded by New Guinea village natives (High
@@ -3281,7 +3281,7 @@
                 <container type="box">1742</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref342" level="item">
               <did>
                 <container type="folder">7</container>
                 <unittitle>Lowell Thomas and Lowell Thomas, Jr. grasping a flag pole in
@@ -3290,7 +3290,7 @@
                 <container type="box">1742</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref343" level="item">
               <did>
                 <container type="folder">8</container>
                 <unittitle>Printing plate for “Out West.” Includes advertisements. Measures
@@ -3299,7 +3299,7 @@
                 <container type="box">1742</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref344" level="item">
               <did>
                 <container type="folder">9</container>
                 <unittitle>Christ Church, Quaker Hill. Measures 5 x 6½ inches</unittitle>
@@ -3307,7 +3307,7 @@
                 <container type="box">1742</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref345" level="item">
               <did>
                 <container type="folder">10</container>
                 <unittitle>Lowell Thomas business card wrapped in blue protective paper.
@@ -3317,7 +3317,7 @@
                 <container type="box">1742</container>
               </did>
             </c04>
-            <c04 level="item">
+            <c04 id="ref346" level="item">
               <did>
                 <container type="folder">1</container>
                 <unittitle>Brown Renault wine and champagne case (“Liberty and Prosperity”)

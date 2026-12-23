@@ -109,7 +109,7 @@
     <dsc type="combined">
       <head>Deatiled Description of the Collection</head>
       <!--for a series with no subseries-->
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>Hudson River Environmental Society Library</unittitle>

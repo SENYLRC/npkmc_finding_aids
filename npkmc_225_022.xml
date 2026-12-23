@@ -100,7 +100,7 @@
 				subseries, 5.1) Marist University and 5.2) Family History.</p>
     </arrangement>
     <dsc type="combined">
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. Clippings</unittitle>
@@ -110,7 +110,7 @@
             <extent type="boxes">Box: 1</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref2" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Child's Cup Regatta </unittitle>
@@ -118,7 +118,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref3" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Cypress Garden Regatta </unittitle>
@@ -126,7 +126,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref4" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Dad Vail Regatta </unittitle>
@@ -134,7 +134,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref5" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Head-of-the-Charles Regatta </unittitle>
@@ -142,7 +142,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref6" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>High School Crew Teams </unittitle>
@@ -150,7 +150,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref7" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Marist Crew Team </unittitle>
@@ -158,7 +158,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref8" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Marist Crew Team </unittitle>
@@ -166,7 +166,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref9" level="file">
           <did>
             <container type="folder">8</container>
             <unittitle>Marist Crew Team Rivals </unittitle>
@@ -174,7 +174,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref10" level="file">
           <did>
             <container type="folder">9</container>
             <unittitle>National Intercollegiate Rowing </unittitle>
@@ -182,7 +182,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref11" level="file">
           <did>
             <container type="folder">10</container>
             <unittitle>President's Cup Regatta </unittitle>
@@ -190,7 +190,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref12" level="file">
           <did>
             <container type="folder">11</container>
             <unittitle>Rusty Callow Regatta </unittitle>
@@ -198,7 +198,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref13" level="file">
           <did>
             <container type="folder">12</container>
             <unittitle>Spring Fever Regatta </unittitle>
@@ -206,7 +206,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref14" level="file">
           <did>
             <container type="folder">13</container>
             <unittitle>Trinity Regatta </unittitle>
@@ -214,7 +214,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref15" level="file">
           <did>
             <container type="folder">14</container>
             <unittitle>Women's Crew at Marist </unittitle>
@@ -223,7 +223,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref16" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2. Graphic Materials</unittitle>
@@ -232,7 +232,7 @@
             <extent type="boxes">Box: 1</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref17" level="file">
           <did>
             <container type="folder">15</container>
             <unittitle>Detroit Boat Club Regatta </unittitle>
@@ -240,7 +240,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref18" level="file">
           <did>
             <container type="folder">16</container>
             <unittitle>Head of the Charles Regatta </unittitle>
@@ -248,7 +248,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref19" level="file">
           <did>
             <container type="folder">17</container>
             <unittitle>Maps of the Poughkeepsie Area </unittitle>
@@ -257,7 +257,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref20" level="series">
         <did>
           <unitid>3</unitid>
           <unittitle>3. Objects</unittitle>
@@ -267,7 +267,7 @@
             <extent type="boxes">Box: 1</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref21" level="file">
           <did>
             <container type="folder">18</container>
             <unittitle>Head-of-the-Charles Regatta Tags </unittitle>
@@ -275,7 +275,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref22" level="file">
           <did>
             <container type="folder">19</container>
             <unittitle>Marist Crew Team Scrapbook </unittitle>
@@ -283,7 +283,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref23" level="file">
           <did>
             <container type="folder">20</container>
             <unittitle>Syracuse Regatta Tag </unittitle>
@@ -292,7 +292,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref24" level="series">
         <did>
           <unitid>4</unitid>
           <unittitle>4. Pamphlets and Schedules</unittitle>
@@ -302,7 +302,7 @@
             <extent type="boxes">Box: 1</extent>
           </physdesc>
         </did>
-        <c02 level="file">
+        <c02 id="ref25" level="file">
           <did>
             <container type="folder">21</container>
             <unittitle>Crew Regatta - Pittsfield, Ma </unittitle>
@@ -310,7 +310,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref26" level="file">
           <did>
             <container type="folder">22</container>
             <unittitle>Dad Vail Rowing Regatta </unittitle>
@@ -318,7 +318,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref27" level="file">
           <did>
             <container type="folder">23</container>
             <unittitle>Head-of-the-Charles Regatta </unittitle>
@@ -326,7 +326,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref28" level="file">
           <did>
             <container type="folder">24</container>
             <unittitle>Junior Rowing Championship </unittitle>
@@ -334,7 +334,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref29" level="file">
           <did>
             <container type="folder">25</container>
             <unittitle>Marist University Crew Team </unittitle>
@@ -342,7 +342,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref30" level="file">
           <did>
             <container type="folder">26</container>
             <unittitle>National Association of Amateur Oarsmen </unittitle>
@@ -350,7 +350,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref31" level="file">
           <did>
             <container type="folder">27</container>
             <unittitle>National Intercollegiate Rowing Championships </unittitle>
@@ -358,7 +358,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref32" level="file">
           <did>
             <container type="folder">28</container>
             <unittitle>President's Cup Regatta </unittitle>
@@ -366,7 +366,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref33" level="file">
           <did>
             <container type="folder">29</container>
             <unittitle>Trinity College Regatta </unittitle>
@@ -374,7 +374,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref34" level="file">
           <did>
             <container type="folder">30</container>
             <unittitle>Wesleyan University Regattas </unittitle>
@@ -383,7 +383,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref35" level="series">
         <did>
           <unitid>5</unitid>
           <unittitle>5. Personal Materials</unittitle>
@@ -393,7 +393,7 @@
             <extent type="boxes">Box: 2</extent>
           </physdesc>
         </did>
-        <c02 level="series">
+        <c02 id="ref36" level="series">
           <did>
             <unitid>5.1</unitid>
             <unittitle>Subseries 5.1: Marist University</unittitle>
@@ -403,7 +403,7 @@
               <extent type="boxes">Box: 2</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref37" level="file">
             <did>
               <container type="folder">1</container>
               <unittitle>Clippings </unittitle>
@@ -411,7 +411,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref38" level="file">
             <did>
               <container type="folder">2</container>
               <unittitle>Correspondence </unittitle>
@@ -419,7 +419,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref39" level="file">
             <did>
               <container type="folder">3</container>
               <unittitle>Pamphlet </unittitle>
@@ -427,7 +427,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref40" level="file">
             <did>
               <container type="folder">4</container>
               <unittitle>River Day Poster </unittitle>
@@ -436,7 +436,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="series">
+        <c02 id="ref41" level="series">
           <did>
             <unitid>5.2</unitid>
             <unittitle>Subseries 5.2: Family History</unittitle>
@@ -446,7 +446,7 @@
               <extent type="boxes">Box: 2</extent>
             </physdesc>
           </did>
-          <c03 level="file">
+          <c03 id="ref42" level="file">
             <did>
               <container type="folder">5</container>
               <unittitle>Sports Cards </unittitle>
@@ -454,7 +454,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref43" level="file">
             <did>
               <container type="folder">6</container>
               <unittitle>Media Images </unittitle>
@@ -462,7 +462,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref44" level="file">
             <did>
               <container type="folder">7</container>
               <unittitle>Family Photos </unittitle>

@@ -154,7 +154,7 @@
     </arrangement>
     <dsc type="combined">
       <head>Detailed Description of the Collection</head>
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. Meetings</unittitle>
@@ -170,140 +170,140 @@
         <arrangement>
           <p>Chronological</p>
         </arrangement>
-        <c02>
+        <c02 id="ref2">
           <did>
             <container type="box">1</container>
             <container type="folder">1</container>
             <unittitle>09/22/1989</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref3">
           <did>
             <container type="box">1</container>
             <container type="folder">2</container>
             <unittitle>11/17/1989</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref4">
           <did>
             <container type="box">1</container>
             <container type="folder">3</container>
             <unittitle>12/09/1989</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref5">
           <did>
             <container type="box">1</container>
             <container type="folder">4</container>
             <unittitle>01/10/1990</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref6">
           <did>
             <container type="box">1</container>
             <container type="folder">5</container>
             <unittitle>07/10/1990</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref7">
           <did>
             <container type="box">1</container>
             <container type="folder">6</container>
             <unittitle>07/18/1990</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref8">
           <did>
             <container type="box">1</container>
             <container type="folder">7</container>
             <unittitle>08/16/1990</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref9">
           <did>
             <container type="box">1</container>
             <container type="folder">8</container>
             <unittitle>09/10/1990</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref10">
           <did>
             <container type="box">1</container>
             <container type="folder">9</container>
             <unittitle>10/03/1990</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref11">
           <did>
             <container type="box">1</container>
             <container type="folder">10</container>
             <unittitle>10/09/1990</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref12">
           <did>
             <container type="box">2</container>
             <container type="folder">1</container>
             <unittitle>11/07/1990</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref13">
           <did>
             <container type="box">2</container>
             <container type="folder">2</container>
             <unittitle>11/20/1990</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref14">
           <did>
             <container type="box">2</container>
             <container type="folder">3</container>
             <unittitle>11/30/1990</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref15">
           <did>
             <container type="box">2</container>
             <container type="folder">4</container>
             <unittitle>12/06/1990</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref16">
           <did>
             <container type="box">2</container>
             <container type="folder">5</container>
             <unittitle>02/13/1991</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref17">
           <did>
             <container type="box">2</container>
             <container type="folder">6</container>
             <unittitle>03/26/1991</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref18">
           <did>
             <container type="box">2</container>
             <container type="folder">7</container>
             <unittitle>07/03/1991</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref19">
           <did>
             <container type="box">2</container>
             <container type="folder">8</container>
             <unittitle>08/12/1992</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref20">
           <did>
             <container type="box">2</container>
             <container type="folder">9</container>
             <unittitle>Greenway Map</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref21">
           <did>
             <container type="box">2</container>
             <container type="folder">10</container>
@@ -311,7 +311,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref22" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2. Clippings</unittitle>
@@ -327,273 +327,273 @@
         <arrangement>
           <p>Chronological</p>
         </arrangement>
-        <c02>
+        <c02 id="ref23">
           <did>
             <container type="box">3</container>
             <container type="folder">1</container>
             <unittitle>08/1989</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref24">
           <did>
             <container type="box">3</container>
             <container type="folder">2</container>
             <unittitle>09/1989</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref25">
           <did>
             <container type="box">3</container>
             <container type="folder">3</container>
             <unittitle>12/1989</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref26">
           <did>
             <container type="box">3</container>
             <container type="folder">4</container>
             <unittitle>01/1990</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref27">
           <did>
             <container type="box">3</container>
             <container type="folder">5</container>
             <unittitle>07/1990</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref28">
           <did>
             <container type="box">3</container>
             <container type="folder">6</container>
             <unittitle>09/1990</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref29">
           <did>
             <container type="box">3</container>
             <container type="folder">7</container>
             <unittitle>10/1990</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref30">
           <did>
             <container type="box">3</container>
             <container type="folder">8</container>
             <unittitle>11/1990</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref31">
           <did>
             <container type="box">3</container>
             <container type="folder">9</container>
             <unittitle>01/1991</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref32">
           <did>
             <container type="box">3</container>
             <container type="folder">10</container>
             <unittitle>03/1991</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref33">
           <did>
             <container type="box">3</container>
             <container type="folder">11</container>
             <unittitle>05/1991</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref34">
           <did>
             <container type="box">3</container>
             <container type="folder">12</container>
             <unittitle>06/1991</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref35">
           <did>
             <container type="box">3</container>
             <container type="folder">13</container>
             <unittitle>07/1991</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref36">
           <did>
             <container type="box">3</container>
             <container type="folder">14</container>
             <unittitle>08/1991</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref37">
           <did>
             <container type="box">3</container>
             <container type="folder">15</container>
             <unittitle>09/1991</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref38">
           <did>
             <container type="box">3</container>
             <container type="folder">16</container>
             <unittitle>10/1991</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref39">
           <did>
             <container type="box">3</container>
             <container type="folder">17</container>
             <unittitle>12/1991</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref40">
           <did>
             <container type="box">4</container>
             <container type="folder">1</container>
             <unittitle>01/1992</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref41">
           <did>
             <container type="box">4</container>
             <container type="folder">2</container>
             <unittitle>02/1992</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref42">
           <did>
             <container type="box">4</container>
             <container type="folder">3</container>
             <unittitle>03/1992</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref43">
           <did>
             <container type="box">4</container>
             <container type="folder">4</container>
             <unittitle>007/1993</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref44">
           <did>
             <container type="box">4</container>
             <container type="folder">5</container>
             <unittitle>08/1993</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref45">
           <did>
             <container type="box">4</container>
             <container type="folder">6</container>
             <unittitle>11/1993</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref46">
           <did>
             <container type="box">4</container>
             <container type="folder">7</container>
             <unittitle>04/1994</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref47">
           <did>
             <container type="box">4</container>
             <container type="folder">8</container>
             <unittitle>06/1994</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref48">
           <did>
             <container type="box">4</container>
             <container type="folder">9</container>
             <unittitle>08/1994</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref49">
           <did>
             <container type="box">4</container>
             <container type="folder">10</container>
             <unittitle>09/1994</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref50">
           <did>
             <container type="box">4</container>
             <container type="folder">11</container>
             <unittitle>0/1994</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref51">
           <did>
             <container type="box">4</container>
             <container type="folder">12</container>
             <unittitle>11/1994</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref52">
           <did>
             <container type="box">5</container>
             <container type="folder">1</container>
             <unittitle>02/1995</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref53">
           <did>
             <container type="box">5</container>
             <container type="folder">2</container>
             <unittitle>03/1995</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref54">
           <did>
             <container type="box">5</container>
             <container type="folder">3</container>
             <unittitle>04/1995</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref55">
           <did>
             <container type="box">5</container>
             <container type="folder">4</container>
             <unittitle>01/1996</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref56">
           <did>
             <container type="box">5</container>
             <container type="folder">5</container>
             <unittitle>02/1996</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref57">
           <did>
             <container type="box">5</container>
             <container type="folder">6</container>
             <unittitle>03/1996</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref58">
           <did>
             <container type="box">5</container>
             <container type="folder">7</container>
             <unittitle>08/1996</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref59">
           <did>
             <container type="box">5</container>
             <container type="folder">8</container>
             <unittitle>09/1996</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref60">
           <did>
             <container type="box">5</container>
             <container type="folder">9</container>
             <unittitle>10/1996</unittitle>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref61">
           <did>
             <container type="box">5</container>
             <container type="folder">10</container>

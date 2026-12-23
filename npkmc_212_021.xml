@@ -127,7 +127,7 @@
     </arrangement>
     <dsc type="combined">
       <head>Detailed Description of the Collection</head>
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. Resources for Publication on Pascal</unittitle>
@@ -144,7 +144,7 @@
         <arrangement>
           <p>Original Order (Approximately)</p>
         </arrangement>
-        <c02 level="subseries">
+        <c02 id="ref2" level="subseries">
           <did>
             <unitid>1.1</unitid>
             <unittitle>Subseries 1.1: Mara Vamos’ Papers on Pascal</unittitle>
@@ -160,14 +160,14 @@
           <arrangement>
             <p>Original Order </p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref3" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">1</container>
               <unittitle>“Pascal and the Enlightenment”</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref4" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">2</container>
@@ -175,7 +175,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref5" level="subseries">
           <did>
             <unitid>1.2</unitid>
             <unittitle>Subseries 1.2: “Port-Royal, Pascal and Voltaire”</unittitle>
@@ -192,70 +192,70 @@
           <arrangement>
             <p>Original Order </p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref6" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">3</container>
               <unittitle>NYU Sources</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref7" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">4</container>
               <unittitle>Pascal and Voltaire Miscellaneous Notes</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref8" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">5</container>
               <unittitle>Pascal and Voltaire Notes</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref9" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">6</container>
               <unittitle>Note cards to check Port-Royal edition</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref10" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">7</container>
               <unittitle>Footnotes to Version A</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref11" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">8</container>
               <unittitle>Version A</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref12" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">9</container>
               <unittitle>Version B and Footnotes</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref13" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">10</container>
               <unittitle>Draft Footnotes and Addendums</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref14" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">11</container>
               <unittitle>“Port-Royal, Pascal and Voltaire” Abbreviated Final Version</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref15" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">12</container>
@@ -263,7 +263,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref16" level="subseries">
           <did>
             <unitid>1.3</unitid>
             <unittitle>Subseries 1.3: Seminar Material</unittitle>
@@ -279,14 +279,14 @@
           <arrangement>
             <p>Original Order</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref17" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">13</container>
               <unittitle>Jansenism and the Enlightenment Seminar</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref18" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">14</container>
@@ -294,7 +294,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref19" level="subseries">
           <did>
             <unitid>1.4</unitid>
             <unittitle>Subseries 1.4: Publication Material</unittitle>
@@ -311,35 +311,35 @@
           <arrangement>
             <p>Original Order</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref20" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">15</container>
               <unittitle>Report to MLA for Port-Royal Edition </unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref21" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">16</container>
               <unittitle>University Press Reader’s Report and Related Correspondence</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref22" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">17</container>
               <unittitle>Farleigh Dickinson University Press Publication</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref23" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">18</container>
               <unittitle>Princeton University Press Reader’s Report</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref24" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">19</container>
@@ -347,7 +347,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref25" level="subseries">
           <did>
             <unitid>1.5</unitid>
             <unittitle>Subseries 1.5: Secondary Sources</unittitle>
@@ -364,21 +364,21 @@
           <arrangement>
             <p>Original Order</p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref26" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">20</container>
               <unittitle>Miscellaneous Secondary Sources and Notes</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref27" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">21</container>
               <unittitle>Bibliography of Works on Blaise Pascal</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref28" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">22</container>
@@ -386,7 +386,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref29" level="subseries">
           <did>
             <unitid>1.6</unitid>
             <unittitle>Subseries 1.6: Port-Royal Edition</unittitle>
@@ -403,35 +403,35 @@
           <arrangement>
             <p>Original Order </p>
           </arrangement>
-          <c03 level="file">
+          <c03 id="ref30" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">23</container>
               <unittitle>Material for Port-Royal Edition</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref31" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">24</container>
               <unittitle>1678 Additions</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref32" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">25</container>
               <unittitle>Port-Royal Deletions</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref33" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">26</container>
               <unittitle>Port-Royal Edition</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref34" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">27</container>
@@ -439,14 +439,14 @@
                 Editions</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref35" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">28</container>
               <unittitle>Appendix A: Pensées Omitted by Port-Royal</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref36" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">29</container>
@@ -454,28 +454,28 @@
                 Versions</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref37" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">30</container>
               <unittitle>Appendix V and Explanatory Notes </unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref38" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">31</container>
               <unittitle>Notes and Passages from Pensées Lafuma Editionl</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref39" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">32</container>
               <unittitle>Pascal- Bibliography</unittitle>
             </did>
           </c03>
-          <c03 level="file">
+          <c03 id="ref40" level="file">
             <did>
               <container type="box">1</container>
               <container type="folder">33</container>
@@ -485,7 +485,7 @@
           </c03>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref41" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2. Miscellaneous Materials</unittitle>
@@ -502,7 +502,7 @@
         <arrangement>
           <p>Original Order (Approximately)</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref42" level="file">
           <did>
             <container type="box">2</container>
             <container type="folder">34</container>
@@ -510,84 +510,84 @@
             <unitdate label="Date"/>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref43" level="file">
           <did>
             <container type="box">2</container>
             <container type="folder">35</container>
             <unittitle>Book Reviews</unittitle>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref44" level="file">
           <did>
             <container type="box">2</container>
             <container type="folder">36</container>
             <unittitle>Pascal and Escher Lecture</unittitle>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref45" level="file">
           <did>
             <container type="box">2</container>
             <container type="folder">37</container>
             <unittitle>“Progress of the Novel Till the Eighteenth Century”</unittitle>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref46" level="file">
           <did>
             <container type="box">2</container>
             <container type="folder">38</container>
             <unittitle>Sample Pascal’s Pensées Ch I-VI</unittitle>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref47" level="file">
           <did>
             <container type="box">2</container>
             <container type="folder">39</container>
             <unittitle>Draft Port-Royal Part I</unittitle>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref48" level="file">
           <did>
             <container type="box">2</container>
             <container type="folder">40</container>
             <unittitle>Draft Port-Royal Part II </unittitle>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref49" level="file">
           <did>
             <container type="box">2</container>
             <container type="folder">41</container>
             <unittitle>Draft Port-Royal Part III</unittitle>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref50" level="file">
           <did>
             <container type="box">2</container>
             <container type="folder">42</container>
             <unittitle>Draft Port-Royal Part IV</unittitle>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref51" level="file">
           <did>
             <container type="box">2</container>
             <container type="folder">43</container>
             <unittitle>Excerpts not in Port-Royal</unittitle>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref52" level="file">
           <did>
             <container type="box">2</container>
             <container type="folder">44</container>
             <unittitle>Excerpts not in Port-Royal</unittitle>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref53" level="file">
           <did>
             <container type="box">2</container>
             <container type="folder">45</container>
             <unittitle>Old First draft</unittitle>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref54" level="file">
           <did>
             <container type="box">2</container>
             <container type="folder">46</container>
@@ -595,28 +595,28 @@
             <unitdate label="Date"/>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref55" level="file">
           <did>
             <container type="box">2</container>
             <container type="folder">47</container>
             <unittitle>Miscellaneous cassette tape</unittitle>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref56" level="file">
           <did>
             <container type="box">2</container>
             <container type="folder">48</container>
             <unittitle>Microfilm - Continuation des Mémoires de Literaturet</unittitle>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref57" level="file">
           <did>
             <container type="box">2</container>
             <container type="folder">49</container>
             <unittitle>Microfilm - Pascal’s Pensées</unittitle>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref58" level="file">
           <did>
             <container type="box">2</container>
             <container type="folder">50</container>

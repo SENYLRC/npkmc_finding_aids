@@ -118,7 +118,7 @@
       <p>Series are arranged by subject, chronologically, or by type.</p>
     </arrangement>
     <dsc type="combined">
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. The Bech Family</unittitle>
@@ -134,7 +134,7 @@
         <arrangement>
           <p>Subject</p>
         </arrangement>
-        <c02 level="subseries">
+        <c02 id="ref2" level="subseries">
           <did>
             <unitid>1.1</unitid>
             <unittitle>Subseries 1.1: Portraits and Pictures of the Bech Family</unittitle>
@@ -146,7 +146,7 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03 level="item">
+          <c03 id="ref3" level="item">
             <did>
               <unitid>Item 1</unitid>
               <unittitle>Pictures of Edvard Bech’s grandfather, Jørgen Peter Bech
@@ -157,7 +157,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref4" level="item">
             <did>
               <unitid>Item 2</unitid>
               <unittitle>Black and white portrait of Jorgen Peter Bech</unittitle>
@@ -166,7 +166,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref5" level="item">
             <did>
               <unitid>Item 3</unitid>
               <unittitle>Pictures of Edvard Bech’s home in Denmark (taken from a
@@ -178,7 +178,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref6" level="item">
             <did>
               <unitid>Item 4</unitid>
               <unittitle>Three color photos of the exterior Edvard’s home in Denmark with
@@ -189,7 +189,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref7" level="item">
             <did>
               <unitid>Item 5</unitid>
               <unittitle>Copy of a portrait of Edvard Bech.</unittitle>
@@ -198,7 +198,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref8" level="item">
             <did>
               <unitid>Item 6</unitid>
               <unittitle>Black and white photo of Edvard Bech.</unittitle>
@@ -207,7 +207,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref9" level="item">
             <did>
               <unitid>Item 7</unitid>
               <unittitle>Sepia photo of Edvard Bech.</unittitle>
@@ -216,7 +216,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref10" level="item">
             <did>
               <unitid>Item 8</unitid>
               <unittitle>Photocopy enlargement of Edvard Bech photo.</unittitle>
@@ -225,7 +225,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref11" level="item">
             <did>
               <unitid>Item 9</unitid>
               <unittitle>Copy of a portrait of Elizabeth McCarty Hossack Bech, the wife of
@@ -235,7 +235,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref12" level="item">
             <did>
               <unitid>Item 10</unitid>
               <unittitle>Portrait of Elizabeth Hossack Bech from the Royal Library in
@@ -245,7 +245,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref13" level="item">
             <did>
               <unitid>Item 11</unitid>
               <unittitle>Copy of a family photograph.</unittitle>
@@ -254,7 +254,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref14" level="item">
             <did>
               <unitid>Item 12</unitid>
               <unittitle>Photocopy of photo of Edvard Bech and Family found in Duchess
@@ -264,7 +264,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref15" level="item">
             <did>
               <unitid>Item 13</unitid>
               <unittitle>Photocopy of photo of Mrs. Henri Braem.</unittitle>
@@ -273,7 +273,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref16" level="item">
             <did>
               <unitid>Item 14</unitid>
               <unittitle>Portrait of George Bech, Danish Consul.</unittitle>
@@ -282,7 +282,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref17" level="item">
             <did>
               <unitid>Item 15</unitid>
               <unittitle>Picture of Carl Adolph Rothe Bech.</unittitle>
@@ -291,7 +291,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref18" level="item">
             <did>
               <unitid>Item 16</unitid>
               <unittitle>Folder of extra copies of Bech family home and negatives.</unittitle>
@@ -301,7 +301,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref19" level="subseries">
           <did>
             <unitid>1.2</unitid>
             <unittitle>Subseries 1.2: Bech Family History</unittitle>
@@ -313,7 +313,7 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03 level="item">
+          <c03 id="ref20" level="item">
             <did>
               <unitid>Item 17</unitid>
               <unittitle>Letter to Viggo Rambusch from Edward Beck, describing his
@@ -324,7 +324,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref21" level="item">
             <did>
               <unitid>Item 18</unitid>
               <unittitle>Notes on Edvard Bech’s life with an attached letter to Viggo
@@ -334,7 +334,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref22" level="item">
             <did>
               <unitid>Item 19</unitid>
               <unittitle>Information on Bech Family Service in the Danish Consulate.</unittitle>
@@ -343,7 +343,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref23" level="item">
             <did>
               <unitid>Item 20</unitid>
               <unittitle>Photocopied information on many Bech family members from
@@ -353,7 +353,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref24" level="item">
             <did>
               <unitid>Item 21</unitid>
               <unittitle>Dutchess County Historical Society Year Book 1991- Volume 76,
@@ -366,7 +366,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref25" level="item">
             <did>
               <unitid>Item 22</unitid>
               <unittitle>Handwritten notes on Edvard Bech’s emigration and children by
@@ -376,7 +376,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref26" level="item">
             <did>
               <unitid>Item 23</unitid>
               <unittitle>Information on Edvard Bech as a student from the Copenhagen
@@ -386,7 +386,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref27" level="item">
             <did>
               <unitid>Item 24</unitid>
               <unittitle>Handwritten information concerning Edvard Bech’s children by
@@ -396,7 +396,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref28" level="item">
             <did>
               <unitid>Item 25</unitid>
               <unittitle>Outline of Edvard Bech’s family, along with a family tree.</unittitle>
@@ -405,7 +405,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref29" level="item">
             <did>
               <unitid>Item 26</unitid>
               <unittitle>Copy of a Bech family tree.</unittitle>
@@ -414,7 +414,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref30" level="item">
             <did>
               <unitid>Item 27</unitid>
               <unittitle>Edvard Bech’s Family tree complied by Viggo Rambusch</unittitle>
@@ -423,7 +423,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref31" level="item">
             <did>
               <unitid>Item 28</unitid>
               <unittitle>Handwritten Notes on Elizabeth McCarty Hossack Bech and children
@@ -433,7 +433,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref32" level="item">
             <did>
               <unitid>Item 29</unitid>
               <unittitle>Photocopy of article in Dutch entitled “Waldbygaard.”containing
@@ -443,7 +443,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref33" level="item">
             <did>
               <unitid>Item 30</unitid>
               <unittitle>Photocopy of a timeline of Edvard Bech’s life from the Henry
@@ -453,7 +453,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref34" level="item">
             <did>
               <unitid>Item 31</unitid>
               <unittitle>Handwritten notes on Edvard Bech’s career in the Iron industry by
@@ -463,7 +463,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref35" level="item">
             <did>
               <unitid>Item 32</unitid>
               <unittitle>Hand drawn diagram of location of Bech’s companies in reference
@@ -473,7 +473,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref36" level="item">
             <did>
               <unitid>Item 33</unitid>
               <unittitle>Copy of Census from 1880 with Edvard Bech’s name listed</unittitle>
@@ -482,7 +482,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref37" level="item">
             <did>
               <unitid>Item 34</unitid>
               <unittitle>Copy of the New York Times announcement of George A. Bech’s
@@ -492,7 +492,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref38" level="item">
             <did>
               <unitid>Item 35</unitid>
               <unittitle>Letter to Eric Tillisch from Viggo B. Rambusch concerning Sophie
@@ -502,7 +502,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref39" level="item">
             <did>
               <unitid>Item 36</unitid>
               <unittitle>Copy of the minutes of the Meeting of the Board of Directors in
@@ -512,7 +512,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref40" level="item">
             <did>
               <unitid>Item 37</unitid>
               <unittitle>Notes on the Records of Christ Church 1911 about the specific
@@ -522,7 +522,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref41" level="item">
             <did>
               <unitid>Item 38</unitid>
               <unittitle>Photocopy of “A Summary of the History of the Church of the Holy
@@ -533,7 +533,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref42" level="item">
             <did>
               <unitid>Item 39</unitid>
               <unittitle>Letter in Danish from August and Elisabeth Bech to Viggo B.
@@ -544,7 +544,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref43" level="subseries">
           <did>
             <unitid>1.3</unitid>
             <unittitle>Subseries 1.3: Obituaries and Death Notices</unittitle>
@@ -557,7 +557,7 @@
           <arrangement>
             <p>Chronological</p>
           </arrangement>
-          <c03 level="item">
+          <c03 id="ref44" level="item">
             <did>
               <unitid>Item 40</unitid>
               <unittitle>Copies of Edvard Bech’s obituaries.</unittitle>
@@ -566,7 +566,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref45" level="item">
             <did>
               <unitid>Item 41</unitid>
               <unittitle>Copy of the obituary of Edvard Bech from the “Berlingske
@@ -576,7 +576,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref46" level="item">
             <did>
               <unitid>Item 42</unitid>
               <unittitle>Correspondence between Mary Lou Davison and Viggo B. Rambusch
@@ -586,7 +586,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref47" level="item">
             <did>
               <unitid>Item 43</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Mary Lou Davison concerning
@@ -597,7 +597,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref48" level="item">
             <did>
               <unitid>Item 44</unitid>
               <unittitle>“Death of Edward Bech of New York- 1873.”</unittitle>
@@ -606,7 +606,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref49" level="item">
             <did>
               <unitid>Item 45</unitid>
               <unittitle>Information about the death of Edvard Bech from the New York
@@ -616,7 +616,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref50" level="item">
             <did>
               <unitid>Item 46</unitid>
               <unittitle>Copy of the Final Accounting of the Executors of Edvard Bech.</unittitle>
@@ -625,7 +625,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref51" level="item">
             <did>
               <unitid>Item 47</unitid>
               <unittitle>Copy of the obituary of George A. Bech from the Poughkeepsie
@@ -635,7 +635,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref52" level="item">
             <did>
               <unitid>Item 48</unitid>
               <unittitle>Copy of the obituary of Elizabeth M. Bech from the Poughkeepsie
@@ -645,7 +645,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref53" level="item">
             <did>
               <unitid>Item 49</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Eileen Hayden (Dutchess County
@@ -656,7 +656,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref54" level="item">
             <did>
               <unitid>Item 50</unitid>
               <unittitle>Copy of an article about the will of Elizabeth Bech from the
@@ -666,7 +666,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref55" level="item">
             <did>
               <unitid>Item 51</unitid>
               <unittitle>Correspondence between Viggo B. Rambusch and Dr. Ferdinand Opil
@@ -679,7 +679,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref56" level="item">
             <did>
               <unitid>Item 52</unitid>
               <unittitle>Copy of the article entitled “Kammerherreinde Oxholms Slægt,”
@@ -690,7 +690,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref57" level="subseries">
           <did>
             <unitid>1.4</unitid>
             <unittitle>Subseries 1.4: Bech Family Mausoleum</unittitle>
@@ -702,7 +702,7 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03 level="item">
+          <c03 id="ref58" level="item">
             <did>
               <unitid>Item 53</unitid>
               <unittitle>Picture of the Bech Mausoleum in the Poughkeepsie Rural Cemetary
@@ -712,7 +712,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref59" level="item">
             <did>
               <unitid>Item 54</unitid>
               <unittitle>Color photo of the exterior of Bech vault and gate.</unittitle>
@@ -721,7 +721,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref60" level="item">
             <did>
               <unitid>Item 55</unitid>
               <unittitle>Color photo of the exterior side view of Bech vault.</unittitle>
@@ -730,7 +730,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref61" level="item">
             <did>
               <unitid>Item 56</unitid>
               <unittitle>Color photo of the exterior side view of Bech vault.</unittitle>
@@ -739,7 +739,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref62" level="item">
             <did>
               <unitid>Item 57</unitid>
               <unittitle>Color photo of the roof of the Bech vault.</unittitle>
@@ -748,7 +748,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref63" level="item">
             <did>
               <unitid>Item 58</unitid>
               <unittitle>Color photo of small roof window of Bech vault.</unittitle>
@@ -757,7 +757,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref64" level="item">
             <did>
               <unitid>Item 59</unitid>
               <unittitle>Color photo of the closed door to Bech vault.</unittitle>
@@ -766,7 +766,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref65" level="item">
             <did>
               <unitid>Item 60</unitid>
               <unittitle>Color photo of the open door to Bech vault.</unittitle>
@@ -775,7 +775,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref66" level="item">
             <did>
               <unitid>Item 61</unitid>
               <unittitle>Color photo of a key in the grass.</unittitle>
@@ -784,7 +784,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref67" level="item">
             <did>
               <unitid>Item 62</unitid>
               <unittitle>Color photo of the grave of Caroline Vassar Babcock.</unittitle>
@@ -793,7 +793,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref68" level="item">
             <did>
               <unitid>Item 63</unitid>
               <unittitle>Color photo of the interior of the Bech vault and coffins.</unittitle>
@@ -802,7 +802,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref69" level="item">
             <did>
               <unitid>Item 64</unitid>
               <unittitle>Color photo of a stained glass window.</unittitle>
@@ -811,7 +811,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref70" level="item">
             <did>
               <unitid>Item 65</unitid>
               <unittitle>Color photo of the resting place of Gorge Albert Bech.</unittitle>
@@ -820,7 +820,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref71" level="item">
             <did>
               <unitid>Item 66</unitid>
               <unittitle>Color photo of the tomb of Charlotte Elisabeth McCarty Bech.</unittitle>
@@ -829,7 +829,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref72" level="item">
             <did>
               <unitid>Item 67</unitid>
               <unittitle>Color photo of the tomb of Edward Bech.</unittitle>
@@ -838,7 +838,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref73" level="item">
             <did>
               <unitid>Item 68</unitid>
               <unittitle>Color photo of a mosaic cross.</unittitle>
@@ -847,7 +847,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref74" level="item">
             <did>
               <unitid>Item 69</unitid>
               <unittitle>Folder of duplicate photos and negatives.</unittitle>
@@ -856,7 +856,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref75" level="item">
             <did>
               <unitid>Item 70</unitid>
               <unittitle>Note from the Poughkeepsie Rural Cemetery with the superintendent
@@ -867,7 +867,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref76" level="item">
             <did>
               <unitid>Item 71</unitid>
               <unittitle>Information on the Bech family members interred in the Bech
@@ -877,7 +877,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref77" level="item">
             <did>
               <unitid>Item 72</unitid>
               <unittitle>Copy of a letter to the superintendent of the Poughkeepsie Rural
@@ -888,7 +888,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref78" level="item">
             <did>
               <unitid>Item 73</unitid>
               <unittitle>Copy of a letter to the superintendent of the Poughkeepsie Rural
@@ -899,7 +899,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref79" level="item">
             <did>
               <unitid>Item 74</unitid>
               <unittitle>Copy of a Surrogate’s Court Document - December 4th, 1972.</unittitle>
@@ -908,7 +908,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref80" level="item">
             <did>
               <unitid>Item 75</unitid>
               <unittitle>Letter to Catha Rambusch from Vicki Fells concerning a toll call
@@ -919,7 +919,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref81" level="subseries">
           <did>
             <unitid>1.5</unitid>
             <unittitle>Subseries 1.5: The Linden Museum</unittitle>
@@ -931,7 +931,7 @@
           <arrangement>
             <p>Chronological</p>
           </arrangement>
-          <c03 level="item">
+          <c03 id="ref82" level="item">
             <did>
               <unitid>Item 76</unitid>
               <unittitle>Copies of a Dutch article from the Berlignske Tidende, with an
@@ -941,7 +941,7 @@
               <container type="folder">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref83" level="item">
             <did>
               <unitid>Item 77</unitid>
               <unittitle>Letter to Dietrich Neumann from Viggo B. Rambusch asking for
@@ -951,7 +951,7 @@
               <container type="folder">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref84" level="item">
             <did>
               <unitid>Item 78</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Dietrich Neumann concerning the
@@ -961,7 +961,7 @@
               <container type="folder">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref85" level="item">
             <did>
               <unitid>Item 79</unitid>
               <unittitle>Information on the Linden Museum from internet sources.</unittitle>
@@ -972,7 +972,7 @@
           </c03>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref86" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2. Edvard Bech, Ironmaster</unittitle>
@@ -987,7 +987,7 @@
         <arrangement>
           <p>Subject</p>
         </arrangement>
-        <c02 level="subseries">
+        <c02 id="ref87" level="subseries">
           <did>
             <unitid>2.1</unitid>
             <unittitle>Subseries 2.1: Painting of the ironworks</unittitle>
@@ -999,7 +999,7 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03 level="item">
+          <c03 id="ref88" level="item">
             <did>
               <unitid>Item 80</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Edward J.A. Bech acknowledging
@@ -1010,7 +1010,7 @@
               <container type="folder">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref89" level="item">
             <did>
               <unitid>Item 81</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Edward J.A. Bech sending a
@@ -1023,7 +1023,7 @@
               <container type="folder">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref90" level="item">
             <did>
               <unitid>Item 82</unitid>
               <unittitle>Notes on the painting “Bech’s Furnace- 1850,” now in the Yale
@@ -1033,7 +1033,7 @@
               <container type="folder">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref91" level="item">
             <did>
               <unitid>Item 83</unitid>
               <unittitle>Copies of correspondence concerning the painting “Poughkeepsie
@@ -1043,7 +1043,7 @@
               <container type="folder">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref92" level="item">
             <did>
               <unitid>Item 84</unitid>
               <unittitle>Color copy of the painting “Poughkeepsie Iron Works (Bech’s
@@ -1053,7 +1053,7 @@
               <container type="folder">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref93" level="item">
             <did>
               <unitid>Item 85</unitid>
               <unittitle>Black and White Copy of the painting “Factory on the Hudson” by
@@ -1063,7 +1063,7 @@
               <container type="folder">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref94" level="item">
             <did>
               <unitid>Item 86</unitid>
               <unittitle>Bill to Viggo B. Rambusch from the Yale University Art Gallery
@@ -1073,7 +1073,7 @@
               <container type="folder">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref95" level="item">
             <did>
               <unitid>Item 87</unitid>
               <unittitle>Drawing of “Poughkeepsie and its Foundries at Night” from
@@ -1083,7 +1083,7 @@
               <container type="folder">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref96" level="item">
             <did>
               <unitid>Item 88</unitid>
               <unittitle>Notes on the painting “Hudson River at Poughkeepsie.”</unittitle>
@@ -1092,7 +1092,7 @@
               <container type="folder">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref97" level="item">
             <did>
               <unitid>Item 89</unitid>
               <unittitle>Copy of the painting “Hudson River at Poughkeepsie” showing the
@@ -1102,7 +1102,7 @@
               <container type="folder">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref98" level="item">
             <did>
               <unitid>Item 90</unitid>
               <unittitle>Copy of an unlabeled picture.</unittitle>
@@ -1111,7 +1111,7 @@
               <container type="folder">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref99" level="item">
             <did>
               <unitid>Item 91</unitid>
               <unittitle>Copy of a picture of the Ericsson Statue in Battery Park.</unittitle>
@@ -1120,7 +1120,7 @@
               <container type="folder">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref100" level="item">
             <did>
               <unitid>Item 92</unitid>
               <unittitle>Copy of an engraving of the Delamater Iron Works.</unittitle>
@@ -1129,7 +1129,7 @@
               <container type="folder">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref101" level="item">
             <did>
               <unitid>Item 93</unitid>
               <unittitle>Copy of a letter to William Cuffe from Viggo B. Rambusch asking
@@ -1139,7 +1139,7 @@
               <container type="folder">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref102" level="item">
             <did>
               <unitid>Item 94</unitid>
               <unittitle>Copy of a letter to Ella Stedner from Viggo B. Rambusch sending
@@ -1149,7 +1149,7 @@
               <container type="folder">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref103" level="item">
             <did>
               <unitid>Item 95</unitid>
               <unittitle>Index of paintings by Albert Insley, ‘The Hudson from the
@@ -1159,7 +1159,7 @@
               <container type="folder">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref104" level="item">
             <did>
               <unitid>Item 96</unitid>
               <unittitle>Copy of a letter to Roy Blankenship from Viggo B. Rambusch giving
@@ -1169,7 +1169,7 @@
               <container type="folder">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref105" level="item">
             <did>
               <unitid>Item 97</unitid>
               <unittitle>Copy of a letter to Roy Blankenship from Viggo B. Rambusch
@@ -1179,7 +1179,7 @@
               <container type="folder">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref106" level="item">
             <did>
               <unitid>Item 98</unitid>
               <unittitle>Copy of the painting “Hudson River at Poughkeepsie” showing the
@@ -1189,7 +1189,7 @@
               <container type="folder">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref107" level="item">
             <did>
               <unitid>Item 99</unitid>
               <unittitle>“The Delicate Palette of Albert Insley 1842-1937.”</unittitle>
@@ -1198,7 +1198,7 @@
               <container type="folder">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref108" level="item">
             <did>
               <unitid>Item 100</unitid>
               <unittitle>Dutchess County Historical Society Year Book 1982 Volume 67, an
@@ -1208,7 +1208,7 @@
               <container type="folder">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref109" level="item">
             <did>
               <unitid>Item 101</unitid>
               <unittitle>Copy of a letter to William P. McDermott from Viggo B. Rambusch
@@ -1218,7 +1218,7 @@
               <container type="folder">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref110" level="item">
             <did>
               <unitid>Item 102</unitid>
               <unittitle>Copy of correspondence between Viggo B. Rambusch and Mary Lou
@@ -1230,7 +1230,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref111" level="subseries">
           <did>
             <unitid>2.2</unitid>
             <unittitle>Subseries 2.2: History and Information on the Iron Industry</unittitle>
@@ -1243,7 +1243,7 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03 level="item">
+          <c03 id="ref112" level="item">
             <did>
               <unitid>Item 103</unitid>
               <unittitle>Information on the Forest of Dean.</unittitle>
@@ -1252,7 +1252,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref113" level="item">
             <did>
               <unitid>Item 104</unitid>
               <unittitle>“A Report of the Mohawk-Hudson Area Survey” edited by Robert M.
@@ -1262,7 +1262,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref114" level="item">
             <did>
               <unitid>Item 105</unitid>
               <unittitle>Copy of the article “The Iron Heart of the Hudson Valley.”</unittitle>
@@ -1271,7 +1271,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref115" level="item">
             <did>
               <unitid>Item 106</unitid>
               <unittitle>Copy of the article “Ornamental Iron” by Patricia Edwards Clyne.</unittitle>
@@ -1280,7 +1280,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref116" level="item">
             <did>
               <unitid>Item 107</unitid>
               <unittitle>Pages from “New York- A Guide to the Empire State.”</unittitle>
@@ -1289,7 +1289,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref117" level="item">
             <did>
               <unitid>Item 108</unitid>
               <unittitle>Information on the Poughkeepsie Iron Company from “History of
@@ -1299,7 +1299,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref118" level="item">
             <did>
               <unitid>Item 109</unitid>
               <unittitle>Information about Edvard Bech’s iron mines from “The Eagle’s
@@ -1310,7 +1310,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref119" level="item">
             <did>
               <unitid>Item 110</unitid>
               <unittitle>Viggo B. Rambusch’s notes on the Poughkeepsie Iron Company.</unittitle>
@@ -1319,7 +1319,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref120" level="item">
             <did>
               <unitid>Item 111</unitid>
               <unittitle>The Dutchess Historian- information on addition of the Edmund
@@ -1329,7 +1329,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref121" level="item">
             <did>
               <unitid>Item 112</unitid>
               <unittitle>Information about the Port Henry Iron Ore Company.</unittitle>
@@ -1338,7 +1338,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref122" level="item">
             <did>
               <unitid>Item 113</unitid>
               <unittitle>Information on the iron mine of Port Henry.</unittitle>
@@ -1347,7 +1347,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref123" level="item">
             <did>
               <unitid>Item 114</unitid>
               <unittitle>Copy of a letter to Professor Thomas Casey from Viggo B. Rambusch
@@ -1357,7 +1357,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref124" level="item">
             <did>
               <unitid>Item 115</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Noel Zimmerman concerning
@@ -1367,7 +1367,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref125" level="item">
             <did>
               <unitid>Item 116</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Noel Zimmerman giving the name
@@ -1379,7 +1379,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref126" level="item">
             <did>
               <unitid>Item 117</unitid>
               <unittitle>Copy of a letter to Eleanore Hall (Sherman Library) from Viggo B.
@@ -1390,7 +1390,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref127" level="item">
             <did>
               <unitid>Item 118</unitid>
               <unittitle>Copy of correspondence between Viggo B. Rambusch and Jacqueline
@@ -1401,7 +1401,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref128" level="item">
             <did>
               <unitid>Item 119</unitid>
               <unittitle>Copy of a letter to the Adirondack Museum from Viggo B. Rambusch
@@ -1411,7 +1411,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref129" level="item">
             <did>
               <unitid>Item 120</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Walter Averill giving a list of
@@ -1421,7 +1421,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref130" level="item">
             <did>
               <unitid>Item 121</unitid>
               <unittitle>List of iron mines and their locations.</unittitle>
@@ -1430,7 +1430,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref131" level="item">
             <did>
               <unitid>Item 122</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Walter Averill sending an
@@ -1440,7 +1440,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref132" level="item">
             <did>
               <unitid>Item 123</unitid>
               <unittitle>Copy of an article on the Tilly Foster Iron Mine.</unittitle>
@@ -1449,7 +1449,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref133" level="item">
             <did>
               <unitid>Item 124</unitid>
               <unittitle>Copy of a letter to Sally Syphers from Viggo B. Rambusch asking
@@ -1459,7 +1459,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref134" level="item">
             <did>
               <unitid>Item 125</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Hallie E. Bond of the Adirondack
@@ -1470,7 +1470,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref135" level="item">
             <did>
               <unitid>Item 126</unitid>
               <unittitle>Letter to John Miller from Viggo B. Rambusch asking for
@@ -1481,7 +1481,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref136" level="item">
             <did>
               <unitid>Item 127</unitid>
               <unittitle>“The 150th Anniversary D<![CDATA[&amp;]]>H Map” by the Bridge Line
@@ -1491,7 +1491,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref137" level="item">
             <did>
               <unitid>Item 128</unitid>
               <unittitle>History of the Bech and Fallkill Iron works, researched and
@@ -1501,7 +1501,7 @@
               <container type="folder">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref138" level="item">
             <did>
               <unitid>Item 129</unitid>
               <unittitle>Indentures tracking the ownership of former Bech property.</unittitle>
@@ -1511,7 +1511,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref139" level="subseries">
           <did>
             <unitid>2.3</unitid>
             <unittitle>Subseries 2.3: Forest of Dean Iron ore company records</unittitle>
@@ -1524,7 +1524,7 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03 level="item">
+          <c03 id="ref140" level="item">
             <did>
               <unitid>Item 130</unitid>
               <unittitle>Copies of Records for the Forest of Dean Iron Ore Company.</unittitle>
@@ -1533,7 +1533,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref141" level="item">
             <did>
               <unitid>Item 131</unitid>
               <unittitle>Copy of letter to Jorgen Bech from Henri Braem concerning the
@@ -1543,7 +1543,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref142" level="item">
             <did>
               <unitid>Item 132</unitid>
               <unittitle>Copy of Forest of Dean Iron Ore Company Balance Sheets.</unittitle>
@@ -1552,7 +1552,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref143" level="item">
             <did>
               <unitid>Item 133</unitid>
               <unittitle>Copy of Forest of Dean Iron Ore Company Balance Sheets.</unittitle>
@@ -1561,7 +1561,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref144" level="item">
             <did>
               <unitid>Item 134</unitid>
               <unittitle>Copy of Forest of Dean Iron Ore Company Balance Sheets.</unittitle>
@@ -1570,7 +1570,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref145" level="item">
             <did>
               <unitid>Item 135</unitid>
               <unittitle>Copy of Forest of Dean Iron Ore Company Balance Sheets.</unittitle>
@@ -1579,7 +1579,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref146" level="item">
             <did>
               <unitid>Item 136</unitid>
               <unittitle>Copy of letter to Jorgen Bech from Henri Braem informing him of
@@ -1589,7 +1589,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref147" level="item">
             <did>
               <unitid>Item 137</unitid>
               <unittitle>Copy of Forest of Dean Iron Ore Company Balance Sheets.</unittitle>
@@ -1598,7 +1598,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref148" level="item">
             <did>
               <unitid>Item 138</unitid>
               <unittitle>Copy of the Records of the Amount of Ore Mined and Carted to the
@@ -1608,7 +1608,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref149" level="item">
             <did>
               <unitid>Item 139</unitid>
               <unittitle>Copy of Forest of Dean Iron Ore Company Balance Sheets.</unittitle>
@@ -1617,7 +1617,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref150" level="item">
             <did>
               <unitid>Item 140</unitid>
               <unittitle>Copy of Forest of Dean Iron Ore Company Balance Sheets.</unittitle>
@@ -1626,7 +1626,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref151" level="item">
             <did>
               <unitid>Item 141</unitid>
               <unittitle>Copy of Forest of Dean Iron Ore Company Balance Sheets.</unittitle>
@@ -1635,7 +1635,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref152" level="item">
             <did>
               <unitid>Item 142</unitid>
               <unittitle>Copy of Forest of Dean Iron Ore Company Balance Sheets.</unittitle>
@@ -1644,7 +1644,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref153" level="item">
             <did>
               <unitid>Item 143</unitid>
               <unittitle>Copy of Forest of Dean Iron Ore Company Balance Sheets.</unittitle>
@@ -1653,7 +1653,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref154" level="item">
             <did>
               <unitid>Item 144</unitid>
               <unittitle>Copy of Forest of Dean Iron Ore Company Balance Sheets.</unittitle>
@@ -1662,7 +1662,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref155" level="item">
             <did>
               <unitid>Item 145</unitid>
               <unittitle>Copy of Forest of Dean Iron Ore Company Balance Sheets.</unittitle>
@@ -1671,7 +1671,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref156" level="item">
             <did>
               <unitid>Item 146</unitid>
               <unittitle>Copy of Forest of Dean Iron Ore Company Balance Sheets.</unittitle>
@@ -1680,7 +1680,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref157" level="item">
             <did>
               <unitid>Item 147</unitid>
               <unittitle>Copy of Forest of Dean Iron Ore Company Balance Sheets.</unittitle>
@@ -1689,7 +1689,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref158" level="item">
             <did>
               <unitid>Item 148</unitid>
               <unittitle>Copy of Forest of Dean Iron Ore Company Balance Sheets.</unittitle>
@@ -1698,7 +1698,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref159" level="item">
             <did>
               <unitid>Item 149</unitid>
               <unittitle>Copy of Forest of Dean Iron Ore Company Balance Sheets.</unittitle>
@@ -1707,7 +1707,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref160" level="item">
             <did>
               <unitid>Item 150</unitid>
               <unittitle>Map of Stockbridge Massachusetts.</unittitle>
@@ -1716,7 +1716,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref161" level="item">
             <did>
               <unitid>Item 151</unitid>
               <unittitle>Copy of a letter to Jorgen Bech from Henri Braem concerning the
@@ -1726,7 +1726,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref162" level="item">
             <did>
               <unitid>Item 152</unitid>
               <unittitle>Copy of a letter to Jorgen Bech from Henri Braem concerning the
@@ -1736,7 +1736,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref163" level="item">
             <did>
               <unitid>Item 153</unitid>
               <unittitle>Copy of a letter to Jorgen Bech from Henri Braem concerning the
@@ -1746,7 +1746,7 @@
               <container type="folder">8</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref164" level="item">
             <did>
               <unitid>Item 154</unitid>
               <unittitle>Copy of a letter to Jorgen Bech from Henri Braem concerning the
@@ -1757,7 +1757,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref165" level="subseries">
           <did>
             <unitid>2.4</unitid>
             <unittitle>Subseries 2.4: Information on New York Canals</unittitle>
@@ -1769,7 +1769,7 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03 level="item">
+          <c03 id="ref166" level="item">
             <did>
               <unitid>Item 155</unitid>
               <unittitle>Notes on the Hudson and New York Canals.</unittitle>
@@ -1778,7 +1778,7 @@
               <container type="folder">9</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref167" level="item">
             <did>
               <unitid>Item 156</unitid>
               <unittitle>Copy of page 615 from Delaware-Delaware and Hudson Railroad.</unittitle>
@@ -1787,7 +1787,7 @@
               <container type="folder">9</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref168" level="item">
             <did>
               <unitid>Item 157</unitid>
               <unittitle>“The Canaler” Fall 1993.</unittitle>
@@ -1796,7 +1796,7 @@
               <container type="folder">9</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref169" level="item">
             <did>
               <unitid>Item 158</unitid>
               <unittitle>Information on New York Canals.</unittitle>
@@ -1805,7 +1805,7 @@
               <container type="folder">9</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref170" level="item">
             <did>
               <unitid>Item 159</unitid>
               <unittitle>‘The Iron Mine, Port Henry, N.Y.’ with attached notes.</unittitle>
@@ -1814,7 +1814,7 @@
               <container type="folder">9</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref171" level="item">
             <did>
               <unitid>Item 160</unitid>
               <unittitle>Copy of ‘”Old Towpaths: The Story of The American Canal Era” by
@@ -1824,7 +1824,7 @@
               <container type="folder">9</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref172" level="item">
             <did>
               <unitid>Item 161</unitid>
               <unittitle>Card with notes.</unittitle>
@@ -1833,7 +1833,7 @@
               <container type="folder">9</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref173" level="item">
             <did>
               <unitid>Item 162</unitid>
               <unittitle>“The Story of the New York State Canals” by Roy G. Finch.</unittitle>
@@ -1842,7 +1842,7 @@
               <container type="folder">9</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref174" level="item">
             <did>
               <unitid>Item 163</unitid>
               <unittitle>Maps of New York State Canals.</unittitle>
@@ -1853,7 +1853,7 @@
           </c03>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref175" level="series">
         <did>
           <unitid>3</unitid>
           <unittitle>3. Danish Consul</unittitle>
@@ -1868,7 +1868,7 @@
         <arrangement>
           <p>Subject</p>
         </arrangement>
-        <c02 level="subseries">
+        <c02 id="ref176" level="subseries">
           <did>
             <unitid>3.1</unitid>
             <unittitle>Subseries 3.1: Information on the Danish Consul</unittitle>
@@ -1880,7 +1880,7 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03 level="item">
+          <c03 id="ref177" level="item">
             <did>
               <unitid>Item 164</unitid>
               <unittitle>Information on the three Bech family members who served as Danish
@@ -1890,7 +1890,7 @@
               <container type="folder">10</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref178" level="item">
             <did>
               <unitid>Item 165</unitid>
               <unittitle>Notes on Edvard Bech as Danish Consul.</unittitle>
@@ -1899,7 +1899,7 @@
               <container type="folder">10</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref179" level="item">
             <did>
               <unitid>Item 166</unitid>
               <unittitle>Information about who was president of the United States during
@@ -1909,7 +1909,7 @@
               <container type="folder">10</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref180" level="item">
             <did>
               <unitid>Item 167</unitid>
               <unittitle>List of addresses for Edvard Bech’s office from 1838-1889.</unittitle>
@@ -1918,7 +1918,7 @@
               <container type="folder">10</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref181" level="item">
             <did>
               <unitid>Item 168</unitid>
               <unittitle>Copy of Article in Danish.</unittitle>
@@ -1927,7 +1927,7 @@
               <container type="folder">10</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref182" level="item">
             <did>
               <unitid>Item 169</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Sigurd concerning information
@@ -1937,7 +1937,7 @@
               <container type="folder">10</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref183" level="item">
             <did>
               <unitid>Item 170</unitid>
               <unittitle>Copy of a letter to the Foreign Office of Denmark from Edvard
@@ -1947,7 +1947,7 @@
               <container type="folder">10</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref184" level="item">
             <did>
               <unitid>Item 171</unitid>
               <unittitle>Notes on the Edvard Bech letter to the Foreign Office of Denmark.</unittitle>
@@ -1956,7 +1956,7 @@
               <container type="folder">10</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref185" level="item">
             <did>
               <unitid>Item 172</unitid>
               <unittitle>Copy of a letter to the Foreign Office in Copenhagen from Edvard
@@ -1966,7 +1966,7 @@
               <container type="folder">10</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref186" level="item">
             <did>
               <unitid>Item 173</unitid>
               <unittitle>Notes on the Edvard Bech letter to the Foreign Office in
@@ -1976,7 +1976,7 @@
               <container type="folder">10</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref187" level="item">
             <did>
               <unitid>Item 174</unitid>
               <unittitle>Copy of Article on Edvard Bech in Danish.</unittitle>
@@ -1985,7 +1985,7 @@
               <container type="folder">10</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref188" level="item">
             <did>
               <unitid>Item 175</unitid>
               <unittitle>Copy of a letter about the Danish Consul.</unittitle>
@@ -1994,7 +1994,7 @@
               <container type="folder">10</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref189" level="item">
             <did>
               <unitid>Item 176</unitid>
               <unittitle>Portrait of J. C. Fremont, a friend of Edvard Bech and Republican
@@ -2004,7 +2004,7 @@
               <container type="folder">10</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref190" level="item">
             <did>
               <unitid>Item 177</unitid>
               <unittitle>Pictures of “Ganymede and the Eagle,” a sculpture that was lent
@@ -2014,7 +2014,7 @@
               <container type="folder">10</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref191" level="item">
             <did>
               <unitid>Item 178</unitid>
               <unittitle>Letter to Michael Cook from Viggo B. Rambusch concerning Edvard
@@ -2026,7 +2026,7 @@
               <container type="folder">10</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref192" level="item">
             <did>
               <unitid>Item 179</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Michael Cook giving information
@@ -2036,7 +2036,7 @@
               <container type="folder">10</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref193" level="item">
             <did>
               <unitid>Item 180</unitid>
               <unittitle>Folder containing additional pictures of “Ganymede and the
@@ -2049,7 +2049,7 @@
           </c03>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref194" level="series">
         <did>
           <unitid>4</unitid>
           <unittitle>4. Rosenlund</unittitle>
@@ -2065,7 +2065,7 @@
         <arrangement>
           <p>Subject</p>
         </arrangement>
-        <c02 level="subseries">
+        <c02 id="ref195" level="subseries">
           <did>
             <unitid>4.1</unitid>
             <unittitle>Subseries 4.1: Rosenlund Pictures</unittitle>
@@ -2077,7 +2077,7 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03 level="item">
+          <c03 id="ref196" level="item">
             <did>
               <unitid>Item 181</unitid>
               <unittitle>Map of the Hudson Valley showing where Rosenlund was
@@ -2087,7 +2087,7 @@
               <container type="folder">11</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref197" level="item">
             <did>
               <unitid>Item 182</unitid>
               <unittitle>Picture of Rosenlund’s main house, Edvard Bech’s home in
@@ -2097,7 +2097,7 @@
               <container type="folder">11</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref198" level="item">
             <did>
               <unitid>Item 183</unitid>
               <unittitle>Picture of Rosenlund.</unittitle>
@@ -2106,7 +2106,7 @@
               <container type="folder">11</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref199" level="item">
             <did>
               <unitid>Item 184</unitid>
               <unittitle>Photograph of Rosenlund Daguerreotype. [See Also: Actual
@@ -2116,7 +2116,7 @@
               <container type="folder">11</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref200" level="item">
             <did>
               <unitid>Item 185</unitid>
               <unittitle>Copy of Rosenlund Daguerreotype.</unittitle>
@@ -2125,7 +2125,7 @@
               <container type="folder">11</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref201" level="item">
             <did>
               <unitid>Item 186</unitid>
               <unittitle>Information on this Daguerreotype from Viggo Rambusch to
@@ -2136,7 +2136,7 @@
               <container type="folder">11</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref202" level="item">
             <did>
               <unitid>Item 187</unitid>
               <unittitle>Picture of St. Ann’s Hermitage, which had been the Bech family
@@ -2146,7 +2146,7 @@
               <container type="folder">11</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref203" level="item">
             <did>
               <unitid>Item 188</unitid>
               <unittitle>Identification picture of people in a Bech family photograph,
@@ -2157,7 +2157,7 @@
               <container type="folder">11</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref204" level="item">
             <did>
               <unitid>Item 189</unitid>
               <unittitle>Notes on Rosenlund.</unittitle>
@@ -2166,7 +2166,7 @@
               <container type="folder">11</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref205" level="item">
             <did>
               <unitid>Item 190</unitid>
               <unittitle>Page showing pictures of the St. Ann’s Hermitage: the novitiate
@@ -2177,7 +2177,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref206" level="subseries">
           <did>
             <unitid>4.2</unitid>
             <unittitle>Subseries 4.2: History of Rosenlund</unittitle>
@@ -2189,7 +2189,7 @@
           <arrangement>
             <p>Chronological</p>
           </arrangement>
-          <c03 level="item">
+          <c03 id="ref207" level="item">
             <did>
               <unitid>Item 191</unitid>
               <unittitle>Copy of the conveyance from Thomas Clegg to Edward
@@ -2199,7 +2199,7 @@
               <container type="folder">12</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref208" level="item">
             <did>
               <unitid>Item 192</unitid>
               <unittitle>Newspaper advertisement for the sale of Rosenlund.</unittitle>
@@ -2208,7 +2208,7 @@
               <container type="folder">12</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref209" level="item">
             <did>
               <unitid>Item 193</unitid>
               <unittitle>Copy of the “Annals of St. Ann’s Hermitage, Poughkeepsie New York
@@ -2219,7 +2219,7 @@
               <container type="folder">12</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref210" level="item">
             <did>
               <unitid>Item 194</unitid>
               <unittitle>Excerpt from T. F. Heffernon’s senior thesis - Marist
@@ -2229,7 +2229,7 @@
               <container type="folder">12</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref211" level="item">
             <did>
               <unitid>Item 195</unitid>
               <unittitle>List of sources about John Winslow.</unittitle>
@@ -2238,7 +2238,7 @@
               <container type="folder">12</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref212" level="item">
             <did>
               <unitid>Item 196</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Professor Thomas Casey
@@ -2248,7 +2248,7 @@
               <container type="folder">12</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref213" level="item">
             <did>
               <unitid>Item 197</unitid>
               <unittitle>Microfilm Service Bill from the New York Historical Society to
@@ -2258,7 +2258,7 @@
               <container type="folder">12</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref214" level="item">
             <did>
               <unitid>Item 198</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Walter Averill concerning
@@ -2269,7 +2269,7 @@
               <container type="folder">12</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref215" level="item">
             <did>
               <unitid>Item 199</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Walter Averill concerning the
@@ -2281,7 +2281,7 @@
               <container type="folder">12</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref216" level="item">
             <did>
               <unitid>Item 200</unitid>
               <unittitle>Note to Catha Rambusch, thanking her for a letter of
@@ -2291,7 +2291,7 @@
               <container type="folder">12</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref217" level="item">
             <did>
               <unitid>Item 201</unitid>
               <unittitle>Written information on Rosenlund by Viggo B.
@@ -2302,7 +2302,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref218" level="subseries">
           <did>
             <unitid>4.3</unitid>
             <unittitle>Subseries 4.3: Detlef Lienau: Biographies and Sketches</unittitle>
@@ -2314,7 +2314,7 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03 level="item">
+          <c03 id="ref219" level="item">
             <did>
               <unitid>Item 202</unitid>
               <unittitle>Sources for information on Detlef Lienau from “ American
@@ -2324,7 +2324,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref220" level="item">
             <did>
               <unitid>Item 203</unitid>
               <unittitle>Short biography on Detlef Lienau from “Who was Who in
@@ -2334,7 +2334,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref221" level="item">
             <did>
               <unitid>Item 204</unitid>
               <unittitle>Biography of Detlef Lienau from “Macmillan Encyclopedia of
@@ -2344,7 +2344,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref222" level="item">
             <did>
               <unitid>Item 205</unitid>
               <unittitle>Biography of Detlef Lienau from “Dictionary of American
@@ -2354,7 +2354,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref223" level="item">
             <did>
               <unitid>Item 206</unitid>
               <unittitle>Biographical Information on Detlef Lienau.</unittitle>
@@ -2363,7 +2363,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref224" level="item">
             <did>
               <unitid>Item 207</unitid>
               <unittitle>Inventory of Detlef Lienau’s Rosenlund Portfolio.</unittitle>
@@ -2372,7 +2372,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref225" level="item">
             <did>
               <unitid>Item 208</unitid>
               <unittitle>Drawings of the plans for the stable and coach house at
@@ -2382,7 +2382,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref226" level="item">
             <did>
               <unitid>Item 209</unitid>
               <unittitle>Sketches of the carriage house, now Greystone.</unittitle>
@@ -2391,7 +2391,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref227" level="item">
             <did>
               <unitid>Item 210</unitid>
               <unittitle>Plans for the gardener’s lodge.</unittitle>
@@ -2400,7 +2400,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref228" level="item">
             <did>
               <unitid>Item 211</unitid>
               <unittitle>Plans for Rosenlund’s gatehouse.</unittitle>
@@ -2409,7 +2409,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref229" level="item">
             <did>
               <unitid>Item 212</unitid>
               <unittitle>Detlef Lienau’s plans for the Bech Villa.</unittitle>
@@ -2418,7 +2418,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref230" level="item">
             <did>
               <unitid>Item 213</unitid>
               <unittitle>Slides of Detlef Lienau’s plans for Rosenlund.</unittitle>
@@ -2427,7 +2427,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref231" level="item">
             <did>
               <unitid>Item 214</unitid>
               <unittitle>Slides of Detlef Lienau’s plans for Rosenlund.</unittitle>
@@ -2436,7 +2436,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref232" level="item">
             <did>
               <unitid>Item 215</unitid>
               <unittitle>Avery Library Drawings Collection list.</unittitle>
@@ -2445,7 +2445,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref233" level="item">
             <did>
               <unitid>Item 216</unitid>
               <unittitle>Inventory of Detlef Lienau’s works.</unittitle>
@@ -2454,7 +2454,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref234" level="item">
             <did>
               <unitid>Item 217</unitid>
               <unittitle>Letter to Catha Grace Rambusch from Janet Parks concerning an
@@ -2464,7 +2464,7 @@
               <container type="folder">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref235" level="item">
             <did>
               <unitid>Item 218</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Elise M. Barry concerning
@@ -2475,7 +2475,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref236" level="subseries">
           <did>
             <unitid>4.4</unitid>
             <unittitle>Subseries 4.4: Rosenlund and the National Register of Historic
@@ -2489,7 +2489,7 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03 level="item">
+          <c03 id="ref237" level="item">
             <did>
               <unitid>Item 219</unitid>
               <unittitle>Addendum to information on Rosenlund.</unittitle>
@@ -2498,7 +2498,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref238" level="item">
             <did>
               <unitid>Item 220</unitid>
               <unittitle>National Register Nomination for the Rosenlund Estate Stone
@@ -2508,7 +2508,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref239" level="item">
             <did>
               <unitid>Item 221</unitid>
               <unittitle>United States Department of the Interior: National Park Service:
@@ -2519,7 +2519,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref240" level="item">
             <did>
               <unitid>Item 222</unitid>
               <unittitle>United States Department of the Interior: National Park Service:
@@ -2530,7 +2530,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref241" level="item">
             <did>
               <unitid>Item 223</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Dennis J. Murray thanking him
@@ -2542,7 +2542,7 @@
               <container type="folder">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref242" level="item">
             <did>
               <unitid>Item 224</unitid>
               <unittitle>Copy of Dennis J. Murray’s “A Lasting Ideal in a Changing World:
@@ -2553,7 +2553,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref243" level="subseries">
           <did>
             <unitid>4.5</unitid>
             <unittitle>Subseries 4.5: Information on Henri Braem</unittitle>
@@ -2566,7 +2566,7 @@
           <arrangement>
             <p>Subject</p>
           </arrangement>
-          <c03 level="item">
+          <c03 id="ref244" level="item">
             <did>
               <unitid>Item 225</unitid>
               <unittitle>Information, in Dutch, about the Braem family.</unittitle>
@@ -2575,7 +2575,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref245" level="item">
             <did>
               <unitid>Item 226</unitid>
               <unittitle>Information on Henri Braem and his family.</unittitle>
@@ -2584,7 +2584,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref246" level="item">
             <did>
               <unitid>Item 227</unitid>
               <unittitle>Copy of letter to Jorgen Bech from Henri Braem.</unittitle>
@@ -2593,7 +2593,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref247" level="item">
             <did>
               <unitid>Item 228</unitid>
               <unittitle>Copy of letter to Jorgen Bech from Henri Braem.</unittitle>
@@ -2602,7 +2602,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref248" level="item">
             <did>
               <unitid>Item 229</unitid>
               <unittitle>List of telephone owners in Massachusetts in 1881.</unittitle>
@@ -2611,7 +2611,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref249" level="item">
             <did>
               <unitid>Item 230</unitid>
               <unittitle>Copy of letter to Jorgen Bech from Henri Braem.</unittitle>
@@ -2620,7 +2620,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref250" level="item">
             <did>
               <unitid>Item 231</unitid>
               <unittitle>Copy of letter to Jorgen Bech from Henri Braem.</unittitle>
@@ -2629,7 +2629,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref251" level="item">
             <did>
               <unitid>Item 232</unitid>
               <unittitle>Copy of letter to Jorgen Bech from Henri Braem</unittitle>
@@ -2638,7 +2638,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref252" level="item">
             <did>
               <unitid>Item 233</unitid>
               <unittitle>Article from the Pittsfield Sun announcing the marriage of Henri
@@ -2648,7 +2648,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref253" level="item">
             <did>
               <unitid>Item 234</unitid>
               <unittitle>Copy of letter to Jorgen Bech from Henri Braem.</unittitle>
@@ -2657,7 +2657,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref254" level="item">
             <did>
               <unitid>Item 235</unitid>
               <unittitle>Article from the Pittsfield Sun concerning a mysterious wreck of
@@ -2667,7 +2667,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref255" level="item">
             <did>
               <unitid>Item 236</unitid>
               <unittitle>Copy of page from John Gable’s “The Goodness that Doth Crown Our
@@ -2677,7 +2677,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref256" level="item">
             <did>
               <unitid>Item 237</unitid>
               <unittitle>Excerpt from Reports, Constitution, By-Laws and List of Members
@@ -2688,7 +2688,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref257" level="item">
             <did>
               <unitid>Item 238</unitid>
               <unittitle>Letter to Catha and Viggo Rambusch from Cornelia “Nini” Brooke
@@ -2698,7 +2698,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref258" level="item">
             <did>
               <unitid>Item 239</unitid>
               <unittitle>Letter to Mrs. Cornelia B. Gilder concerning the obituary of
@@ -2708,7 +2708,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref259" level="item">
             <did>
               <unitid>Item 240</unitid>
               <unittitle>Letter (in German) to Viggo B. Rambusch from Dr. Waltraud Stangl
@@ -2718,7 +2718,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref260" level="item">
             <did>
               <unitid>Item 241</unitid>
               <unittitle>Picture of Henry M. Braem’s house in New York City, from the book
@@ -2728,7 +2728,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref261" level="item">
             <did>
               <unitid>Item 242</unitid>
               <unittitle>Picture of Henry M Braem’s house in New York City, from George B.
@@ -2738,7 +2738,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref262" level="item">
             <did>
               <unitid>Item 243</unitid>
               <unittitle>Picture of Henri M. Braem’s house “Ethelwyn”.</unittitle>
@@ -2747,7 +2747,7 @@
               <container type="folder">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref263" level="item">
             <did>
               <unitid>Item 244</unitid>
               <unittitle>Copy of article from the Poughkeepsie Courier about the Will of
@@ -2759,7 +2759,7 @@
           </c03>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref264" level="series">
         <did>
           <unitid>5</unitid>
           <unittitle>5. The Edvard Bech Monograph</unittitle>
@@ -2774,7 +2774,7 @@
         <arrangement>
           <p>Subject</p>
         </arrangement>
-        <c02 level="subseries">
+        <c02 id="ref265" level="subseries">
           <did>
             <unitid>5.1</unitid>
             <unittitle>Subseries 5.1: Correspondence concerning the Edvard Bech
@@ -2788,7 +2788,7 @@
           <arrangement>
             <p>Chronological</p>
           </arrangement>
-          <c03 level="item">
+          <c03 id="ref266" level="item">
             <did>
               <unitid>Item 245</unitid>
               <unittitle>Letter in Danish.</unittitle>
@@ -2797,7 +2797,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref267" level="item">
             <did>
               <unitid>Item 246</unitid>
               <unittitle>Letter in Danish from K. Salicath.</unittitle>
@@ -2806,7 +2806,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref268" level="item">
             <did>
               <unitid>Item 247</unitid>
               <unittitle>Copy of a letter to Advokat K. Salicath from Viggo B. Rambusch
@@ -2817,7 +2817,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref269" level="item">
             <did>
               <unitid>Item 248</unitid>
               <unittitle>Letter to Viggo B. Rambusch from K. Salicath confirming the
@@ -2827,7 +2827,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref270" level="item">
             <did>
               <unitid>Item 249</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Eric Tillisch concerning
@@ -2837,7 +2837,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref271" level="item">
             <did>
               <unitid>Item 250</unitid>
               <unittitle>Letter to Viggo B. Rambusch from K. Salicath sending
@@ -2847,7 +2847,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref272" level="item">
             <did>
               <unitid>Item 251</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Sophie Bardram apologizing for
@@ -2857,7 +2857,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref273" level="item">
             <did>
               <unitid>Item 252</unitid>
               <unittitle>Letter to Viggo B. Rambusch from K. Salicath concerning his poor
@@ -2867,7 +2867,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref274" level="item">
             <did>
               <unitid>Item 253</unitid>
               <unittitle>Copy of a letter to Jesse Effron from Viggo B. Rambusch stating
@@ -2878,7 +2878,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref275" level="item">
             <did>
               <unitid>Item 254</unitid>
               <unittitle>Letter to Suzanne Thorball from Viggo B. Rambusch asking her to
@@ -2888,7 +2888,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref276" level="item">
             <did>
               <unitid>Item 255</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Jesse Effron concerning his
@@ -2898,7 +2898,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref277" level="item">
             <did>
               <unitid>Item 256</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Edward Bech.</unittitle>
@@ -2907,7 +2907,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref278" level="item">
             <did>
               <unitid>Item 257</unitid>
               <unittitle>Copy of a transmittal sheet from Viggo B. Rambusch to Jesse
@@ -2917,7 +2917,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref279" level="item">
             <did>
               <unitid>Item 258</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Jesse Effron thanking him for
@@ -2927,7 +2927,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref280" level="item">
             <did>
               <unitid>Item 259</unitid>
               <unittitle>Copy of a letter to Advokat Knud Salicath from Viggo B. Rambusch
@@ -2938,7 +2938,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref281" level="item">
             <did>
               <unitid>Item 260</unitid>
               <unittitle>Letter to Viggo B. Rambusch from Walter Averill concerning
@@ -2948,7 +2948,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref282" level="item">
             <did>
               <unitid>Item 261</unitid>
               <unittitle>Copy of a letter to Edward Jorgen Bech from Viggo B. Rambusch
@@ -2959,7 +2959,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref283" level="item">
             <did>
               <unitid>Item 262</unitid>
               <unittitle>Copy of a letter to Advocat Knud Salicath from Viggo B. Rambusch
@@ -2969,7 +2969,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref284" level="item">
             <did>
               <unitid>Item 263</unitid>
               <unittitle>Copy of a letter to Advocat Knud Salicath from Viggo B. Rambusch
@@ -2981,7 +2981,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref285" level="item">
             <did>
               <unitid>Item 264</unitid>
               <unittitle>Copy of a letter to Advocat Knud Salicath from Viggo B. Rambusch
@@ -2992,7 +2992,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref286" level="item">
             <did>
               <unitid>Item 265</unitid>
               <unittitle>Copy of a letter to Advocat Knud Salicath from Viggo B. Rambusch
@@ -3003,7 +3003,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref287" level="item">
             <did>
               <unitid>Item 266</unitid>
               <unittitle>Copy of a letter to Eric Tillisch from Viggo B. Rambusch sending
@@ -3013,7 +3013,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref288" level="item">
             <did>
               <unitid>Item 267</unitid>
               <unittitle>Copy of a letter to Edward J. A. Bech from Viggo B. Rambusch
@@ -3024,7 +3024,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref289" level="item">
             <did>
               <unitid>Item 268</unitid>
               <unittitle>Copy of a letter to August and Elisabeth Bech from Viggo B.
@@ -3035,7 +3035,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref290" level="item">
             <did>
               <unitid>Item 269</unitid>
               <unittitle>Letter to Susanne Estrup from Viggo B. Rambusch asking if they
@@ -3045,7 +3045,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref291" level="item">
             <did>
               <unitid>Item 270</unitid>
               <unittitle>Letter to Susanne Estrup from Viggo B. Rambusch.</unittitle>
@@ -3054,7 +3054,7 @@
               <container type="folder">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref292" level="item">
             <did>
               <unitid>Item 271</unitid>
               <unittitle>Correspondence between Viggo B. Rambusch and Stephen Sinon
@@ -3065,7 +3065,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref293" level="subseries">
           <did>
             <unitid>5.2</unitid>
             <unittitle>Subseries 5.2: Drafts of the Edvard Bech monograph</unittitle>
@@ -3077,7 +3077,7 @@
           <arrangement>
             <p>Chronological</p>
           </arrangement>
-          <c03 level="item">
+          <c03 id="ref294" level="item">
             <did>
               <unitid>Item 271</unitid>
               <unittitle>First draft with a typed preface, handwritten notes, and copies
@@ -3088,7 +3088,7 @@
               <container type="folder">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref295" level="item">
             <did>
               <unitid>Item 272</unitid>
               <unittitle>Second draft.</unittitle>
@@ -3097,7 +3097,7 @@
               <container type="folder">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref296" level="item">
             <did>
               <unitid>Item 273</unitid>
               <unittitle>Third draft.</unittitle>
@@ -3106,7 +3106,7 @@
               <container type="folder">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref297" level="item">
             <did>
               <unitid>Item 274</unitid>
               <unittitle>Final draft.</unittitle>
@@ -3115,7 +3115,7 @@
               <container type="folder">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref298" level="item">
             <did>
               <unitid>Item 275</unitid>
               <unittitle>Photocopies of pictures used.</unittitle>

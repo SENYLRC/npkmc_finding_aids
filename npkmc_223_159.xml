@@ -134,7 +134,7 @@
       <p>Series are arranged chronologically, by subject, alpabetically by title, or by catalog entry</p>
     </arrangement>
     <dsc type="combined">
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. Student Plays Written for Festival</unittitle>
@@ -146,7 +146,7 @@
         <arrangement>
           <p>Chronological</p>
         </arrangement>
-        <c02 level="subseries">
+        <c02 id="ref2" level="subseries">
           <did>
             <unitid>1.1</unitid>
             <unittitle>Subseries 1.1: Theatre Workshop</unittitle>
@@ -155,7 +155,7 @@
               <extent type="boxes">Box: 1</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref3" level="item">
             <did>
               <origination label="Creator">
                 <persname>O'Hara, John
@@ -165,7 +165,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref4" level="item">
             <did>
               <origination label="Creator">
                 <persname>Meyer, Chris
@@ -175,7 +175,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref5" level="item">
             <did>
               <origination label="Creator">
                 <persname>Callahan, Elizabeth
@@ -185,7 +185,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref6" level="item">
             <did>
               <origination label="Creator">
                 <persname>Sabol, Richard K.
@@ -195,7 +195,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref7" level="item">
             <did>
               <origination label="Creator">
                 <persname>Meyer, Chris
@@ -205,7 +205,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref8" level="item">
             <did>
               <origination label="Creator">
                 <persname>Lawless, Christina
@@ -215,7 +215,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref9" level="item">
             <did>
               <origination label="Creator">
                 <persname>Meyer, Chris
@@ -226,7 +226,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref10" level="subseries">
           <did>
             <unitid>1.2</unitid>
             <unittitle>Subseries 1.2: Theatre Workshop: Festival '90 - Student Scripts, Volume
@@ -236,7 +236,7 @@
               <extent type="boxes">Box: 1</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref11" level="item">
             <did>
               <origination label="Creator">
                 <persname>Higgins, Bob
@@ -246,7 +246,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref12" level="item">
             <did>
               <origination label="Creator">
                 <persname>Budd, Ed</persname>
@@ -255,7 +255,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref13" level="item">
             <did>
               <origination label="Creator">
                 <persname>Lecky, John
@@ -265,7 +265,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref14" level="item">
             <did>
               <origination label="Creator">
                 <persname>Glaze, Anndalena
@@ -275,7 +275,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref15" level="item">
             <did>
               <origination label="Creator">
                 <persname>Liepis, Marc
@@ -285,7 +285,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref16" level="item">
             <did>
               <origination label="Creator">
                 <persname>Miller, Mark
@@ -295,7 +295,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref17" level="item">
             <did>
               <origination label="Creator">
                 <persname>Liepic, Marc
@@ -306,7 +306,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref18" level="subseries">
           <did>
             <unitid>1.3</unitid>
             <unittitle>Subseries 1.3: Theatre Workshop: Festival '90 - Student Scripts, Volume
@@ -316,7 +316,7 @@
               <extent type="boxes">Box: 1</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref19" level="item">
             <did>
               <origination label="Creator">
                 <persname>Dwyer, Kevin
@@ -326,7 +326,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref20" level="item">
             <did>
               <origination label="Creator">
                 <persname>O'Connor, Kerin
@@ -336,7 +336,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref21" level="item">
             <did>
               <origination label="Creator">
                 <persname>Speers, Michael
@@ -346,7 +346,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref22" level="item">
             <did>
               <origination label="Creator">
                 <persname>McEneney, Ed
@@ -357,7 +357,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref23" level="subseries">
           <did>
             <unitid>1.4</unitid>
             <unittitle>Subseries 1.4: New Short Plays by Students</unittitle>
@@ -366,7 +366,7 @@
               <extent type="boxes">Box: 1</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref24" level="item">
             <did>
               <origination label="Creator">
                 <persname>Liepis, Marc
@@ -376,7 +376,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref25" level="item">
             <did>
               <origination label="Creator">
                 <persname>O'Connor, Kerin
@@ -386,7 +386,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref26" level="item">
             <did>
               <origination label="Creator">
                 <persname>O'Hara, Jamie
@@ -396,7 +396,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref27" level="item">
             <did>
               <origination label="Creator">
                 <persname>Wing, Terrence
@@ -406,7 +406,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref28" level="item">
             <did>
               <origination label="Creator">
                 <persname>Glaze, Anndalena
@@ -416,7 +416,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref29" level="item">
             <did>
               <origination label="Creator">
                 <persname>Cunney, Don
@@ -426,7 +426,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref30" level="item">
             <did>
               <origination label="Creator">
                 <persname>Roy,
@@ -436,7 +436,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref31" level="item">
             <did>
               <origination label="Creator">
                 <persname>Walker, Alicia
@@ -447,7 +447,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref32" level="subseries">
           <did>
             <unitid>1.5</unitid>
             <unittitle>Subseries 1.5: New Short Plays by Students: 1992 (Spring Semester)</unittitle>
@@ -456,7 +456,7 @@
               <extent type="boxes">Box: 1</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref33" level="item">
             <did>
               <origination label="Creator">
                 <persname>Liepis, Marc
@@ -466,7 +466,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref34" level="item">
             <did>
               <origination label="Creator">
                 <persname>Gaze, Anndalena
@@ -476,7 +476,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref35" level="item">
             <did>
               <origination label="Creator">
                 <persname>Bryndle, Amy
@@ -486,7 +486,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref36" level="item">
             <did>
               <origination label="Creator">
                 <persname>Gallup, Laura
@@ -496,7 +496,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref37" level="item">
             <did>
               <origination label="Creator">
                 <persname>Timpone, Peter
@@ -506,7 +506,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref38" level="item">
             <did>
               <origination label="Creator">
                 <persname>Schatzle, Barbara K.
@@ -516,7 +516,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref39" level="item">
             <did>
               <origination label="Creator">
                 <persname>Joseph, Jim
@@ -526,7 +526,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref40" level="item">
             <did>
               <origination label="Creator">
                 <persname>Anson,
@@ -536,7 +536,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref41" level="item">
             <did>
               <origination label="Creator">
                 <persname>Barrott, Michelle
@@ -546,7 +546,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref42" level="item">
             <did>
               <origination label="Creator">
                 <persname>Dooley, Christine
@@ -556,7 +556,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref43" level="item">
             <did>
               <origination label="Creator">
                 <persname>Cerabone, Jon
@@ -566,7 +566,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref44" level="item">
             <did>
               <origination label="Creator">
                 <persname>Liriano, A.Z.
@@ -576,7 +576,7 @@
               <container type="box">1</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref45" level="item">
             <did>
               <origination label="Creator">
                 <persname>Giaquinto, Matthew
@@ -587,7 +587,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref46" level="subseries">
           <did>
             <unitid>1.6</unitid>
             <unittitle>Subseries 1.6: A Book of New Short Plays (Spring Semester)</unittitle>
@@ -596,7 +596,7 @@
               <extent type="boxes">Box: 2</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref47" level="item">
             <did>
               <origination label="Creator">
                 <persname>Budd, Ed</persname>
@@ -605,7 +605,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref48" level="item">
             <did>
               <origination label="Creator">
                 <persname>Roche, John
@@ -615,7 +615,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref49" level="item">
             <did>
               <origination label="Creator">
                 <persname>Liepis, Marc
@@ -625,7 +625,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref50" level="item">
             <did>
               <origination label="Creator">
                 <persname>Lake, Ronald
@@ -635,7 +635,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref51" level="item">
             <did>
               <origination label="Creator">
                 <persname>Crary, Kami
@@ -645,7 +645,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref52" level="item">
             <did>
               <origination label="Creator">
                 <persname>Speers, Mike
@@ -655,7 +655,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref53" level="item">
             <did>
               <origination label="Creator">
                 <persname>Giaquinto, Matthew
@@ -665,7 +665,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref54" level="item">
             <did>
               <origination label="Creator">
                 <persname>Fieldman, Eugene
@@ -675,7 +675,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref55" level="item">
             <did>
               <origination label="Creator">
                 <persname>Fieldman, Eugene
@@ -686,7 +686,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref56" level="subseries">
           <did>
             <unitid>1.7</unitid>
             <unittitle>Subseries 1.7: New Short Plays by Students (Spring Semester)</unittitle>
@@ -695,7 +695,7 @@
               <extent type="boxes">Box: 2</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref57" level="item">
             <did>
               <origination label="Creator">
                 <persname>Sheeran, Christine
@@ -705,7 +705,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref58" level="item">
             <did>
               <origination label="Creator">
                 <persname>Gretziner, Gerard M. Jr.
@@ -715,7 +715,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref59" level="item">
             <did>
               <origination label="Creator">
                 <persname>Lynch,
@@ -725,7 +725,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref60" level="item">
             <did>
               <origination label="Creator">
                 <persname>Albano, Matt
@@ -736,7 +736,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref61" level="item">
             <did>
               <origination label="Creator">
                 <persname>Iacono, Christopher W.
@@ -746,7 +746,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref62" level="item">
             <did>
               <origination label="Creator">
                 <persname>Giaquinto, Matthew
@@ -756,7 +756,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref63" level="item">
             <did>
               <origination label="Creator">
                 <persname>Speers, Mike
@@ -766,7 +766,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref64" level="item">
             <did>
               <origination label="Creator">
                 <persname>Savitsky, Anne P.
@@ -776,7 +776,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref65" level="item">
             <did>
               <origination label="Creator">
                 <persname>Zurlo, Vinnie
@@ -787,7 +787,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref66" level="subseries">
           <did>
             <unitid>1.8</unitid>
             <unittitle>Subseries 1.8: New Plays: Volume I (Spring 1993)</unittitle>
@@ -796,7 +796,7 @@
               <extent type="boxes">Box: 2</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref67" level="item">
             <did>
               <origination label="Creator">
                 <persname>Gretzinger, Gerard M. Jr.
@@ -806,7 +806,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref68" level="item">
             <did>
               <origination label="Creator">
                 <persname>Ten Eyck, David
@@ -816,7 +816,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref69" level="item">
             <did>
               <origination label="Creator">
                 <persname>Lindeman, Max
@@ -826,7 +826,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref70" level="item">
             <did>
               <origination label="Creator">
                 <persname>Iacono, Christopher W.
@@ -836,7 +836,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref71" level="item">
             <did>
               <origination label="Creator">
                 <persname>Gretzinger, Gerard M. Jr.
@@ -846,7 +846,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref72" level="item">
             <did>
               <origination label="Creator">
                 <persname>Di Iorio, Stephanie
@@ -856,7 +856,7 @@
               <container type="box">2</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref73" level="item">
             <did>
               <origination label="Creator">
                 <persname>Gretzinger, Gerard M. Jr.
@@ -867,7 +867,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref74" level="subseries">
           <did>
             <unitid>1.9</unitid>
             <unittitle>Subseries 1.9: New Plays: Volume II (Spring 1993)</unittitle>
@@ -876,7 +876,7 @@
               <extent type="boxes">Box: 3</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref75" level="item">
             <did>
               <origination label="Creator">
                 <persname>Jack, Deborah
@@ -886,7 +886,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref76" level="item">
             <did>
               <origination label="Creator">
                 <persname>Haggerty, James
@@ -896,7 +896,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref77" level="item">
             <did>
               <origination label="Creator">
                 <persname>Budd, Ed</persname>
@@ -905,7 +905,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref78" level="item">
             <did>
               <origination label="Creator">
                 <persname>Crary, Kami
@@ -915,7 +915,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref79" level="item">
             <did>
               <origination label="Creator">
                 <persname>Lake, Ronald
@@ -925,7 +925,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref80" level="item">
             <did>
               <origination label="Creator">
                 <persname>Haggerty, James
@@ -935,7 +935,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref81" level="item">
             <did>
               <origination label="Creator">
                 <persname>Anderson, Jerome
@@ -945,7 +945,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref82" level="item">
             <did>
               <origination label="Creator">
                 <persname>Galpin, Christian G.
@@ -955,7 +955,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref83" level="item">
             <did>
               <origination label="Creator">
                 <persname>Crary, Kami
@@ -965,7 +965,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref84" level="item">
             <did>
               <origination label="Creator">
                 <persname>Galpin, Christian
@@ -975,7 +975,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref85" level="item">
             <did>
               <origination label="Creator">
                 <persname>McGovern, Mary Ann
@@ -985,7 +985,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref86" level="item">
             <did>
               <origination label="Creator">
                 <persname>Jack, Deborah
@@ -995,7 +995,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref87" level="item">
             <did>
               <origination label="Creator">
                 <persname>Crary, Kami
@@ -1005,7 +1005,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref88" level="item">
             <did>
               <origination label="Creator">
                 <persname>Iacono, Christopher W.
@@ -1015,7 +1015,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref89" level="item">
             <did>
               <origination label="Creator">
                 <persname>Crary, Kami
@@ -1026,7 +1026,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref90" level="subseries">
           <did>
             <unitid>1.10</unitid>
             <unittitle>Subseries 1.10: Theatre Workshop: Festival '94</unittitle>
@@ -1035,7 +1035,7 @@
               <extent type="boxes">Box: 3</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref91" level="item">
             <did>
               <origination label="Creator">
                 <persname>Altomare, Scott
@@ -1045,7 +1045,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref92" level="item">
             <did>
               <origination label="Creator">
                 <persname>Feick, Erica
@@ -1055,7 +1055,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref93" level="item">
             <did>
               <origination label="Creator">
                 <persname>Gonell, Louis
@@ -1065,7 +1065,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref94" level="item">
             <did>
               <origination label="Creator">
                 <persname>Gretzinger, Gerard M. Jr.
@@ -1075,7 +1075,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref95" level="item">
             <did>
               <origination label="Creator">
                 <persname>Hadhazy, Andrea
@@ -1085,7 +1085,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref96" level="item">
             <did>
               <origination label="Creator">
                 <persname>Miller, Lou
@@ -1095,7 +1095,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref97" level="item">
             <did>
               <origination label="Creator">
                 <persname>Naumann, Stephanie
@@ -1105,7 +1105,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref98" level="item">
             <did>
               <origination label="Creator">
                 <persname>Redecindo, Sagrario
@@ -1115,7 +1115,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref99" level="item">
             <did>
               <origination label="Creator">
                 <persname>Saraceno, Roseanne
@@ -1125,7 +1125,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref100" level="item">
             <did>
               <origination label="Creator">
                 <persname>Targos, Robert
@@ -1136,7 +1136,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref101" level="subseries">
           <did>
             <unitid>1.11</unitid>
             <unittitle>Subseries 1.11: Student Written Plays Prepared for Festival '95</unittitle>
@@ -1145,7 +1145,7 @@
               <extent type="boxes">Box: 3</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref102" level="item">
             <did>
               <origination label="Creator">
                 <persname>Damiani, Christopher
@@ -1155,7 +1155,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref103" level="item">
             <did>
               <origination label="Creator">
                 <persname>Danis, Michael
@@ -1165,7 +1165,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref104" level="item">
             <did>
               <origination label="Creator">
                 <persname>Feick, Erica L.
@@ -1175,7 +1175,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref105" level="item">
             <did>
               <origination label="Creator">
                 <persname>Feick, Erica L.
@@ -1185,7 +1185,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref106" level="item">
             <did>
               <origination label="Creator">
                 <persname>Hadhazy, Andrea
@@ -1195,7 +1195,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref107" level="item">
             <did>
               <origination label="Creator">
                 <persname>Landry, Karen
@@ -1205,7 +1205,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref108" level="item">
             <did>
               <origination label="Creator">
                 <persname>Murphy, Andrea
@@ -1215,7 +1215,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref109" level="item">
             <did>
               <origination label="Creator">
                 <persname>Ryan,
@@ -1225,7 +1225,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref110" level="item">
             <did>
               <origination label="Creator">
                 <persname>Saraceno, Roseanne
@@ -1235,7 +1235,7 @@
               <container type="box">3</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref111" level="item">
             <did>
               <origination label="Creator">
                 <persname>Targos, Robert G.
@@ -1246,7 +1246,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref112" level="subseries">
           <did>
             <unitid>1.12</unitid>
             <unittitle>Subseries 1.12: Student Written Plays Prepared for Festival '96 (Book
@@ -1256,7 +1256,7 @@
               <extent type="boxes">Box: 4</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref113" level="item">
             <did>
               <origination label="Creator">
                 <persname>Cahill, Bryon
@@ -1266,7 +1266,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref114" level="item">
             <did>
               <origination label="Creator">
                 <persname>Clark, Patricia E.
@@ -1276,7 +1276,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref115" level="item">
             <did>
               <origination label="Creator">
                 <persname>Hadhazy, Andrea
@@ -1286,7 +1286,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref116" level="item">
             <did>
               <origination label="Creator">
                 <persname>Naumann, Stephanie
@@ -1296,7 +1296,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref117" level="item">
             <did>
               <origination label="Creator">
                 <persname>Patulak, Jennifer
@@ -1306,7 +1306,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref118" level="item">
             <did>
               <origination label="Creator">
                 <persname>Tokash, Andrew
@@ -1316,7 +1316,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref119" level="item">
             <did>
               <origination label="Creator">
                 <persname>Tokash, Andreq
@@ -1327,7 +1327,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref120" level="subseries">
           <did>
             <unitid>1.13</unitid>
             <unittitle>Subseries 1.13: Student Written Plays Prepared for Festival '96 (Book
@@ -1337,7 +1337,7 @@
               <extent type="boxes">Box: 4</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref121" level="item">
             <did>
               <origination label="Creator">
                 <persname>Cahill, Bryon
@@ -1347,7 +1347,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref122" level="item">
             <did>
               <origination label="Creator">
                 <persname>Feick, Erica L.
@@ -1357,7 +1357,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref123" level="item">
             <did>
               <origination label="Creator">
                 <persname>Landry, Karen
@@ -1367,7 +1367,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref124" level="item">
             <did>
               <origination label="Creator">
                 <persname>Saraceno, Roseanne
@@ -1377,7 +1377,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref125" level="item">
             <did>
               <origination label="Creator">
                 <persname>Hadhay, Andrea
@@ -1388,7 +1388,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref126" level="subseries">
           <did>
             <unitid>1.14</unitid>
             <unittitle>Subseries 1.14: Stage One: Plays in Progress (Collection of Student Written
@@ -1398,7 +1398,7 @@
               <extent type="boxes">Box: 4</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref127" level="item">
             <did>
               <origination label="Creator">
                 <persname>Gallagher, Tom
@@ -1408,7 +1408,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref128" level="item">
             <did>
               <origination label="Creator">
                 <persname>Landry, Karen
@@ -1418,7 +1418,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref129" level="item">
             <did>
               <origination label="Creator">
                 <persname>Cahill, Bryon
@@ -1428,7 +1428,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref130" level="item">
             <did>
               <origination label="Creator">
                 <persname>McNamara, Shannon M.
@@ -1438,7 +1438,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref131" level="item">
             <did>
               <origination label="Creator">
                 <persname>Tokash, Andrew
@@ -1448,7 +1448,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref132" level="item">
             <did>
               <origination label="Creator">
                 <persname>Cahill, Bryon
@@ -1458,7 +1458,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref133" level="item">
             <did>
               <origination label="Creator">
                 <persname>White, Michelle Corrine
@@ -1468,7 +1468,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref134" level="item">
             <did>
               <origination label="Creator">
                 <persname>Freydl, Jef. E.
@@ -1478,7 +1478,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref135" level="item">
             <did>
               <origination label="Creator">
                 <persname>Ten Eyck, David
@@ -1488,7 +1488,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref136" level="item">
             <did>
               <origination label="Creator">
                 <persname>Fishelman, Ben
@@ -1498,7 +1498,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref137" level="item">
             <did>
               <origination label="Creator">
                 <persname>Kennedy, Clifden
@@ -1508,7 +1508,7 @@
               <container type="box">4</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref138" level="item">
             <did>
               <origination label="Creator">
                 <persname>Murray, John<![CDATA[&amp;]]> Linhart
@@ -1520,7 +1520,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref139" level="subseries">
           <did>
             <unitid>1.15</unitid>
             <unittitle>Subseries 1.15: As Grapes Upon the Vine: A Collection of New Plays</unittitle>
@@ -1529,7 +1529,7 @@
               <extent type="boxes">Box: 5</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref140" level="item">
             <did>
               <origination label="Creator">
                 <persname>Fishelman, Ben
@@ -1539,7 +1539,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref141" level="item">
             <did>
               <origination label="Creator">
                 <persname>Crandall, Jason
@@ -1549,7 +1549,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref142" level="item">
             <did>
               <origination label="Creator">
                 <persname>Mercurio, Stephanie
@@ -1559,7 +1559,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref143" level="item">
             <did>
               <origination label="Creator">
                 <persname>Rescoria, Kim
@@ -1569,7 +1569,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref144" level="item">
             <did>
               <origination label="Creator">
                 <persname>Jannicelli, Jessica
@@ -1579,7 +1579,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref145" level="item">
             <did>
               <origination label="Creator">
                 <persname>Rescoria, Kim
@@ -1589,7 +1589,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref146" level="item">
             <did>
               <origination label="Creator">
                 <persname>Cahill, Bryon
@@ -1599,7 +1599,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref147" level="item">
             <did>
               <origination label="Creator">
                 <persname>Treacy, Katie
@@ -1609,7 +1609,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref148" level="item">
             <did>
               <origination label="Creator">
                 <persname>Feurstein, Michael James
@@ -1619,7 +1619,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref149" level="item">
             <did>
               <origination label="Creator">
                 <persname>Heineman, Alex
@@ -1629,7 +1629,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref150" level="item">
             <did>
               <origination label="Creator">
                 <persname>Mewhiney, Kevin
@@ -1639,7 +1639,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref151" level="item">
             <did>
               <origination label="Creator">
                 <persname>Thompson, Scott R.
@@ -1649,7 +1649,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref152" level="item">
             <did>
               <origination label="Creator">
                 <persname>Lynch, Heather
@@ -1659,7 +1659,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref153" level="item">
             <did>
               <origination label="Creator">
                 <persname>Thompson, Scott R.
@@ -1669,7 +1669,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref154" level="item">
             <did>
               <origination label="Creator">
                 <persname>Cahill, Bryon
@@ -1679,7 +1679,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref155" level="item">
             <did>
               <origination label="Creator">
                 <persname>Curry, Daniel
@@ -1690,7 +1690,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref156" level="subseries">
           <did>
             <unitid>1.16</unitid>
             <unittitle>Subseries 1.16: A Touch of Harry: A Collection of Plays Commemorating the
@@ -1701,7 +1701,7 @@
               <extent type="boxes">Box: 5</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref157" level="item">
             <did>
               <origination label="Creator">
                 <persname>Cahill, Bryon
@@ -1711,7 +1711,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref158" level="item">
             <did>
               <origination label="Creator">
                 <persname>Coppola, Giovanna
@@ -1721,7 +1721,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref159" level="item">
             <did>
               <origination label="Creator">
                 <persname>D'amore, Patrick
@@ -1731,7 +1731,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref160" level="item">
             <did>
               <origination label="Creator">
                 <persname>Hecht,
@@ -1741,7 +1741,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref161" level="item">
             <did>
               <origination label="Creator">
                 <persname>Heineman, Alex
@@ -1751,7 +1751,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref162" level="item">
             <did>
               <origination label="Creator">
                 <persname>Ketcham, Brian
@@ -1761,7 +1761,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref163" level="item">
             <did>
               <origination label="Creator">
                 <persname>Lorenz, Dawn
@@ -1771,7 +1771,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref164" level="item">
             <did>
               <origination label="Creator">
                 <persname>Mason, Keisha
@@ -1781,7 +1781,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref165" level="item">
             <did>
               <origination label="Creator">
                 <persname>McEvily, Pete
@@ -1791,7 +1791,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref166" level="item">
             <did>
               <origination label="Creator">
                 <persname>Reeves, Ivy
@@ -1801,7 +1801,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref167" level="item">
             <did>
               <origination label="Creator">
                 <persname>Sullivan, John
@@ -1811,7 +1811,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref168" level="item">
             <did>
               <origination label="Creator">
                 <persname>Thompson, S. Randall
@@ -1822,7 +1822,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref169" level="subseries">
           <did>
             <unitid>1.17</unitid>
             <unittitle>Subseries 1.17: Early Light: New Plays For a New Century - 2000</unittitle>
@@ -1831,7 +1831,7 @@
               <extent type="boxes">Box: 5</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref170" level="item">
             <did>
               <origination label="Creator">
                 <persname>Orgera, Dean
@@ -1841,7 +1841,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref171" level="item">
             <did>
               <origination label="Creator">
                 <persname>Sullivan, John
@@ -1851,7 +1851,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref172" level="item">
             <did>
               <origination label="Creator">
                 <persname>Hecht, Ben I.
@@ -1861,7 +1861,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref173" level="item">
             <did>
               <origination label="Creator">
                 <persname>Tyburski, Daniel
@@ -1871,7 +1871,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref174" level="item">
             <did>
               <origination label="Creator">
                 <persname>Clemens, Chris
@@ -1881,7 +1881,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref175" level="item">
             <did>
               <origination label="Creator">
                 <persname>Thompson, S. Randall
@@ -1891,7 +1891,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref176" level="item">
             <did>
               <origination label="Creator">
                 <persname>Napoli, Shelly L.
@@ -1901,7 +1901,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref177" level="item">
             <did>
               <origination label="Creator">
                 <persname>Genesi, Kimberly S.
@@ -1911,7 +1911,7 @@
               <container type="box">5</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref178" level="item">
             <did>
               <origination label="Creator">
                 <persname>Moorman, Sam
@@ -1922,7 +1922,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref179" level="subseries">
           <did>
             <unitid>1.18</unitid>
             <unittitle>Subseries 1.18: Swift As A Shadow: A Collection of New Short Plays</unittitle>
@@ -1931,7 +1931,7 @@
               <extent type="boxes">Box: 6</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref180" level="item">
             <did>
               <origination label="Creator">
                 <persname>Clemens, Chris
@@ -1941,7 +1941,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref181" level="item">
             <did>
               <origination label="Creator">
                 <persname>Hecht, Benjamin
@@ -1951,7 +1951,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref182" level="item">
             <did>
               <origination label="Creator">
                 <persname>Garcia, George Luis Jr.
@@ -1961,7 +1961,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref183" level="item">
             <did>
               <origination label="Creator">
                 <persname>Smith, Jeremy D.
@@ -1971,7 +1971,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref184" level="item">
             <did>
               <origination label="Creator">
                 <persname>Musorrafiti, Lori
@@ -1982,7 +1982,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref185" level="item">
             <did>
               <origination label="Creator">
                 <persname>Breslin, Dennis
@@ -1992,7 +1992,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref186" level="item">
             <did>
               <origination label="Creator">
                 <persname>Flynn, Matthew
@@ -2002,7 +2002,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref187" level="item">
             <did>
               <origination label="Creator">
                 <persname>Irizarry, Grace
@@ -2012,7 +2012,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref188" level="item">
             <did>
               <origination label="Creator">
                 <persname>Montemurro, Lauren A.
@@ -2022,7 +2022,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref189" level="item">
             <did>
               <origination label="Creator">
                 <persname>LeBoeuf, Jennifer
@@ -2032,7 +2032,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref190" level="item">
             <did>
               <origination label="Creator">
                 <persname>Nigrelli, Gianluca
@@ -2043,7 +2043,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref191" level="subseries">
           <did>
             <unitid>1.19</unitid>
             <unittitle>Subseries 1.19: True Beginnings: Student Written Plays</unittitle>
@@ -2052,7 +2052,7 @@
               <extent type="boxes">Box: 6</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref192" level="item">
             <did>
               <origination label="Creator">
                 <persname>Flynn, Matthew
@@ -2062,7 +2062,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref193" level="item">
             <did>
               <origination label="Creator">
                 <persname>Suesens, Michelle
@@ -2072,7 +2072,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref194" level="item">
             <did>
               <origination label="Creator">
                 <persname>Pause, Stephen
@@ -2082,7 +2082,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref195" level="item">
             <did>
               <origination label="Creator">
                 <persname>Nigro, Nick
@@ -2092,7 +2092,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref196" level="item">
             <did>
               <origination label="Creator">
                 <persname>That, Cynthia
@@ -2102,7 +2102,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref197" level="item">
             <did>
               <origination label="Creator">
                 <persname>Wentlejewski, Joseph
@@ -2112,7 +2112,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref198" level="item">
             <did>
               <origination label="Creator">
                 <persname>Gemme, Michael
@@ -2122,7 +2122,7 @@
               <container type="box">6</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref199" level="item">
             <did>
               <origination label="Creator">
                 <persname>Weber, Chris
@@ -2133,7 +2133,7 @@
             </did>
           </c03>
         </c02>
-        <c02 level="subseries">
+        <c02 id="ref200" level="subseries">
           <did>
             <unitid>1.20</unitid>
             <unittitle>Subseries 1.20: Caviar to the General: A Collection of Plays by Student
@@ -2143,7 +2143,7 @@
               <extent type="boxes">Box: 7</extent>
             </physdesc>
           </did>
-          <c03 level="item">
+          <c03 id="ref201" level="item">
             <did>
               <origination label="Creator">
                 <persname>D'Angelo, Gina
@@ -2153,7 +2153,7 @@
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref202" level="item">
             <did>
               <origination label="Creator">
                 <persname>Gareau, Karla
@@ -2163,7 +2163,7 @@
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref203" level="item">
             <did>
               <origination label="Creator">
                 <persname>Gemme, Michael
@@ -2173,7 +2173,7 @@
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref204" level="item">
             <did>
               <origination label="Creator">
                 <persname>Gemme, Michael
@@ -2183,7 +2183,7 @@
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref205" level="item">
             <did>
               <origination label="Creator">
                 <persname>Gross, Landan
@@ -2193,7 +2193,7 @@
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref206" level="item">
             <did>
               <origination label="Creator">
                 <persname>Kasche, Edward J.
@@ -2203,7 +2203,7 @@
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref207" level="item">
             <did>
               <origination label="Creator">
                 <persname>Kaylor, Brooke
@@ -2213,7 +2213,7 @@
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref208" level="item">
             <did>
               <origination label="Creator">
                 <persname>McGrath, Jim
@@ -2223,7 +2223,7 @@
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref209" level="item">
             <did>
               <origination label="Creator">
                 <persname>Messina, Anthony
@@ -2233,7 +2233,7 @@
               <container type="box">7</container>
             </did>
           </c03>
-          <c03 level="item">
+          <c03 id="ref210" level="item">
             <did>
               <origination label="Creator">
                 <persname>Weber, Chris
@@ -2245,7 +2245,7 @@
           </c03>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref211" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2. Student Plays</unittitle>
@@ -2256,7 +2256,7 @@
         <arrangement>
           <p>Alphabetically by Title</p>
         </arrangement>
-        <c02 level="item">
+        <c02 id="ref212" level="item">
           <did>
             <origination label="Creator">
               <persname>Ketchman, Brian
@@ -2266,7 +2266,7 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref213" level="item">
           <did>
             <origination label="Creator">
               <persname>McCann, Christina
@@ -2276,7 +2276,7 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref214" level="item">
           <did>
             <origination label="Creator">
               <persname>Bakke, John </persname>
@@ -2285,7 +2285,7 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref215" level="item">
           <did>
             <origination label="Creator">
               <persname>Giaquinto, Matt<![CDATA[&amp;]]>
@@ -2295,7 +2295,7 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref216" level="item">
           <did>
             <origination label="Creator">
               <persname>Bakke, John </persname>
@@ -2304,7 +2304,7 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref217" level="item">
           <did>
             <origination label="Creator">
               <persname>Marble, Mark
@@ -2314,7 +2314,7 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref218" level="item">
           <did>
             <origination label="Creator">
               <persname>Scully, Erin
@@ -2324,7 +2324,7 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref219" level="item">
           <did>
             <origination label="Creator">
               <persname>Clemens, Chris
@@ -2334,7 +2334,7 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref220" level="item">
           <did>
             <origination label="Creator">
               <persname>Hecht, Benjamin
@@ -2344,7 +2344,7 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref221" level="item">
           <did>
             <origination label="Creator">
               <persname>Fahey, Jeanne
@@ -2354,7 +2354,7 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref222" level="item">
           <did>
             <origination label="Creator">
               <persname>Cahill, Bryon
@@ -2364,7 +2364,7 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref223" level="item">
           <did>
             <origination label="Creator">
               <persname>Caracciolo, Daniel Lawrence
@@ -2374,7 +2374,7 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref224" level="item">
           <did>
             <origination label="Creator">
               <persname>Jannicelli, Jessica
@@ -2384,7 +2384,7 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref225" level="item">
           <did>
             <origination label="Creator">
               <persname>Anderson, Jerome D.
@@ -2394,7 +2394,7 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref226" level="item">
           <did>
             <origination label="Creator">
               <persname>Miller, Mark
@@ -2404,7 +2404,7 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref227" level="item">
           <did>
             <origination label="Creator">
               <persname>Lantos, Teresa Ann
@@ -2414,7 +2414,7 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref228" level="item">
           <did>
             <origination label="Creator">
               <persname>Kennedy, Loretta A.
@@ -2424,7 +2424,7 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref229" level="item">
           <did>
             <origination label="Creator">
               <persname>Giaquinto, Matthew
@@ -2434,7 +2434,7 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref230" level="item">
           <did>
             <origination label="Creator">
               <persname>Smyle, Alex </persname>
@@ -2443,7 +2443,7 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref231" level="item">
           <did>
             <origination label="Creator">
               <persname>Lecky, John </persname>
@@ -2452,7 +2452,7 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref232" level="item">
           <did>
             <origination label="Creator">
               <persname>Lrizarry, Grace
@@ -2462,7 +2462,7 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref233" level="item">
           <did>
             <origination label="Creator">
               <persname>Hesselton, Clair R.
@@ -2472,7 +2472,7 @@
             <container type="box">8</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref234" level="item">
           <did>
             <origination label="Creator">
               <persname>Roche, John </persname>
@@ -2481,7 +2481,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref235" level="item">
           <did>
             <origination label="Creator">
               <persname>Milbihill, Michael
@@ -2491,7 +2491,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref236" level="item">
           <did>
             <origination label="Creator">
               <persname>Garcia, George Louis Jr.
@@ -2501,7 +2501,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref237" level="item">
           <did>
             <origination label="Creator">
               <persname>Mayone, Joan
@@ -2511,7 +2511,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref238" level="item">
           <did>
             <origination label="Creator">
               <persname>O'Connor, Kerin
@@ -2521,7 +2521,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref239" level="item">
           <did>
             <origination label="Creator">
               <persname>Anderson, John P.
@@ -2531,7 +2531,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref240" level="item">
           <did>
             <origination label="Creator">
               <persname>Eastwood, Steve
@@ -2541,7 +2541,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref241" level="item">
           <did>
             <origination label="Creator">
               <persname>O'Brian, Joseph
@@ -2551,7 +2551,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref242" level="item">
           <did>
             <origination label="Creator">
               <persname>Higgins, Bob
@@ -2561,7 +2561,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref243" level="item">
           <did>
             <origination label="Creator">
               <persname>Treacy, Katie
@@ -2571,7 +2571,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref244" level="item">
           <did>
             <origination label="Creator">
               <persname>Morman, Samuel
@@ -2581,7 +2581,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref245" level="item">
           <did>
             <origination label="Creator">
               <persname>Sullivan,James
@@ -2591,7 +2591,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref246" level="item">
           <did>
             <origination label="Creator">
               <persname>Lawless, Christina
@@ -2601,7 +2601,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref247" level="item">
           <did>
             <origination label="Creator">
               <persname>Smith, Jeremy D.
@@ -2611,7 +2611,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref248" level="item">
           <did>
             <origination label="Creator">
               <persname>Penny, George R.
@@ -2621,7 +2621,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref249" level="item">
           <did>
             <origination label="Creator">
               <persname>Schilling, Mark
@@ -2631,7 +2631,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref250" level="item">
           <did>
             <origination label="Creator">
               <persname>Bakke, John </persname>
@@ -2640,7 +2640,7 @@
             <container type="box">9</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref251" level="item">
           <did>
             <origination label="Creator">
               <persname/>
@@ -2649,7 +2649,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref252" level="item">
           <did>
             <origination label="Creator">
               <persname/>
@@ -2658,7 +2658,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref253" level="item">
           <did>
             <origination label="Creator">
               <persname/>
@@ -2667,7 +2667,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref254" level="item">
           <did>
             <origination label="Creator">
               <persname/>
@@ -2676,7 +2676,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref255" level="item">
           <did>
             <origination label="Creator">
               <persname/>
@@ -2685,7 +2685,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref256" level="item">
           <did>
             <origination label="Creator">
               <persname/>
@@ -2694,7 +2694,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref257" level="item">
           <did>
             <origination label="Creator">
               <persname/>
@@ -2703,7 +2703,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref258" level="item">
           <did>
             <origination label="Creator">
               <persname/>
@@ -2712,7 +2712,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref259" level="item">
           <did>
             <origination label="Creator">
               <persname/>
@@ -2721,7 +2721,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref260" level="item">
           <did>
             <origination label="Creator">
               <persname/>
@@ -2730,7 +2730,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref261" level="item">
           <did>
             <origination label="Creator">
               <persname/>
@@ -2739,7 +2739,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref262" level="item">
           <did>
             <origination label="Creator">
               <persname/>
@@ -2748,7 +2748,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref263" level="item">
           <did>
             <origination label="Creator">
               <persname/>
@@ -2757,7 +2757,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref264" level="item">
           <did>
             <origination label="Creator">
               <persname/>
@@ -2766,7 +2766,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref265" level="item">
           <did>
             <origination label="Creator">
               <persname/>
@@ -2775,7 +2775,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref266" level="item">
           <did>
             <origination label="Creator">
               <persname/>
@@ -2784,7 +2784,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref267" level="item">
           <did>
             <origination label="Creator">
               <persname/>
@@ -2793,7 +2793,7 @@
             <container type="box">10</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref268" level="item">
           <did>
             <origination label="Creator">
               <persname>Heineman, Alex
@@ -2803,7 +2803,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref269" level="item">
           <did>
             <origination label="Creator">
               <persname>Larkin, Michael G.
@@ -2813,7 +2813,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref270" level="item">
           <did>
             <origination label="Creator">
               <persname>Van Vlack, Ken
@@ -2823,7 +2823,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref271" level="item">
           <did>
             <origination label="Creator">
               <persname>Musorrafiti, Lori
@@ -2833,7 +2833,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref272" level="item">
           <did>
             <origination label="Creator">
               <persname>Breslin, Dennis
@@ -2843,7 +2843,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref273" level="item">
           <did>
             <origination label="Creator">
               <persname>Mason, Keisha
@@ -2853,7 +2853,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref274" level="item">
           <did>
             <origination label="Creator">
               <persname>Kusa, Deborah
@@ -2863,7 +2863,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref275" level="item">
           <did>
             <origination label="Creator">
               <persname>Blakke, John
@@ -2873,7 +2873,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref276" level="item">
           <did>
             <origination label="Creator">
               <persname>Kieran, Alex
@@ -2883,7 +2883,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref277" level="item">
           <did>
             <origination label="Creator">
               <persname>Ricci, Royal D.
@@ -2893,7 +2893,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref278" level="item">
           <did>
             <origination label="Creator">
               <persname>O'Connor, Brian
@@ -2903,7 +2903,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref279" level="item">
           <did>
             <origination label="Creator">
               <persname>Blake, John </persname>
@@ -2912,7 +2912,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref280" level="item">
           <did>
             <origination label="Creator">
               <persname>Landry, Karen
@@ -2922,7 +2922,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref281" level="item">
           <did>
             <origination label="Creator">
               <persname>Roche, John </persname>
@@ -2931,7 +2931,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref282" level="item">
           <did>
             <origination label="Creator">
               <persname>Reeves, Ivy </persname>
@@ -2940,7 +2940,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref283" level="item">
           <did>
             <origination label="Creator">
               <persname>Hecht, Ben I.
@@ -2950,7 +2950,7 @@
             <container type="box">11</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref284" level="item">
           <did>
             <origination label="Creator">
               <persname>Crandall, Jason
@@ -2960,7 +2960,7 @@
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref285" level="item">
           <did>
             <origination label="Creator">
               <persname>Crary, Kami </persname>
@@ -2969,7 +2969,7 @@
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref286" level="item">
           <did>
             <origination label="Creator">
               <persname>Flynn, Matthew
@@ -2979,7 +2979,7 @@
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref287" level="item">
           <did>
             <origination label="Creator">
               <persname>Sousa, AnnMichelle
@@ -2989,7 +2989,7 @@
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref288" level="item">
           <did>
             <origination label="Creator">
               <persname>Roche, John </persname>
@@ -2998,7 +2998,7 @@
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref289" level="item">
           <did>
             <origination label="Creator">
               <persname>unknown</persname>
@@ -3007,7 +3007,7 @@
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref290" level="item">
           <did>
             <origination label="Creator">
               <persname>Anderson, John
@@ -3017,7 +3017,7 @@
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref291" level="item">
           <did>
             <origination label="Creator">
               <persname>Bakke, John </persname>
@@ -3026,7 +3026,7 @@
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref292" level="item">
           <did>
             <origination label="Creator">
               <persname>Murray, Jon<![CDATA[&amp;]]> Lenhart,
@@ -3036,7 +3036,7 @@
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref293" level="item">
           <did>
             <origination label="Creator">
               <persname>O'Hare, James
@@ -3046,7 +3046,7 @@
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref294" level="item">
           <did>
             <origination label="Creator">
               <persname>McNamara, Shannon
@@ -3056,7 +3056,7 @@
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref295" level="item">
           <did>
             <origination label="Creator">
               <persname>Smyle, Alex </persname>
@@ -3065,7 +3065,7 @@
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref296" level="item">
           <did>
             <origination label="Creator">
               <persname>Gallagher, Thomas P.
@@ -3075,7 +3075,7 @@
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref297" level="item">
           <did>
             <origination label="Creator">
               <persname>Marafioti, Pat
@@ -3086,7 +3086,7 @@
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref298" level="item">
           <did>
             <origination label="Creator">
               <persname>Cahill, Bryon
@@ -3096,7 +3096,7 @@
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref299" level="item">
           <did>
             <origination label="Creator">
               <persname>Fredsall, Peter
@@ -3106,7 +3106,7 @@
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref300" level="item">
           <did>
             <origination label="Creator">
               <persname>Eyck, David Ten
@@ -3116,7 +3116,7 @@
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref301" level="item">
           <did>
             <origination label="Creator">
               <persname>Brunner, Susan<![CDATA[&amp;]]> Crecca,
@@ -3126,7 +3126,7 @@
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref302" level="item">
           <did>
             <origination label="Creator">
               <persname>Coppola, Giovanna
@@ -3136,7 +3136,7 @@
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref303" level="item">
           <did>
             <origination label="Creator">
               <persname>Glaze, Anndalena
@@ -3146,7 +3146,7 @@
             <container type="box">12</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref304" level="item">
           <did>
             <origination label="Creator">
               <persname>McEvily, Pete
@@ -3156,7 +3156,7 @@
             <container type="box">13</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref305" level="item">
           <did>
             <origination label="Creator">
               <persname>Freydl, Jeff E.
@@ -3166,7 +3166,7 @@
             <container type="box">13</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref306" level="item">
           <did>
             <origination label="Creator">
               <persname>Fishelmen, Ben
@@ -3176,7 +3176,7 @@
             <container type="box">13</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref307" level="item">
           <did>
             <origination label="Creator">
               <persname>Anderson, Donald
@@ -3186,7 +3186,7 @@
             <container type="box">13</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref308" level="item">
           <did>
             <origination label="Creator">
               <persname>unknown</persname>
@@ -3195,7 +3195,7 @@
             <container type="box">13</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref309" level="item">
           <did>
             <origination label="Creator">
               <persname>Zizzi, Sara </persname>
@@ -3204,7 +3204,7 @@
             <container type="box">13</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref310" level="item">
           <did>
             <origination label="Creator">
               <persname>Fitzpatrick, Diane<![CDATA[&amp;]]>
@@ -3214,7 +3214,7 @@
             <container type="box">13</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref311" level="item">
           <did>
             <origination label="Creator">
               <persname>Larkin, Michael
@@ -3224,7 +3224,7 @@
             <container type="box">13</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref312" level="item">
           <did>
             <origination label="Creator">
               <persname>Serafini, Chris
@@ -3234,7 +3234,7 @@
             <container type="box">13</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref313" level="item">
           <did>
             <origination label="Creator">
               <persname>Curry, Daniel P.
@@ -3244,7 +3244,7 @@
             <container type="box">13</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref314" level="item">
           <did>
             <origination label="Creator">
               <persname>Magdalen, Karyn
@@ -3254,7 +3254,7 @@
             <container type="box">13</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref315" level="item">
           <did>
             <origination label="Creator">
               <persname>Cunney, Don </persname>
@@ -3263,7 +3263,7 @@
             <container type="box">13</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref316" level="item">
           <did>
             <origination label="Creator">
               <persname>Weston, Leslie
@@ -3273,7 +3273,7 @@
             <container type="box">13</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref317" level="item">
           <did>
             <origination label="Creator">
               <persname>Creighton, Sean
@@ -3283,7 +3283,7 @@
             <container type="box">13</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref318" level="item">
           <did>
             <origination label="Creator">
               <persname>Liepis, Marc
@@ -3293,7 +3293,7 @@
             <container type="box">13</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref319" level="item">
           <did>
             <origination label="Creator">
               <persname>MacGowan, Carl
@@ -3303,7 +3303,7 @@
             <container type="box">14</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref320" level="item">
           <did>
             <origination label="Creator">
               <persname>DeFelice, James
@@ -3313,7 +3313,7 @@
             <container type="box">14</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref321" level="item">
           <did>
             <origination label="Creator">
               <persname>Adamski, Meg
@@ -3323,7 +3323,7 @@
             <container type="box">14</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref322" level="item">
           <did>
             <origination label="Creator">
               <persname>Thompson, Scott R.
@@ -3333,7 +3333,7 @@
             <container type="box">14</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref323" level="item">
           <did>
             <origination label="Creator">
               <persname>Flyn, Matthew
@@ -3343,7 +3343,7 @@
             <container type="box">14</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref324" level="item">
           <did>
             <origination label="Creator">
               <persname>McBride, Jon
@@ -3353,7 +3353,7 @@
             <container type="box">14</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref325" level="item">
           <did>
             <origination label="Creator">
               <persname>Montemurrow, Lauren
@@ -3363,7 +3363,7 @@
             <container type="box">14</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref326" level="item">
           <did>
             <origination label="Creator">
               <persname>LeBoeuf, Jennifer
@@ -3373,7 +3373,7 @@
             <container type="box">14</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref327" level="item">
           <did>
             <origination label="Creator">
               <persname>Sabol, Richard
@@ -3383,7 +3383,7 @@
             <container type="box">14</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref328" level="item">
           <did>
             <origination label="Creator">
               <persname>Pomilla, Diane
@@ -3393,7 +3393,7 @@
             <container type="box">14</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref329" level="item">
           <did>
             <origination label="Creator">
               <persname>Begley, Vincent
@@ -3403,7 +3403,7 @@
             <container type="box">14</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref330" level="item">
           <did>
             <origination label="Creator">
               <persname>Ivanoff, Donald N. Jr.
@@ -3413,7 +3413,7 @@
             <container type="box">14</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref331" level="item">
           <did>
             <origination label="Creator">
               <persname>Mulvihill, Michael
@@ -3423,7 +3423,7 @@
             <container type="box">14</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref332" level="item">
           <did>
             <origination label="Creator">
               <persname>Disana, Gina
@@ -3433,7 +3433,7 @@
             <container type="box">14</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref333" level="item">
           <did>
             <origination label="Creator">
               <persname>Anderson, J. Patrick
@@ -3443,7 +3443,7 @@
             <container type="box">14</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref334" level="item">
           <did>
             <origination label="Creator">
               <persname>Speers, Mike
@@ -3453,7 +3453,7 @@
             <container type="box">15</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref335" level="item">
           <did>
             <origination label="Creator">
               <persname>Dwyer, Kevin
@@ -3463,7 +3463,7 @@
             <container type="box">15</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref336" level="item">
           <did>
             <origination label="Creator">
               <persname>Sousa, Shelly
@@ -3473,7 +3473,7 @@
             <container type="box">15</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref337" level="item">
           <did>
             <origination label="Creator">
               <persname>Wing, Terrence
@@ -3483,7 +3483,7 @@
             <container type="box">15</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref338" level="item">
           <did>
             <origination label="Creator">
               <persname>D'amore, Patrick
@@ -3493,7 +3493,7 @@
             <container type="box">15</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref339" level="item">
           <did>
             <origination label="Creator">
               <persname>Hubbs, Michele
@@ -3503,7 +3503,7 @@
             <container type="box">15</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref340" level="item">
           <did>
             <origination label="Creator">
               <persname>Nigrelli, Gianluca
@@ -3513,7 +3513,7 @@
             <container type="box">15</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref341" level="item">
           <did>
             <origination label="Creator">
               <persname>O'Donnell, Rick<![CDATA[&amp;]]>
@@ -3523,7 +3523,7 @@
             <container type="box">15</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref342" level="item">
           <did>
             <origination label="Creator">
               <persname>Curry, Daniel
@@ -3533,7 +3533,7 @@
             <container type="box">15</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref343" level="item">
           <did>
             <origination label="Creator">
               <persname>McCann, Christina
@@ -3543,7 +3543,7 @@
             <container type="box">15</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref344" level="item">
           <did>
             <origination label="Creator">
               <persname>Stepmoroski, Tara
@@ -3554,7 +3554,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref345" level="series">
         <did>
           <unitid>3</unitid>
           <unittitle>3. Videos</unittitle>
@@ -3565,392 +3565,392 @@
         <arrangement>
           <p>Alphabetically by Title</p>
         </arrangement>
-        <c02 level="item">
+        <c02 id="ref346" level="item">
           <did>
             <unittitle>Alan Arkin (2 tapes)</unittitle>
             <container type="box">16</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref347" level="item">
           <did>
             <unittitle>All in the Timing</unittitle>
             <container type="box">16</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref348" level="item">
           <did>
             <unittitle>Anything Goes</unittitle>
             <container type="box">16</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref349" level="item">
           <did>
             <unittitle>Beautiful Thing</unittitle>
             <container type="box">16</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref350" level="item">
           <did>
             <unittitle>Cat on a Hot Tin Roof 3/7/99</unittitle>
             <container type="box">16</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref351" level="item">
           <did>
             <unittitle>Dancing in the End Zone</unittitle>
             <container type="box">16</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref352" level="item">
           <did>
             <unittitle>Dancing at Lughnasa and Stone Soup</unittitle>
             <container type="box">16</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref353" level="item">
           <did>
             <unittitle>Dean Cox Tapes (2)</unittitle>
             <container type="box">16</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref354" level="item">
           <did>
             <unittitle>A Doll's House 3/6/97</unittitle>
             <container type="box">16</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref355" level="item">
           <did>
             <unittitle>The Emperors New Clothes 4/9/97</unittitle>
             <container type="box">16</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref356" level="item">
           <did>
             <unittitle>Eng, 2 + 1 Plays, 12/6/96</unittitle>
             <container type="box">17</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref357" level="item">
           <did>
             <unittitle>ETG 2 + 1 Pays, 12/16/96</unittitle>
             <container type="box">17</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref358" level="item">
           <did>
             <unittitle>ETG Double Bill, 12/7/95</unittitle>
             <container type="box">17</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref359" level="item">
           <did>
             <unittitle>Evening of One Acts</unittitle>
             <container type="box">17</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref360" level="item">
           <did>
             <unittitle>Experimental Theatre, 1993</unittitle>
             <container type="box">17</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref361" level="item">
           <did>
             <unittitle>Experimental Theatre for Dean Cox</unittitle>
             <container type="box">17</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref362" level="item">
           <did>
             <unittitle>Festival of Plays, 1994</unittitle>
             <container type="box">17</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref363" level="item">
           <did>
             <unittitle>Festival of Plays, Spring 1995, Tapes 1<![CDATA[&amp;]]>
 							2</unittitle>
             <container type="box">17</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref364" level="item">
           <did>
             <unittitle>Festival 1995<![CDATA[&amp;]]> Dance Club Pantomime (Fall '95) Hey
 							Big Spender</unittitle>
             <container type="box">17</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref365" level="item">
           <did>
             <unittitle>Festival 1996, Tapes 1<![CDATA[&amp;]]> 2</unittitle>
             <container type="box">17</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref366" level="item">
           <did>
             <unittitle>Festival 1997</unittitle>
             <container type="box">18</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref367" level="item">
           <did>
             <unittitle>Festival 2000</unittitle>
             <container type="box">18</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref368" level="item">
           <did>
             <unittitle>Fiddler on the Roof Tapes 1<![CDATA[&amp;]]> 2, 11/17 -
 							11/18/95</unittitle>
             <container type="box">18</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref369" level="item">
           <did>
             <unittitle>Fiddler on the Roof (one tape)</unittitle>
             <container type="box">18</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref370" level="item">
           <did>
             <unittitle>A Funny Thing Happened on the Way to the Forum
 							11/20/93</unittitle>
             <container type="box">18</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref371" level="item">
           <did>
             <unittitle>The Glass Slipper 4/12/94</unittitle>
             <container type="box">18</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref372" level="item">
           <did>
             <unittitle>Guys and Dolls Tapes 1<![CDATA[&amp;]]> 2, 11/21/96</unittitle>
             <container type="box">18</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref373" level="item">
           <did>
             <unittitle>Humorists, 4/11/95</unittitle>
             <container type="box">18</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref374" level="item">
           <did>
             <unittitle>I Hate Hamlet (2 tapes) 10/30/94</unittitle>
             <container type="box">19</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref375" level="item">
           <did>
             <unittitle>The Importance of Being Ernest 10/15/00</unittitle>
             <container type="box">19</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref376" level="item">
           <did>
             <unittitle>Into the Woods</unittitle>
             <container type="box">19</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref377" level="item">
           <did>
             <unittitle>Joseph and the Amazing Technicolor Dreamcoat (2 tapes)
 							11/20/97</unittitle>
             <container type="box">19</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref378" level="item">
           <did>
             <unittitle>Lend Me a Tenor 10/15/93</unittitle>
             <container type="box">19</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref379" level="item">
           <did>
             <unittitle>Lessons and Carols, 12/14/96</unittitle>
             <container type="box">19</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref380" level="item">
           <did>
             <unittitle>Love Letters May 1995</unittitle>
             <container type="box">19</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref381" level="item">
           <did>
             <unittitle>Love, Sex, and the IRS 10/15/95</unittitle>
             <container type="box">19</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref382" level="item">
           <did>
             <unittitle>Machinal Fall 1997</unittitle>
             <container type="box">19</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref383" level="item">
           <did>
             <unittitle>Marvin's Room 2/27/97</unittitle>
             <container type="box">19</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref384" level="item">
           <did>
             <unittitle>Me and My Girl (2 tapes) 11/20/94</unittitle>
             <container type="box">20</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref385" level="item">
           <did>
             <unittitle>Moon Over Buffalo 10/9/97</unittitle>
             <container type="box">20</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref386" level="item">
           <did>
             <unittitle>The Mousetrap (2 tapes) 3/2/96</unittitle>
             <container type="box">20</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref387" level="item">
           <did>
             <unittitle>Noises Off (2 tapes) 2/3-5/95</unittitle>
             <container type="box">20</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref388" level="item">
           <did>
             <unittitle>One Acts, 12/5/98</unittitle>
             <container type="box">20</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref389" level="item">
           <did>
             <unittitle>Prelude to a Kiss 2/10/96</unittitle>
             <container type="box">20</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref390" level="item">
           <did>
             <unittitle>Present Laughter (2 tapes) 10/11/98</unittitle>
             <container type="box">20</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref391" level="item">
           <did>
             <unittitle>Robin Hood (Camera Two)</unittitle>
             <container type="box">20</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref392" level="item">
           <did>
             <unittitle>Robin Hood (Camera Two)</unittitle>
             <container type="box">21</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref393" level="item">
           <did>
             <unittitle>Rumors 10/11/96</unittitle>
             <container type="box">21</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref394" level="item">
           <did>
             <unittitle>Rumplestiltskin (2 tapes) 3/31/96</unittitle>
             <container type="box">21</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref395" level="item">
           <did>
             <unittitle>Six Characters in Search of an Author 2/14/96</unittitle>
             <container type="box">21</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref396" level="item">
           <did>
             <unittitle>Stone Soup 3/29/98</unittitle>
             <container type="box">21</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref397" level="item">
           <did>
             <unittitle>A Streecar Named Desire</unittitle>
             <container type="box">21</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref398" level="item">
           <did>
             <unittitle>Talk Radio</unittitle>
             <container type="box">21</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref399" level="item">
           <did>
             <unittitle>Taming of the Shrew 4/7 - 4/9/?</unittitle>
             <container type="box">21</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref400" level="item">
           <did>
             <unittitle>To Fit the Cloth</unittitle>
             <container type="box">21</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref401" level="item">
           <did>
             <unittitle>Tom Foolery</unittitle>
             <container type="box">21</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref402" level="item">
           <did>
             <unittitle>Triple Bill, MCCTA, Identity Crisis, The Room,<![CDATA[&amp;]]>
 							Actors Nightmare 2/17/94</unittitle>
             <container type="box">22</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref403" level="item">
           <did>
             <unittitle>Vagina Monologues</unittitle>
             <container type="box">22</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref404" level="item">
           <did>
             <unittitle>The Vagina Monologues 2/14/99</unittitle>
             <container type="box">22</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref405" level="item">
           <did>
             <unittitle>A View From the Bridge 2/12/00</unittitle>
             <container type="box">22</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref406" level="item">
           <did>
             <unittitle>West Side Story 11/21/98</unittitle>
             <container type="box">22</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref407" level="item">
           <did>
             <unittitle>Who's Afraid of Virginia Woolf? (2 tapes)</unittitle>
             <container type="box">22</container>
           </did>
         </c02>
-        <c02 level="item">
+        <c02 id="ref408" level="item">
           <did>
             <unittitle>World Goes Round 3/8/00</unittitle>
             <container type="box">22</container>
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref409" level="series">
         <did>
           <unitid>4</unitid>
           <unittitle>4. Published Plays, Musicals, and Screenplays (arranged by call

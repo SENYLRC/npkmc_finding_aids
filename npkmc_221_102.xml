@@ -160,7 +160,7 @@
       </p>
     </relatedmaterial>
     <dsc type="combined">
-      <c01 level="series">
+      <c01 id="ref1" level="series">
         <did>
           <unitid>1</unitid>
           <unittitle>1. Testimony</unittitle>
@@ -177,28 +177,28 @@
         <arrangement>
           <p>Roughly chronological</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref2" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Testimony - Joseph J.A. Jessel</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref3" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Exhibits Accompanying Testimony of Staff Witness Joseph J.A.</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref4" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Testimony - Gerald R. Wilson, Jack M. Shepley, John M.</unittitle>
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref5" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Testimony - Morris H. Bannister, Thomas C. Duncan, and William H.
@@ -206,7 +206,7 @@
             <container type="box">1</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref6" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Testimony - Harold A. Peterson and M.L. Waring</unittitle>
@@ -214,7 +214,7 @@
           </did>
         </c02>
       </c01>
-      <c01 level="series">
+      <c01 id="ref7" level="series">
         <did>
           <unitid>2</unitid>
           <unittitle>2. Legal Briefs</unittitle>
@@ -231,7 +231,7 @@
         <arrangement>
           <p>Roughly chronological</p>
         </arrangement>
-        <c02>
+        <c02 id="ref8">
           <did>
             <container type="folder">1</container>
             <unittitle>Opinion # 452-B on the Cornwall Project Overhead Transmission
@@ -239,7 +239,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref9">
           <did>
             <container type="folder">2</container>
             <unittitle>Brief of Applicant Con E/d after further Hearings on Remand
@@ -247,21 +247,21 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref10">
           <did>
             <container type="folder">3</container>
             <unittitle>Commission Staff Brief, 8/14/67</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref11">
           <did>
             <container type="folder">4</container>
             <unittitle>Commission Staff Reply Brief, 9/5/67</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref12">
           <did>
             <container type="folder">5</container>
             <unittitle>Opinion<![CDATA[&amp;]]>Order Issuing License<![CDATA[&amp;]]>
@@ -269,7 +269,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref13">
           <did>
             <container type="folder">6</container>
             <unittitle>Opinion on Remanded Issues Regarding Location of Primary Lines
@@ -278,7 +278,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref14">
           <did>
             <container type="folder">7</container>
             <unittitle>Con Ed - Presiding Examiner’s initial decision in Remanding
@@ -286,21 +286,21 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref15">
           <did>
             <container type="folder">8</container>
             <unittitle>Brief on Behalf of SHPC, 10/28/68</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref16">
           <did>
             <container type="folder">9</container>
             <unittitle>Presiding Examiner’s Initial Decision, 8/6/68</unittitle>
             <container type="box">2</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref17">
           <did>
             <container type="folder">10</container>
             <unittitle>Presiding Examiner’s Initial Decision in Remanded
@@ -308,7 +308,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref18">
           <did>
             <container type="folder">11</container>
             <unittitle>Presiding Examiner’s Initial Decision …on an Application for a
@@ -316,7 +316,7 @@
             <container type="box">2</container>
           </did>
         </c02>
-        <c02>
+        <c02 id="ref19">
           <did>
             <container type="folder">12</container>
             <unittitle>Reply Brief on Behalf of SHPC Intervenor</unittitle>
@@ -325,7 +325,7 @@
         </c02>
       </c01>
       <!-- Did all of the things. Corrected spacing, reordered tags, correcting of did, creation of date tags. -->
-      <c01 level="series">
+      <c01 id="ref20" level="series">
         <did>
           <unitid>3</unitid>
           <unittitle>3. Studies, Publicity Materials, and Stenographer’s Reports</unittitle>
@@ -344,7 +344,7 @@
         <arrangement>
           <p>Stenographer’s Transcripts organized by volume number.</p>
         </arrangement>
-        <c02 level="file">
+        <c02 id="ref21" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Presiding Examiner’s Initial Decision…on Application for
@@ -352,7 +352,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref22" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Electric Power in the Northeast</unittitle>
@@ -360,7 +360,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref23" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Recreation Proposal - Cornwall Pumped Storage Project
@@ -368,7 +368,7 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref24" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Study of the Impact of Nuclear Power Plants on the Hudson River
@@ -376,189 +376,189 @@
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref25" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Stenographer’s Report - Vol. 32A, Part 2 of 3</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref26" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Stenographer’s Report - Vol. 32B Part 3 of 3</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref27" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Stenographer’s Report - Vol. 33, Part 1 of 2</unittitle>
             <container type="box">3</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref28" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Stenographer’s Report - Vol. 34, Part 1 of 2</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref29" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Stenographer’s Report - Vol. 34A, Part 2 of 2</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref30" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Stenographer’s Report - Vol. 36</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref31" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Stenographer’s Report - Vol. 38</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref32" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Stenographer’s Report - Vol. 39</unittitle>
             <container type="box">4</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref33" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Stenographer’s Report - Vol. 41 (Portion)</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref34" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Stenographer’s Report - Vol. 41</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref35" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Stenographer’s Report - Vol. 42</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref36" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Stenographer’s Report - Vol. 43</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref37" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Stenographer’s Report - Vol. 45</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref38" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Stenographer’s Report - Vol. 46</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref39" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Stenographer’s Report - Vol. 47</unittitle>
             <container type="box">5</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref40" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Stenographer’s Report - Vol. 49</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref41" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Stenographer’s Report - Vol. 51</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref42" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Stenographer’s Report - Vol. 52</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref43" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Stenographer’s Report - Vol. 53</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref44" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Stenographer’s Report - Vol. 54</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref45" level="file">
           <did>
             <container type="folder">6</container>
             <unittitle>Stenographer’s Report - Vol. 55</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref46" level="file">
           <did>
             <container type="folder">7</container>
             <unittitle>Stenographer’s Report - Vol. 56</unittitle>
             <container type="box">6</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref47" level="file">
           <did>
             <container type="folder">1</container>
             <unittitle>Stenographer’s Report - Vol. 57</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref48" level="file">
           <did>
             <container type="folder">2</container>
             <unittitle>Stenographer’s Report - Vol. 58</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref49" level="file">
           <did>
             <container type="folder">3</container>
             <unittitle>Stenographer’s Report -Vol. 59</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref50" level="file">
           <did>
             <container type="folder">4</container>
             <unittitle>Stenographer’s Report - Vol. 60</unittitle>
             <container type="box">7</container>
           </did>
         </c02>
-        <c02 level="file">
+        <c02 id="ref51" level="file">
           <did>
             <container type="folder">5</container>
             <unittitle>Stenographer’s Report - Vol. 61</unittitle>
