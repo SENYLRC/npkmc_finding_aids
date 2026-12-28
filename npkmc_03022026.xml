@@ -1,0 +1,1078 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ead xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:isbn:1-931666-22-9" xmlns:ns2="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 https://www.loc.gov/ead/ead.xsd">
+<!-- Header portion of EAD -->
+<eadheader langencoding="iso639-2b" scriptencoding="iso15924" repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601">
+	<eadid countrycode="US" mainagencycode="US-NPkMC" url="http://www.marist.edu">npk mc_03022026</eadid>
+	<filedesc>
+		<titlestmt>
+			<titleproper>1956 Yale University Olympic Crew Collection</titleproper>
+			<author>Processed by: Elizabeth Clarke and Ann Sandri, 2025; Finding Aid Encoded by: Myren Mitchell, 2026</author>
+		</titlestmt>
+		<publicationstmt>
+			<publisher>Marist University <lb/>Archives and Special Collections </publisher>
+			<address>
+				<addressline>3399 North Road <lb/>Poughkeepsie, NY 12601 <lb/>Phone: 845-575-5217 <lb/>Fax: 845-575-3150 <lb/>Email: library.archives@marist.edu<lb/>Website: https://archives.marist.edu/</addressline>
+			</address>
+			<date type="publication" normal="2026-02-03">February 3, 2026</date>
+		</publicationstmt>
+	</filedesc>
+	<profiledesc>
+		<creation>Myren Mitchell
+			<date normal="2026-02-03">February 3, 2026</date>
+		</creation>
+		<langusage>Finding aid written in <language langcode="eng" scriptcode="Latn"> English</language></langusage>
+		<descrules><abbr>DACS</abbr>Describing Archives: A Content Standard. Chicago: Society of American Archivists, 2013.</descrules>
+	</profiledesc>
+</eadheader>
+<!-- Archival Description portion of EAD -->
+<archdesc level="collection">
+	<did>
+		<unittitle label="title">1956 Yale University Olympic Crew Collection</unittitle>
+		<physdescset>
+			<physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+				<quantity>4</quantity>
+				<unittype>linear feet</unittype>
+			</physdescstructured>
+		</physdescset>
+		<langmaterial>
+			<language langcode="eng">English</language>
+		</langmaterial>
+		<abstract></abstract>
+		<unitdatestructured unitdatetype="inclusive">
+			<daterange>
+				<fromdate standarddate="1952">1952</fromdate>
+				<todate standarddate="2025">2025</todate>
+			</daterange>
+		</unitdatestructured>
+		<repository>
+			<corpname>
+				<part>Marist University Archives and Special Collections</part>
+			</corpname>
+			<address>
+				<addressline>James A. Cannavino Library, First Floor, Room 134</addressline>
+				<addressline>3399 North Road</addressline>
+				<addressline>Poughkeepsie</addressline>
+				<addressline>New York</addressline>
+				<addressline>12601</addressline>
+				<addressline>United States</addressline>
+			</address>
+		</repository>	
+	</did>
+	<accessrestrict>
+		<p>There are no restrictions in this collection.</p>
+	</accessrestrict>
+	<userestrict>
+		<p>Individuals requesting reproductions expressly assume the responsibility for compliance with all pertinent provisions of the Copyright Act, 17 U.S.C. ss101 et seq. Patrons further agree to indemnify and hold harmless the Marist College Archives and Special Collections and its staff in connection with any disputes arising from the Copyright Act, over the reproduction of material at the request of patrons. For more information please visit the following website: http://www.loc.gov/copyright/title17/.</p>
+	</userestrict>
+	<bioghist>
+		<p>Yale University has a long tradition of producing outstanding rowing teams, the 1956 Yale Varsity crew numbers amongst their best. This crew included Thomas Charlton, bow and Captain, Dave Wight, #2, John Cooke, #3, Don Beer, #4, Charles Grimes, #5, Caldwell ‘Ess’ Esselstyn, #6, Dick “Rusty” Wailes, #7, Bob Morey, stroke, and Bill Becklean, coxswain. They had a highly successful 1955-1956 season, finishing it with a victory in the historic Harvard-Yale Race. They then went on to the Olympic trials at Syracuse and beat out crews from Cornell University, the United States Naval Academy and the University of Washington for the honor of the representing the United States at the 1956 Olympic held in Melbourne, Australia. Several members of the crew graduated that year and postponed their plans for military service and graduate school to compete.</p>
+		<p>The crew traveled to Australia, with a stopover in Hawaii in November 1956. Once in Australia, they traveled to Lake Wendouree at Ballarat where all Olympic rowing competitions took place. In the first round, the crew lost to Australia and Canada but finished first in their repechage round. They triumphed again in the semi-final round on November 26. The Eights finals were held on November 27 and initially, it seemed like Australia would win the day, the Yale crew won gold beating out Canada and Australia.</p>
+		<p>Post Olympics and after the graduation of Thomas Charlton, Dave Wight, and Caldwell ‘Ess’ Esselstyn, the other members of the crew continued rowing for Yale, and the crew went to the Royal Henley Regatta in 1957. The crew made it to the finals for the Grand Challenge Cup, ultimately losing a hard-fought race to Cornell. By 1958, all other members of the crew graduated from Yale though many remained involved in rowing including Thomas Charlton and William “Bill” Becklean. Charlton competed in several major rowing contests in his post-university career.</p>
+		<p>The 1956 Olympic crew’s victory was recognized around the world but by the rowing community when the entire crew and their coach, James “Jim” Ratchschmidt in 1958.</p>
+	</bioghist>
+	<scopecontent>
+		<p>The 1956 Yale University Olympic Crew Collection consists of newspaper clippings, photographs and 35mm slides, magazines, programs, and scrapbooks related to the 1956 Melbourne Olympics, Yale University rowing and rowing post 1956 Olympics. </p>
+	</scopecontent>
+	<prefercite>
+		<p>[Description of item, date, location of item in order of series, box number, folder number], in the Lowell Thomas Jr. Audio Tape Collection, Archives and Special Collections, James A. Cannavino Library, Marist University</p>
+	</prefercite>
+	<arrangement>
+		<p>This collection is organized into five series: 1. Olympics, 2. The 1956 Yale University Crew, 3. Yale University Rowing, 4. Graphic Materials, 5. Administrative Files</p>
+	</arrangement>
+	<acqinfo>
+		<p></p>
+	</acqinfo>
+	<accruals>
+		<p>No accruals are expected.</p>
+	</accruals>
+	<relatedmaterial>
+		<p>Thomas E. Weil Rowing History Collection</p>
+	</relatedmaterial>
+	<dsc>
+		<c01 level="series">
+			<did>
+				<unittitle>1. Olympics</unittitle>
+			</did>
+			<scopecontent>
+				<p>Includes all published and unpublished materials regarding the 1956 Melbourne Olympics, the Yale crew’s travel and performance in Australia, and other Olympic rowers. Also includes materials about rowing at other Olympics.</p>
+			</scopecontent>
+			<c02 level="item">
+				<did>
+					<unittitle>Correspondence regarding Thomas Charlton’s participation in the Olympic Trials</unittitle>
+					<unitdate normal="1955-12-03/1955-12-14">1955 December 3-14</unitdate>
+					<container type="box">1</container>
+					<container type="item">1</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Newspaper Clippings [photocopy of several articles] [oversize]</unittitle>
+					<unitdate normal="1956">1956</unitdate>
+					<container type="box">1</container>
+					<container type="item">2</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Scrapbook pages with Newspaper clippings</unittitle>
+					<unitdate normal="1956-05-03/1956-11-28">1956 May 3-November 28</unitdate>
+					<container type="box">1</container>
+					<container type="item">3</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Rowing News – Olympic Tryout Issue</unittitle>
+					<unitdate normal="1956-07">1956 July</unitdate>
+					<container type="box">1</container>
+					<container type="item">4</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Newspaper Clippings</unittitle>
+					<unitdate normal="1956-07-01/1957-08-27">1956 July 1 – 1957 August 27</unitdate>
+					<container type="box">1</container>
+					<container type="item">5</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Letter from Tom Bolles regarding Olympics travel specifics</unittitle>
+					<unitdate normal="1956-07-26">1956 July 26</unitdate>
+					<container type="box">1</container>
+					<container type="item">6</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Memorandum to members of U.S. Olympic Team</unittitle>
+					<unitdate normal="1956-07-26">1956 July 26</unitdate>
+					<container type="box">1</container>
+					<container type="item">7</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>U.S. Olympic Committee letter and insurance form for Thomas Charton</unittitle>
+					<unitdate normal=""></unitdate>
+					<container type="box">1</container>
+					<container type="item">8</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Yale University form letter to Olympic Crew substitutes</unittitle>
+					<unitdate normal="1956-08-02">1956 August 2</unitdate>
+					<container type="box">1</container>
+					<container type="item">9</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Australia… Your Host booklet</unittitle>
+					<unitdate normal="1956-09">1956 September</unitdate>
+					<container type="box">1</container>
+					<container type="item">10</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Newspaper Clippings [oversize]</unittitle>
+					<unitdate normal="1956-09/1956-11">1956 September-November</unitdate>
+					<container type="box">1</container>
+					<container type="item">11</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Clipping of the Yale Olympic Champions sent to Thomas Charlton in 1961</unittitle>
+					<unitdate normal="1956-11">1956 November</unitdate>
+					<container type="box">1</container>
+					<container type="item">12</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>“Rowing” – Sports Illustrated</unittitle>
+					<unitdate normal="1956-11-19">1956 November 19</unitdate>
+					<container type="box">1</container>
+					<container type="item">13</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Olympic Games Melbourne 1956 Opening Ceremony program</unittitle>
+					<unitdate normal="1956-11-22">1956 November 22</unitdate>
+					<container type="box">1</container>
+					<container type="item">14</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>“The Spirit of Melbourne” – Sports Illustrated</unittitle>
+					<unitdate normal="1956-11-26">1956 November 26</unitdate>
+					<container type="box">1</container>
+					<container type="item">15</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Amateur Athlete – Off to Melbourne issue</unittitle>
+					<unitdate normal="1956-12">1956 December</unitdate>
+					<container type="box">1</container>
+					<container type="item">16</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Rowing News – Olympic Issue</unittitle>
+					<unitdate normal="1956-12">1956 December</unitdate>
+					<container type="box">1</container>
+					<container type="item">17</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>“World’s Eye on Sport” – Sports Illustrated</unittitle>
+					<unitdate normal="1956-12-03">1956 December 3</unitdate>
+					<container type="box">1</container>
+					<container type="item">18</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>“Agonies of Victory for Comeback Crew” – Life Magazine [oversize]</unittitle>
+					<unitdate normal="1956-12-10">1956 December 10</unitdate>
+					<container type="box">1</container>
+					<container type="item">19</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>“The Melbourne Olympics” – Sports Illustrated</unittitle>
+					<unitdate normal="1956-12-10">1956 December 10</unitdate>
+					<container type="box">1</container>
+					<container type="item">20</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>“Olympic Medalists” – Sports Illustrated</unittitle>
+					<unitdate normal="1956-12-17">1956 December 17</unitdate>
+					<container type="box">2</container>
+					<container type="item">21</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>“They Also Served” – Sports Illustrated</unittitle>
+					<unitdate normal="1956-12-24">1956 December 24</unitdate>
+					<container type="box">2</container>
+					<container type="item">22</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>National Association Amateur Oarsman Official 1957 Guide</unittitle>
+					<unitdate normal="1957">1957</unitdate>
+					<container type="box">2</container>
+					<container type="item">23</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Olympic Games 1956 Official Report by British Olympic Association</unittitle>
+					<unitdate normal="1957">1957</unitdate>
+					<container type="box">2</container>
+					<container type="item">24</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Correspondence addressed to William Becklean</unittitle>
+					<unitdate normal="1957/2013">1957-2013</unitdate>
+					<container type="box">2</container>
+					<container type="item">25</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Australian Amateur Rowing Council Rowing Report XVIth Olympiad </unittitle>
+					<unitdate normal="1957-11-23/1957-11-27">1957 November 23-27</unitdate>
+					<container type="box">2</container>
+					<container type="item">26</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>“Melbourne: A Human Story” – Sports Illustrated</unittitle>
+					<unitdate normal="1957-01-07">1957 January 7</unitdate>
+					<container type="box">2</container>
+					<container type="item">27</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>“’Twas a Motley But Wondrous Crew” article</unittitle>
+					<unitdate normal="">1964 July 14</unitdate>
+					<container type="box">2</container>
+					<container type="item">28</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>“U.S. Oarsmen Fail to Win in Seven Olympic Finals: Harvard Finishes Last” – New York Times [oversize]</unittitle>
+					<unitdate normal="1968-10-20">1968 October 20</unitdate>
+					<container type="box">2</container>
+					<container type="item">29</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>“Off With a Bang!” – Savannah News Press [oversize]</unittitle>
+					<unitdate normal="1996-07-20">1996 July 20</unitdate>
+					<container type="box">2</container>
+					<container type="item">30</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>“Feel No Pain” – The New Yorker</unittitle>
+					<unitdate normal="1996-07-22">1996 July 22</unitdate>
+					<container type="box">2</container>
+					<container type="item">31</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Email exchange regarding 1996 Atlanta Olympic results</unittitle>
+					<unitdate normal="1996-07-29">1996 July 29</unitdate>
+					<container type="box">2</container>
+					<container type="item">32</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Printout of article regarding 1996 Atlanta Olympic Rowing results</unittitle>
+					<unitdate normal="1996-08-18">1996 August 18</unitdate>
+					<container type="box">2</container>
+					<container type="item">33</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>National Rowing Foundation 1956 Yale Olympic Champion Eight Celebration Dinner menu</unittitle>
+					<unitdate normal="1997-10-17">1997 October 17</unitdate>
+					<container type="box">2</container>
+					<container type="item">34</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>“The Eights Final 1956 Olympics” – The Age [oversize]</unittitle>
+					<unitdate normal="2006-11-18">2006 November 18</unitdate>
+					<container type="box">2</container>
+					<container type="item">35</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Printout of Wikipedia article “Rowing at the 1956 Summer Olympics” </unittitle>
+					<unitdate normal="2011-10-05">2011 October 5</unitdate>
+					<container type="box">2</container>
+					<container type="item">36</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Tea Towel – Australian Project [oversize]</unittitle>
+					<unitdate>undated</unitdate>
+					<container type="box">2</container>
+					<container type="item">37</container>
+				</did>
+			</c02>
+		</c01>
+		<c01 level="series">
+			<did>
+				<unittitle>2. The 1956 Yale University Crew</unittitle>
+			</did>
+			<scopecontent>
+				<p>Materials about individual members of the 1956 Yale crew before and after the Olympics including newspaper clippings, obituaries, and more. Histories of the crew are also included in this series.</p>
+			</scopecontent>
+			<c02 level="item">
+				<did>
+					<unittitle>“Exeter in the Olympic Rowing Trials” – Phillips Exeter Bulletin</unittitle>
+					<unitdate normal="1952-11">1952 November</unitdate>
+					<container type="box">2</container>
+					<container type="item">38</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Newspaper Clipping regarding crew members in their hometown newspapers</unittitle>
+					<unitdate normal="1955/1956">1955-1956</unitdate>
+					<container type="box">2</container>
+					<container type="item">39</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Have Oar Will Travel or A Short History of The Yale Crew of 1956 by Tom Mendenhall </unittitle>
+					<unitdate normal="1957">1957</unitdate>
+					<container type="box">2</container>
+					<container type="item">40</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Newspaper Clippings regarding Thomas Charlton post 1956 Olympics</unittitle>
+					<unitdate normal="1958/1972">1958-1972</unitdate>
+					<container type="box">2</container>
+					<container type="item">41</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Newspaper Clippings regarding Thomas Charlton post 1956 Olympics [oversize]</unittitle>
+					<unitdate normal="1959/1968">1959-1968</unitdate>
+					<container type="box">2</container>
+					<container type="item">42</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Newspaper Clippings regarding Thomas Charlton rowing with the Potomac Boat Club [oversize]</unittitle>
+					<unitdate normal="1960/1970">1960s-1970s</unitdate>
+					<container type="box">2</container>
+					<container type="item">43</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Correspondence addressed to Thomas Charlton</unittitle>
+					<unitdate normal="1981/2002">1981-2002</unitdate>
+					<container type="box">2</container>
+					<container type="item">44</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Obituaries and Memorials - James S. Rathschmidt</unittitle>
+					<unitdate normal="1992/1993">1992-1993</unitdate>
+					<container type="box">2</container>
+					<container type="item">45</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Obituaries and Memorials - Gennaro "jerry" Romano</unittitle>
+					<unitdate normal="1997-06/1997-08">1997 June - August</unitdate>
+					<container type="box">2</container>
+					<container type="item">46</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>The 1956 Yale Olympic Crew "Press On Regardless" by Richard "Rusty" Wailes</unittitle>
+					<unitdate normal="2001">2001</unitdate>
+					<container type="box">2</container>
+					<container type="item">47</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>"Press on Regardless - The '56 Olympic Crew" by Richard "Rusty" Wailes</unittitle>
+					<unitdate normal="2007">2007</unitdate>
+					<container type="box">2</container>
+					<container type="item">48</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Obituaries and Memorials - Art McKinley</unittitle>
+					<unitdate normal="2009-08">2009 August</unitdate>
+					<container type="box">2</container>
+					<container type="item">49</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>The Right Plae, The Right Time by David H. Wight</unittitle>
+					<unitdate normal="2017">2017</unitdate>
+					<container type="box">2</container>
+					<container type="item">50</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Obituaries and Memorials - David Wight</unittitle>
+					<unitdate normal="2017-11">2017 November</unitdate>
+					<container type="box">2</container>
+					<container type="item">51</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Press on Regardless - A History of the 19586 Yale Olympic Crew by William Becklean</unittitle>
+					<unitdate normal="2025-03">2025 March</unitdate>
+					<container type="box">2</container>
+					<container type="item">52</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Speech and Notes on the 1956 Olympics - unknown author</unittitle>
+					<unitdate>undated</unitdate>
+					<container type="box">2</container>
+					<container type="item">53</container>
+				</did>
+			</c02>
+		</c01>
+		<c01 level="series">
+			<did>
+				<unittitle>3. Yale University Rowing</unittitle>
+			</did>
+			<scopecontent>
+				<p>Newspaper clippings, other media coverage, and memorabilia of the Yale University crew dating from 1953-1958. Also includes programs from competitions and news coverage on Yale's competitors.</p>
+			</scopecontent>
+			<c02 level="item">
+				<did>
+					<unittitle>Yale Crew Scrapbook [oversize]</unittitle>
+					<unitdate normal="1953/1964">1953-1964</unitdate>
+					<container type="box">3</container>
+					<container type="item">54</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Newspaper Clippings</unittitle>
+					<unitdate normal="1955">1955</unitdate>
+					<container type="box">3</container>
+					<container type="item">55</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Newspaper Clippings [oversize]</unittitle>
+					<unitdate normal="1955">1955</unitdate>
+					<container type="box">3</container>
+					<container type="item">56</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Potomac Regatta program</unittitle>
+					<unitdate normal="1955-05-14">1955 May 14</unitdate>
+					<container type="box">3</container>
+					<container type="item">57</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>"Ready All? Row!" - Sport Illustrated</unittitle>
+					<unitdate normal="1955-06-20">1955 June 20</unitdate>
+					<container type="box">3</container>
+					<container type="item">58</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Newspaper Clippings</unittitle>
+					<unitdate normal="1956/1957">1956-1957</unitdate>
+					<container type="box">3</container>
+					<container type="item">59</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Newspaper Clippings [oversize]</unittitle>
+					<unitdate normal="1956/1957">1956-19573</unitdate>
+					<container type="box">3</container>
+					<container type="item">60</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Yale Crew booklets</unittitle>
+					<unitdate normal="1956/1960">1956-1960</unitdate>
+					<container type="box">3</container>
+					<container type="item">61</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>"King of the River" - Sports Illustrated</unittitle>
+					<unitdate normal="1956-05-21">1956 May 21</unitdate>
+					<container type="box">3</container>
+					<container type="item">62</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Yale Alumni Magazine</unittitle>
+					<unitdate normal="1956-11">1956 November</unitdate>
+					<container type="box">3</container>
+					<container type="item">63</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Yale Varsity Crew - statistics and photos</unittitle>
+					<unitdate normal="1957">1957</unitdate>
+					<container type="box">3</container>
+					<container type="item">64</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>"Henley Forever" - Sports Illustrated</unittitle>
+					<unitdate normal="1957-06-24">1957 June 24</unitdate>
+					<container type="box">3</container>
+					<container type="item">65</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Henley Royal Regatta programs</unittitle>
+					<unitdate normal="1957-07-03/1957-07-06">1957 July 3-6</unitdate>
+					<container type="box">3</container>
+					<container type="item">66</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>"Big Red Takes It All" - Sports Illustrated</unittitle>
+					<unitdate normal="1957-07-15">1957 July 15</unitdate>
+					<container type="box">3</container>
+					<container type="item">67</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Newspaper Clippings</unittitle>
+					<unitdate normal="1958">1958</unitdate>
+					<container type="box">3</container>
+					<container type="item">68</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Newspaper Clippings [oversize]</unittitle>
+					<unitdate normal="1958">1958</unitdate>
+					<container type="box">3</container>
+					<container type="item">69</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Programs - Harvard/Yale Regatta</unittitle>
+					<unitdate normal="1958/2018">1958-2018</unitdate>
+					<container type="box">3</container>
+					<container type="item">70</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>"The Crew to Beat: Jim's Cultured Yales" - Sports Illustrated</unittitle>
+					<unitdate normal="1958-05-05">1958 May 5</unitdate>
+					<container type="box">3</container>
+					<container type="item">71</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>"Joe Burk's Blinking Black Box" - Sports Illustrated</unittitle>
+					<unitdate normal="1966-05-06">1966 June 6</unitdate>
+					<container type="box">3</container>
+					<container type="item">72</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Newspaper Clippings [oversize]</unittitle>
+					<unitdate normal="1965/1968">1965-1968</unitdate>
+					<container type="box">3</container>
+					<container type="item">73</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Head of the Charles program</unittitle>
+					<unitdate normal="1968-10-27">1968 October 27</unitdate>
+					<container type="box">3</container>
+					<container type="item">74</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>150th Yale Crew Anniversary</unittitle>
+					<unitdate normal="1992/1993">1992-1993</unitdate>
+					<container type="box">3</container>
+					<container type="item">75</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>"Upstream Warrior" - Harvard Magazine</unittitle>
+					<unitdate normal="1996-05/1996-06">1996 May-June</unitdate>
+					<container type="box">3</container>
+					<container type="item">76</container>
+				</did>
+			</c02>
+		</c01>
+		<c01 level="series">
+			<did>
+				<unittitle>4. Graphic Materials</unittitle>
+			</did>
+			<scopecontent>
+				<p>Photographs and slides of the 1956 Yale University crew depicting practice, competition, their travel to and from the Olympics, and the Olympics. Photographs of their involvement in rowing post Yale University are also included.</p>
+			</scopecontent>
+			<c02 level="item">
+				<did>
+					<unittitle>St. Paul's School crew team portrait</unittitle>
+					<unitdate normal="1951">1951</unitdate>
+					<container type="box">4</container>
+					<container type="item">77</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Yale Crew photo book Volume 1</unittitle>
+					<unitdate normal="1953/1956">1953-1956</unitdate>
+					<container type="box">4</container>
+					<container type="item">78</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Yale Crew photo book Volume 2</unittitle>
+					<unitdate normal="1953/1956">1953-1956</unitdate>
+					<container type="box">4</container>
+					<container type="item">79</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Eastern Sprints, Washington, D.C.</unittitle>
+					<unitdate normal="1955">1955</unitdate>
+					<container type="box">4</container>
+					<container type="item">80</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Gales Ferry Freshmen</unittitle>
+					<unitdate normal="1955">1955</unitdate>
+					<container type="box">4</container>
+					<container type="item">81</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Gales Ferry JV and Varsity</unittitle>
+					<unitdate normal="1955">1955</unitdate>
+					<container type="box">4</container>
+					<container type="item">82</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Captains and Coach of Yale Crew [left to right: Steve Reynolds '55, Thomas Charlton '56, Ken Reynolds '54, Coach Jim Ratchschmidt in back]</unittitle>
+					<unitdate normal="1955-06">1955 June</unitdate>
+					<container type="box">4</container>
+					<container type="item">83</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Workouts</unittitle>
+					<unitdate normal="1956">1956</unitdate>
+					<container type="box">4</container>
+					<container type="item">84</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Derby Day</unittitle>
+					<unitdate normal="1956">1956</unitdate>
+					<container type="box">4</container>
+					<container type="item">85</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Eastern Sprints, Washington, D.C.</unittitle>
+					<unitdate normal="1956">1956</unitdate>
+					<container type="box">4</container>
+					<container type="item">86</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Yale - Harvard Race</unittitle>
+					<unitdate normal="1956">1956</unitdate>
+					<container type="box">4</container>
+					<container type="item">87</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Olympic Trials workouts - heats</unittitle>
+					<unitdate normal="1956">1956</unitdate>
+					<container type="box">5</container>
+					<container type="item">88</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Olympic Trials - Finals</unittitle>
+					<unitdate normal="1956">1956</unitdate>
+					<container type="box">5</container>
+					<container type="item">89</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Olympic Games - New York to Los Angeles</unittitle>
+					<unitdate normal="1956">1956</unitdate>
+					<container type="box">5</container>
+					<container type="item">90</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Olympic Games - Leaving Los Angeles arrive Hawaii</unittitle>
+					<unitdate normal="1956">1956</unitdate>
+					<container type="box">5</container>
+					<container type="item">91</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Olympic Games - Hawaii</unittitle>
+					<unitdate normal="1956">1956</unitdate>
+					<container type="box">5</container>
+					<container type="item">92</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Thomas Charlton at Royal Hawaiian Hotel</unittitle>
+					<unitdate normal="1956">1956</unitdate>
+					<container type="box">5</container>
+					<container type="item">93</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>William Becklean at Royal Hawaiian Hotel</unittitle>
+					<unitdate normal="1956">1956</unitdate>
+					<container type="box">5</container>
+					<container type="item">94</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Olympic Games - Depart Hawaii arrive Sydney and Melbourne</unittitle>
+					<unitdate normal="1956">1956</unitdate>
+					<container type="box">5</container>
+					<container type="item">95</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Olympic Games - Melbourne [team photos]</unittitle>
+					<unitdate normal="1956">1956</unitdate>
+					<container type="box">5</container>
+					<container type="item">96</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Olympic Games - Melbourne and Ballarat</unittitle>
+					<unitdate normal="1956">1956</unitdate>
+					<container type="box">5</container>
+					<container type="item">97</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Olympic Games - Ballarat</unittitle>
+					<unitdate normal="1956">1956</unitdate>
+					<container type="box">5</container>
+					<container type="item">98</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Olympic Games - Anglesea and Melbourne</unittitle>
+					<unitdate normal="1956">1956</unitdate>
+					<container type="box">5</container>
+					<container type="item">99</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Olympic Games - trip home</unittitle>
+					<unitdate normal="1956">1956</unitdate>
+					<container type="box">5</container>
+					<container type="item">100</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Miscellaneous Rowing</unittitle>
+					<unitdate normal="1956/1958">1956-1958</unitdate>
+					<container type="box">5</container>
+					<container type="item">101</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Gales Ferry - Black Pearl</unittitle>
+					<unitdate normal="1957">1957</unitdate>
+					<container type="box">5</container>
+					<container type="item">102</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Henley</unittitle>
+					<unitdate normal="1957">1957</unitdate>
+					<container type="box">5</container>
+					<container type="item">103</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Yale scenes - Gales Ferry</unittitle>
+					<unitdate normal="1958">1958</unitdate>
+					<container type="box">5</container>
+					<container type="item">104</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Gales Ferry and Derby</unittitle>
+					<unitdate normal="1958">1958</unitdate>
+					<container type="box">5</container>
+					<container type="item">105</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Thomas Charlton in singles scull at Derby, CT</unittitle>
+					<unitdate normal="1959">1959</unitdate>
+					<container type="box">5</container>
+					<container type="item">106</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Thomas Charlton</unittitle>
+					<unitdate normal="1970/1979">1970s</unitdate>
+					<container type="box">5</container>
+					<container type="item">107</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Compote Rowing Association team portrait</unittitle>
+					<unitdate normal="1981/1989">1981-1989</unitdate>
+					<container type="box">5</container>
+					<container type="item">108</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Compote Rowing Association in Amsterdam</unittitle>
+					<unitdate normal="1982">1982</unitdate>
+					<container type="box">5</container>
+					<container type="item">109</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Olympic Crew 40th Reunion</unittitle>
+					<unitdate normal="1996-08">1996 August</unitdate>
+					<container type="box">5</container>
+					<container type="item">110</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Rusty Wailes Olympic Shell</unittitle>
+					<unitdate normal="2004">2004</unitdate>
+					<container type="box">5</container>
+					<container type="item">111</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>"Late Fall Practice" 1956 Olympic Crew print by Jim Anderegg. Signed by crew members [oversize]</unittitle>
+					<unitdate>undated</unitdate>
+					<container type="box">5</container>
+					<container type="item">112</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Reunion of the 1956 Olympic U.S. doubles and coxless four crews [photocopy]</unittitle>
+					<unitdate>undated</unitdate>
+					<container type="box">5</container>
+					<container type="item">113</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Thomas Charlton</unittitle>
+					<unitdate>undated</unitdate>
+					<container type="box">5</container>
+					<container type="item">114</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Yale Coach James Rathschmidt</unittitle>
+					<unitdate>undated</unitdate>
+					<container type="box">5</container>
+					<container type="item">115</container>
+				</did>
+			</c02>
+		</c01>
+		<c01 level="series">
+			<did>
+				<unittitle>5. Administrative Files</unittitle>
+			</did>
+			<scopecontent>
+				<p>Materials related to Thomas Charlton’s collection and unrelated photographs and articles.</p>
+			</scopecontent>
+			<c02 level="item">
+				<did>
+					<unittitle>Paperwork regarding the load of Thomas Charlton’s Olympic uniform</unittitle>
+					<unitdate normal="1996-07">1996 July</unitdate>
+					<container type="box">5</container>
+					<container type="item">116</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Correspondence regarding Thomas Charlton’s collection items</unittitle>
+					<unitdate normal="2018-06">2018 June</unitdate>
+					<container type="box">5</container>
+					<container type="item">117</container>
+				</did>
+			</c02>
+			<c02 level="item">
+				<did>
+					<unittitle>Miscellaneous items unrelated to rowing</unittitle>
+					<unitdate>undated</unitdate>
+					<container type="box">5</container>
+					<container type="item">118</container>
+				</did>
+			</c02>
+		</c01>
+	</dsc>
+</archdesc>
+</ead>
