@@ -28,12 +28,22 @@
 <archdesc level="collection">
 	<did>
 		<unittitle label="title">1956 Yale University Olympic Crew Collection</unittitle>
-		<physdesc><extent type="size">4 linear feet</extent></physdesc>
+		<physdescset>
+			<physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+				<quantity>4</quantity>
+				<unittype>linear feet</unittype>
+			</physdescstructured>
+		</physdescset>
 		<langmaterial>
 			<language langcode="eng">English</language>
 		</langmaterial>
 		<abstract></abstract>
-		<unitdate type="inclusive" normal="1952/2025">1952-2025</unitdate>
+		<unitdatestructured unitdatetype="inclusive">
+			<daterange>
+				<fromdate standarddate="1952">1952</fromdate>
+				<todate standarddate="2025">2025</todate>
+			</daterange>
+		</unitdatestructured>
 		<repository>
 			<corpname>
 				<part>Marist University Archives and Special Collections</part>
